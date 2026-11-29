@@ -1,3 +1,4 @@
-PHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0iYXBwX25hbWUiPkRvcGFt
-aW5lIERpZXQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibWluZGZ1bF9h
-cHBfbmFtZSI+RG9wYW1pbmUgRGlldDwvc3RyaW5nPgo8L3Jlc291cmNlcz4K
+<resources>
+    <string name="app_name">Dopamine Diet</string>
+    <string name="mindful_app_name">Dopamine Diet</string>
+</resources>
