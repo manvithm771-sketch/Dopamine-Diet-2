@@ -1,104 +1,111 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNr
-ZXIubW9kZWwuVWlTaWduYWwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlv
-bi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29u
-Lkpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24u
-SnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24u
-Y29udGVudE9yTnVsbAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpz
-b24uaW50CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5pbnRP
-ck51bGwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25B
-cnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbk9i
-amVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvblBy
-aW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ubG9u
-ZwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0
-IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0
-LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQoKLyoqCiAqIFJlcGxheXMgZXZl
-cnkgY2FwdHVyZSBpbiBzcmMvdGVzdC9yZXNvdXJjZXMvY29ycHVzIGFuZCBh
-c3NlcnRzIHRoZSBjb3VudCBpbiBpdHMgZmlsZW5hbWUKICogKGAuLi5fX2V4
-cGVjdE4uanNvbltsXWApLiBFdmVyeSBJbnN0YWdyYW0gYnJlYWthZ2Ugc2hv
-dWxkIGFkZCBhIGNhcHR1cmUgaGVyZSwgc28gYSBmaXggZm9yIGEKICogbmV3
-IGJ1aWxkIGNhbid0IHNpbGVudGx5IHJlZ3Jlc3MgYW4gb2xkIG9uZS4KICoK
-ICogVW5kZXJzdGFuZHMgYm90aCB0aGUgTTAgc3Bpa2UgZm9ybWF0IChKU09O
-TCBvZiByYXcgZXZlbnRzKSBhbmQgU2lnbmFsUmVjb3JkZXIgZXhwb3J0cy4K
-ICovCmNsYXNzIERldGVjdG9yUmVwbGF5VGVzdCB7CgogICAgQFRlc3QKICAg
-IGZ1biBgZXZlcnkgY2FwdHVyZSBpbiB0aGUgY29ycHVzIHJlcGxheXMgdG8g
-aXRzIGV4cGVjdGVkIGNvdW50YCgpIHsKICAgICAgICB2YWwgZGlyID0gRmls
-ZShqYXZhQ2xhc3MuY2xhc3NMb2FkZXIhIS5nZXRSZXNvdXJjZSgiY29ycHVz
-IikhIS50b1VSSSgpKQogICAgICAgIHZhbCBmaWxlcyA9IGRpci5saXN0Rmls
-ZXMoKSEhLmZpbHRlciB7IGl0Lm5hbWUuY29udGFpbnMoIl9fZXhwZWN0Iikg
-fS5zb3J0ZWRCeSB7IGl0Lm5hbWUgfQogICAgICAgIGFzc2VydFRydWUoImNv
-cnB1cyBpcyBlbXB0eSIsIGZpbGVzLmlzTm90RW1wdHkoKSkKCiAgICAgICAg
-dmFsIGZhaWx1cmVzID0gZmlsZXMubWFwTm90TnVsbCB7IGYgLT4KICAgICAg
-ICAgICAgdmFsIGV4cGVjdGVkID0gUmVnZXgoIiIiX19leHBlY3QoXGQrKSIi
-IikuZmluZChmLm5hbWUpISEuZ3JvdXBWYWx1ZXNbMV0udG9JbnQoKQogICAg
-ICAgICAgICB2YWwgYWN0dWFsID0gcmVwbGF5KGxvYWQoZikpCiAgICAgICAg
-ICAgIGlmIChhY3R1YWwgPT0gZXhwZWN0ZWQpIG51bGwgZWxzZSAiJHtmLm5h
-bWV9OiBleHBlY3RlZCAkZXhwZWN0ZWQsIGdvdCAkYWN0dWFsIgogICAgICAg
-IH0KICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PFN0cmluZz4oKSwg
-ZmFpbHVyZXMpCiAgICB9CgogICAgLyoqIENvdW50cyB3aGF0IHRoZSBkYXRh
-YmFzZSB3b3VsZCBrZWVwOiBkaXN0aW5jdCAoc2Vzc2lvbiwga2V5KS4gKi8K
-ICAgIHByaXZhdGUgZnVuIHJlcGxheShzaWduYWxzOiBMaXN0PFVpU2lnbmFs
-Pik6IEludCB7CiAgICAgICAgdmFsIGRldGVjdG9yID0gRGV0ZWN0b3IoKQog
-ICAgICAgIHZhciBzZXNzaW9uID0gMAogICAgICAgIHZhbCBzdG9yZWQgPSBI
-YXNoU2V0PFBhaXI8SW50LCBJbnQ+PigpCiAgICAgICAgZm9yIChzIGluIHNp
-Z25hbHMpIGZvciAoZCBpbiBkZXRlY3Rvci5hY2NlcHQocykpIHdoZW4gKGQp
-IHsKICAgICAgICAgICAgRGVjaXNpb24uRW50ZXJSZWVscyAtPiBzZXNzaW9u
-KysKICAgICAgICAgICAgaXMgRGVjaXNpb24uUmVlbENvbmZpcm1lZCAtPiB7
-CiAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKCJjb25maXJtZWQgb3V0c2lk
-ZSBSZWVscyIsIGRldGVjdG9yLmluUmVlbHMpCiAgICAgICAgICAgICAgICBz
-dG9yZWQgKz0gc2Vzc2lvbiB0byBkLmtleQogICAgICAgICAgICB9CiAgICAg
-ICAgICAgIGVsc2UgLT4gVW5pdAogICAgICAgIH0KICAgICAgICByZXR1cm4g
-c3RvcmVkLnNpemUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsb2FkKGY6IEZp
-bGUpOiBMaXN0PFVpU2lnbmFsPiA9CiAgICAgICAgaWYgKGYubmFtZS5lbmRz
-V2l0aCgiLmpzb25sIikpIGxvYWRTcGlrZShmKSBlbHNlIGxvYWRSZWNvcmRl
-cihmKQoKICAgIHByaXZhdGUgZnVuIGxvYWRTcGlrZShmOiBGaWxlKTogTGlz
-dDxVaVNpZ25hbD4gPSBmLnJlYWRMaW5lcygpLmZpbHRlciB7IGl0LmlzTm90
-QmxhbmsoKSB9Lm1hcE5vdE51bGwgeyBsaW5lIC0+CiAgICAgICAgdmFsIG8g
-PSBqc29uLnBhcnNlVG9Kc29uRWxlbWVudChsaW5lKS5qc29uT2JqZWN0CiAg
-ICAgICAgdmFsIHR5cGUgPSBTUElLRV9UWVBFU1tvLnN0cigidHlwZSIpXSA/
-OiByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgdmFsIHNyYyA9IG9b
-InNyYyJdIGFzPyBKc29uT2JqZWN0CiAgICAgICAgU2lnbmFsTWFwcGVyLm1h
-cCgKICAgICAgICAgICAgUmF3RXZlbnQoCiAgICAgICAgICAgICAgICB0eXBl
-ID0gdHlwZSwKICAgICAgICAgICAgICAgIHBrZyA9IG8uc3RyKCJwa2ciKSwK
-ICAgICAgICAgICAgICAgIGNscyA9IG8uc3RyKCJjbHMiKSwKICAgICAgICAg
-ICAgICAgIGZyb21JbmRleCA9IG8uaW50KCJmcm9tIiksCiAgICAgICAgICAg
-ICAgICB0b0luZGV4ID0gby5pbnQoInRvIiksCiAgICAgICAgICAgICAgICBp
-dGVtQ291bnQgPSBvLmludCgiY291bnQiKSwKICAgICAgICAgICAgICAgIHNj
-cm9sbERlbHRhWSA9IG8uaW50KCJkeSIpLAogICAgICAgICAgICAgICAgc2Ny
-b2xsWSA9IG8uaW50KCJzeSIpLAogICAgICAgICAgICAgICAgc291cmNlSWQg
-PSBzcmM/LnN0cigiaWQiKSwKICAgICAgICAgICAgICAgIHNvdXJjZUNsYXNz
-ID0gc3JjPy5zdHIoImNscyIpLAogICAgICAgICAgICAgICAgZGVzY0hhc2gg
-PSBzcmM/LmdldCgiZGVzY0hhc2giKT8uanNvblByaW1pdGl2ZT8uaW50T3JO
-dWxsID86IDAsCiAgICAgICAgICAgICAgICB0ID0gb1sidCJdISEuanNvblBy
-aW1pdGl2ZS5sb25nLAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoK
-ICAgIHByaXZhdGUgZnVuIGxvYWRSZWNvcmRlcihmOiBGaWxlKTogTGlzdDxV
-aVNpZ25hbD4gPQogICAgICAgIChqc29uLnBhcnNlVG9Kc29uRWxlbWVudChm
-LnJlYWRUZXh0KCkpLmpzb25PYmplY3RbImVudHJpZXMiXSBhcyBKc29uQXJy
-YXkpLm1hcCB7IGUgLT4KICAgICAgICAgICAgdmFsIG8gPSBlLmpzb25PYmpl
-Y3QKICAgICAgICAgICAgdmFsIHQgPSBvWyJ0Il0hIS5qc29uUHJpbWl0aXZl
-LmxvbmcKICAgICAgICAgICAgd2hlbiAoby5zdHIoInNpZyIpKSB7CiAgICAg
-ICAgICAgICAgICAiRm9yZWdyb3VuZCIgLT4gVWlTaWduYWwuRm9yZWdyb3Vu
-ZChvLnN0cigicGtnIikhISwgby5zdHIoImNscyIpLCB0KQogICAgICAgICAg
-ICAgICAgIldpbmRvd1N0YXRlIiAtPiBVaVNpZ25hbC5XaW5kb3dTdGF0ZShv
-LnN0cigiY2xzIiksIG8uaW50KCJyb290RGVzY0hhc2giKSwgdCkKICAgICAg
-ICAgICAgICAgICJTZWxlY3RlZCIgLT4gVWlTaWduYWwuU2VsZWN0ZWQoby5z
-dHIoInNvdXJjZUlkIiksIHQpCiAgICAgICAgICAgICAgICAiU2Nyb2xsZWQi
-IC0+IFVpU2lnbmFsLlNjcm9sbGVkKAogICAgICAgICAgICAgICAgICAgIG8u
-aW50KCJmcm9tIiksIG8uaW50KCJ0byIpLCBvLmludCgiY291bnQiKSwgby5p
-bnQoImR5IiksIG8uaW50KCJzeSIpLAogICAgICAgICAgICAgICAgICAgIG8u
-c3RyKCJzb3VyY2VJZCIpLCBvLnN0cigic291cmNlQ2xhc3MiKSwgdCwKICAg
-ICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGVsc2UgLT4gZXJyb3Io
-InVua25vd24gc2lnbmFsIGluICR7Zi5uYW1lfTogJG8iKQogICAgICAgICAg
-ICB9CiAgICAgICAgfQoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3Quc3Ry
-KGs6IFN0cmluZyk6IFN0cmluZz8gPSB0aGlzW2tdPy5qc29uUHJpbWl0aXZl
-Py5jb250ZW50T3JOdWxsCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0Lmlu
-dChrOiBTdHJpbmcpOiBJbnQgPSB0aGlzW2tdPy5qc29uUHJpbWl0aXZlPy5p
-bnQgPzogLTEKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAg
-ICAgIHZhbCBqc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1
-ZSB9CiAgICAgICAgdmFsIFNQSUtFX1RZUEVTID0gbWFwT2YoCiAgICAgICAg
-ICAgICJUWVBFX1ZJRVdfU0VMRUNURUQiIHRvIFNpZ25hbE1hcHBlci5UWVBF
-X1ZJRVdfU0VMRUNURUQsCiAgICAgICAgICAgICJUWVBFX1dJTkRPV19TVEFU
-RV9DSEFOR0VEIiB0byBTaWduYWxNYXBwZXIuVFlQRV9XSU5ET1dfU1RBVEVf
-Q0hBTkdFRCwKICAgICAgICAgICAgIlRZUEVfVklFV19TQ1JPTExFRCIgdG8g
-U2lnbmFsTWFwcGVyLlRZUEVfVklFV19TQ1JPTExFRCwKICAgICAgICApCiAg
-ICB9Cn0K
+package com.reeltracker.detect
+
+import com.reeltracker.model.Decision
+import com.reeltracker.model.UiSignal
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.int
+import kotlinx.serialization.json.intOrNull
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import kotlinx.serialization.json.long
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+/**
+ * Replays every capture in src/test/resources/corpus and asserts the count in its filename
+ * (`...__expectN.json[l]`). Every Instagram breakage should add a capture here, so a fix for a
+ * new build can't silently regress an old one.
+ *
+ * Understands both the M0 spike format (JSONL of raw events) and SignalRecorder exports.
+ */
+class DetectorReplayTest {
+
+    @Test
+    fun `every capture in the corpus replays to its expected count`() {
+        val dir = File(javaClass.classLoader!!.getResource("corpus")!!.toURI())
+        val files = dir.listFiles()!!.filter { it.name.contains("__expect") }.sortedBy { it.name }
+        assertTrue("corpus is empty", files.isNotEmpty())
+
+        val failures = files.mapNotNull { f ->
+            val expected = Regex("""__expect(\d+)""").find(f.name)!!.groupValues[1].toInt()
+            val actual = replay(load(f))
+            if (actual == expected) null else "${f.name}: expected $expected, got $actual"
+        }
+        assertEquals(emptyList<String>(), failures)
+    }
+
+    /** Counts what the database would keep: distinct (session, key). */
+    private fun replay(signals: List<UiSignal>): Int {
+        val detector = Detector()
+        var session = 0
+        val stored = HashSet<Pair<Int, Int>>()
+        for (s in signals) for (d in detector.accept(s)) when (d) {
+            Decision.EnterReels -> session++
+            is Decision.ReelConfirmed -> {
+                assertTrue("confirmed outside Reels", detector.inReels)
+                stored += session to d.key
+            }
+            else -> Unit
+        }
+        return stored.size
+    }
+
+    private fun load(f: File): List<UiSignal> =
+        if (f.name.endsWith(".jsonl")) loadSpike(f) else loadRecorder(f)
+
+    private fun loadSpike(f: File): List<UiSignal> = f.readLines().filter { it.isNotBlank() }.mapNotNull { line ->
+        val o = json.parseToJsonElement(line).jsonObject
+        val type = SPIKE_TYPES[o.str("type")] ?: return@mapNotNull null
+        val src = o["src"] as? JsonObject
+        SignalMapper.map(
+            RawEvent(
+                type = type,
+                pkg = o.str("pkg"),
+                cls = o.str("cls"),
+                fromIndex = o.int("from"),
+                toIndex = o.int("to"),
+                itemCount = o.int("count"),
+                scrollDeltaY = o.int("dy"),
+                scrollY = o.int("sy"),
+                sourceId = src?.str("id"),
+                sourceClass = src?.str("cls"),
+                descHash = src?.get("descHash")?.jsonPrimitive?.intOrNull ?: 0,
+                t = o["t"]!!.jsonPrimitive.long,
+            )
+        )
+    }
+
+    private fun loadRecorder(f: File): List<UiSignal> =
+        (json.parseToJsonElement(f.readText()).jsonObject["entries"] as JsonArray).map { e ->
+            val o = e.jsonObject
+            val t = o["t"]!!.jsonPrimitive.long
+            when (o.str("sig")) {
+                "Foreground" -> UiSignal.Foreground(o.str("pkg")!!, o.str("cls"), t)
+                "WindowState" -> UiSignal.WindowState(o.str("cls"), o.int("rootDescHash"), t)
+                "Selected" -> UiSignal.Selected(o.str("sourceId"), t)
+                "Scrolled" -> UiSignal.Scrolled(
+                    o.int("from"), o.int("to"), o.int("count"), o.int("dy"), o.int("sy"),
+                    o.str("sourceId"), o.str("sourceClass"), t,
+                )
+                else -> error("unknown signal in ${f.name}: $o")
+            }
+        }
+
+    private fun JsonObject.str(k: String): String? = this[k]?.jsonPrimitive?.contentOrNull
+    private fun JsonObject.int(k: String): Int = this[k]?.jsonPrimitive?.int ?: -1
+
+    private companion object {
+        val json = Json { ignoreUnknownKeys = true }
+        val SPIKE_TYPES = mapOf(
+            "TYPE_VIEW_SELECTED" to SignalMapper.TYPE_VIEW_SELECTED,
+            "TYPE_WINDOW_STATE_CHANGED" to SignalMapper.TYPE_WINDOW_STATE_CHANGED,
+            "TYPE_VIEW_SCROLLED" to SignalMapper.TYPE_VIEW_SCROLLED,
+        )
+    }
+}

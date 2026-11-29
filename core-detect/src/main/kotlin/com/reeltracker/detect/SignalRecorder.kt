@@ -1,70 +1,82 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNr
-ZXIubW9kZWwuVWlTaWduYWwKCi8qKgogKiBSaW5nIGJ1ZmZlciBvZiB0aGUg
-bGFzdCBbY2FwYWNpdHldIChzaWduYWwsIGRlY2lzaW9ucykgcGFpcnMuIEl0
-cyBleHBvcnQgaXMgYm90aCB0aGUgZGlhZ25vc3RpYwogKiB3aGVuIEluc3Rh
-Z3JhbSBjaGFuZ2VzIGFuZCBhIHJlcGxheSBmaXh0dXJlIGZvciBEZXRlY3Rv
-clJlcGxheVRlc3QuCiAqCiAqIENvbnRhaW5zIGV2ZW50IG1ldGFkYXRhIGFu
-ZCBoYXNoZXMgb25seTogbmV2ZXIgY2FwdGlvbiB0ZXh0LCB1c2VybmFtZXMg
-b3IgbWVzc2FnZSBjb250ZW50LgogKi8KY2xhc3MgU2lnbmFsUmVjb3JkZXIo
-cHJpdmF0ZSB2YWwgY2FwYWNpdHk6IEludCA9IDIwMDApIHsKCiAgICBwcml2
-YXRlIGNsYXNzIEVudHJ5KHZhbCBzaWduYWw6IFVpU2lnbmFsLCB2YWwgZGVj
-aXNpb25zOiBMaXN0PERlY2lzaW9uPikKCiAgICBwcml2YXRlIHZhbCBidWZm
-ZXIgPSBhcnJheU9mTnVsbHM8RW50cnk+KGNhcGFjaXR5KQogICAgcHJpdmF0
-ZSB2YXIgbmV4dCA9IDAKICAgIHByaXZhdGUgdmFyIHNpemUgPSAwCgogICAg
-QFN5bmNocm9uaXplZAogICAgZnVuIHJlY29yZChzaWduYWw6IFVpU2lnbmFs
-LCBkZWNpc2lvbnM6IExpc3Q8RGVjaXNpb24+KSB7CiAgICAgICAgYnVmZmVy
-W25leHRdID0gRW50cnkoc2lnbmFsLCBkZWNpc2lvbnMpCiAgICAgICAgbmV4
-dCA9IChuZXh0ICsgMSkgJSBjYXBhY2l0eQogICAgICAgIGlmIChzaXplIDwg
-Y2FwYWNpdHkpIHNpemUrKwogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAg
-IGZ1biBleHBvcnRKc29uKG1ldGE6IE1hcDxTdHJpbmcsIFN0cmluZz8+ID0g
-ZW1wdHlNYXAoKSk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBh
-cHBlbmQoIntcImZvcm1hdFwiOlwicmVlbC1jYXB0dXJlLXYxXCIiKQogICAg
-ICAgIGZvciAoKGssIHYpIGluIG1ldGEpIGFwcGVuZCgiLFwiIikuYXBwZW5k
-KGVzYyhrKSkuYXBwZW5kKCJcIjoiKS5hcHBlbmQoc3RyKHYpKQogICAgICAg
-IGFwcGVuZCgiLFwiZW50cmllc1wiOltcbiIpCiAgICAgICAgdmFsIHN0YXJ0
-ID0gKG5leHQgLSBzaXplICsgY2FwYWNpdHkpICUgY2FwYWNpdHkKICAgICAg
-ICBmb3IgKGkgaW4gMCB1bnRpbCBzaXplKSB7CiAgICAgICAgICAgIHZhbCBl
-ID0gYnVmZmVyWyhzdGFydCArIGkpICUgY2FwYWNpdHldISEKICAgICAgICAg
-ICAgaWYgKGkgPiAwKSBhcHBlbmQoIixcbiIpCiAgICAgICAgICAgIGFwcGVu
-ZCgneycpCiAgICAgICAgICAgIHNpZ25hbChlLnNpZ25hbCkKICAgICAgICAg
-ICAgYXBwZW5kKCIsXCJkZWNpc2lvbnNcIjpbIikKICAgICAgICAgICAgZS5k
-ZWNpc2lvbnMuZm9yRWFjaEluZGV4ZWQgeyBqLCBkIC0+IGlmIChqID4gMCkg
-YXBwZW5kKCcsJyk7IGFwcGVuZChzdHIoZGVzY3JpYmUoZCkpKSB9CiAgICAg
-ICAgICAgIGFwcGVuZCgiXX0iKQogICAgICAgIH0KICAgICAgICBhcHBlbmQo
-IlxuXX1cbiIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU3RyaW5nQnVpbGRl
-ci5zaWduYWwoczogVWlTaWduYWwpIHsKICAgICAgICBhcHBlbmQoIlwidFwi
-OiIpLmFwcGVuZChzLnQpCiAgICAgICAgd2hlbiAocykgewogICAgICAgICAg
-ICBpcyBVaVNpZ25hbC5Gb3JlZ3JvdW5kIC0+IGFwcGVuZCgiLFwic2lnXCI6
-XCJGb3JlZ3JvdW5kXCIsXCJwa2dcIjoiKS5hcHBlbmQoc3RyKHMucGtnKSkK
-ICAgICAgICAgICAgICAgIC5hcHBlbmQoIixcImNsc1wiOiIpLmFwcGVuZChz
-dHIocy5jbHMpKQoKICAgICAgICAgICAgaXMgVWlTaWduYWwuV2luZG93U3Rh
-dGUgLT4gYXBwZW5kKCIsXCJzaWdcIjpcIldpbmRvd1N0YXRlXCIsXCJjbHNc
-IjoiKS5hcHBlbmQoc3RyKHMuY2xzKSkKICAgICAgICAgICAgICAgIC5hcHBl
-bmQoIixcInJvb3REZXNjSGFzaFwiOiIpLmFwcGVuZChzLnJvb3REZXNjSGFz
-aCkKCiAgICAgICAgICAgIGlzIFVpU2lnbmFsLlNlbGVjdGVkIC0+IGFwcGVu
-ZCgiLFwic2lnXCI6XCJTZWxlY3RlZFwiLFwic291cmNlSWRcIjoiKS5hcHBl
-bmQoc3RyKHMuc291cmNlSWQpKQoKICAgICAgICAgICAgaXMgVWlTaWduYWwu
-U2Nyb2xsZWQgLT4gYXBwZW5kKCIsXCJzaWdcIjpcIlNjcm9sbGVkXCIiKQog
-ICAgICAgICAgICAgICAgLmFwcGVuZCgiLFwiZnJvbVwiOiIpLmFwcGVuZChz
-LmZyb21JbmRleCkKICAgICAgICAgICAgICAgIC5hcHBlbmQoIixcInRvXCI6
-IikuYXBwZW5kKHMudG9JbmRleCkKICAgICAgICAgICAgICAgIC5hcHBlbmQo
-IixcImNvdW50XCI6IikuYXBwZW5kKHMuaXRlbUNvdW50KQogICAgICAgICAg
-ICAgICAgLmFwcGVuZCgiLFwiZHlcIjoiKS5hcHBlbmQocy5kZWx0YVkpCiAg
-ICAgICAgICAgICAgICAuYXBwZW5kKCIsXCJzeVwiOiIpLmFwcGVuZChzLnNj
-cm9sbFkpCiAgICAgICAgICAgICAgICAuYXBwZW5kKCIsXCJzb3VyY2VJZFwi
-OiIpLmFwcGVuZChzdHIocy5zb3VyY2VJZCkpCiAgICAgICAgICAgICAgICAu
-YXBwZW5kKCIsXCJzb3VyY2VDbGFzc1wiOiIpLmFwcGVuZChzdHIocy5zb3Vy
-Y2VDbGFzcykpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRl
-c2NyaWJlKGQ6IERlY2lzaW9uKTogU3RyaW5nID0gd2hlbiAoZCkgewogICAg
-ICAgIGlzIERlY2lzaW9uLlJlZWxDb25maXJtZWQgLT4gIlJlZWxDb25maXJt
-ZWQ6JHtkLmtleX06JHtkLnN0cmF0ZWd5SWR9IgogICAgICAgIGVsc2UgLT4g
-ZC50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RyKHY6IFN0
-cmluZz8pOiBTdHJpbmcgPSBpZiAodiA9PSBudWxsKSAibnVsbCIgZWxzZSAi
-XCIke2VzYyh2KX1cIiIKCiAgICBwcml2YXRlIGZ1biBlc2ModjogU3RyaW5n
-KTogU3RyaW5nID0gYnVpbGRTdHJpbmcodi5sZW5ndGgpIHsKICAgICAgICBm
-b3IgKGMgaW4gdikgd2hlbiAoYykgewogICAgICAgICAgICAnIicgLT4gYXBw
-ZW5kKCJcXFwiIikKICAgICAgICAgICAgJ1xcJyAtPiBhcHBlbmQoIlxcXFwi
-KQogICAgICAgICAgICAnXG4nIC0+IGFwcGVuZCgiXFxuIikKICAgICAgICAg
-ICAgZWxzZSAtPiBpZiAoYyA8ICcgJykgYXBwZW5kKCJcXHUlMDR4Ii5mb3Jt
-YXQoYy5jb2RlKSkgZWxzZSBhcHBlbmQoYykKICAgICAgICB9CiAgICB9Cn0K
+package com.reeltracker.detect
+
+import com.reeltracker.model.Decision
+import com.reeltracker.model.UiSignal
+
+/**
+ * Ring buffer of the last [capacity] (signal, decisions) pairs. Its export is both the diagnostic
+ * when Instagram changes and a replay fixture for DetectorReplayTest.
+ *
+ * Contains event metadata and hashes only: never caption text, usernames or message content.
+ */
+class SignalRecorder(private val capacity: Int = 2000) {
+
+    private class Entry(val signal: UiSignal, val decisions: List<Decision>)
+
+    private val buffer = arrayOfNulls<Entry>(capacity)
+    private var next = 0
+    private var size = 0
+
+    @Synchronized
+    fun record(signal: UiSignal, decisions: List<Decision>) {
+        buffer[next] = Entry(signal, decisions)
+        next = (next + 1) % capacity
+        if (size < capacity) size++
+    }
+
+    @Synchronized
+    fun exportJson(meta: Map<String, String?> = emptyMap()): String = buildString {
+        append("{\"format\":\"reel-capture-v1\"")
+        for ((k, v) in meta) append(",\"").append(esc(k)).append("\":").append(str(v))
+        append(",\"entries\":[\n")
+        val start = (next - size + capacity) % capacity
+        for (i in 0 until size) {
+            val e = buffer[(start + i) % capacity]!!
+            if (i > 0) append(",\n")
+            append('{')
+            signal(e.signal)
+            append(",\"decisions\":[")
+            e.decisions.forEachIndexed { j, d -> if (j > 0) append(','); append(str(describe(d))) }
+            append("]}")
+        }
+        append("\n]}\n")
+    }
+
+    private fun StringBuilder.signal(s: UiSignal) {
+        append("\"t\":").append(s.t)
+        when (s) {
+            is UiSignal.Foreground -> append(",\"sig\":\"Foreground\",\"pkg\":").append(str(s.pkg))
+                .append(",\"cls\":").append(str(s.cls))
+
+            is UiSignal.WindowState -> append(",\"sig\":\"WindowState\",\"cls\":").append(str(s.cls))
+                .append(",\"rootDescHash\":").append(s.rootDescHash)
+
+            is UiSignal.Selected -> append(",\"sig\":\"Selected\",\"sourceId\":").append(str(s.sourceId))
+
+            is UiSignal.Scrolled -> append(",\"sig\":\"Scrolled\"")
+                .append(",\"from\":").append(s.fromIndex)
+                .append(",\"to\":").append(s.toIndex)
+                .append(",\"count\":").append(s.itemCount)
+                .append(",\"dy\":").append(s.deltaY)
+                .append(",\"sy\":").append(s.scrollY)
+                .append(",\"sourceId\":").append(str(s.sourceId))
+                .append(",\"sourceClass\":").append(str(s.sourceClass))
+        }
+    }
+
+    private fun describe(d: Decision): String = when (d) {
+        is Decision.ReelConfirmed -> "ReelConfirmed:${d.key}:${d.strategyId}"
+        else -> d.toString()
+    }
+
+    private fun str(v: String?): String = if (v == null) "null" else "\"${esc(v)}\""
+
+    private fun esc(v: String): String = buildString(v.length) {
+        for (c in v) when (c) {
+            '"' -> append("\\\"")
+            '\\' -> append("\\\\")
+            '\n' -> append("\\n")
+            else -> if (c < ' ') append("\\u%04x".format(c.code)) else append(c)
+        }
+    }
+}

@@ -1,167 +1,201 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLmRldGVjdC5SZWVsc0NvbnRleHQuUEFHRVJfSUQKaW1wb3J0
-IGNvbS5yZWVsdHJhY2tlci5kZXRlY3QuUmVlbHNDb250ZXh0LllPVVRVQkVf
-UEFDS0FHRQppbXBvcnQgY29tLnJlZWx0cmFja2VyLmRldGVjdC5SZWVsc0Nv
-bnRleHQuWU9VVFVCRV9QQUdFUl9JRAppbXBvcnQgY29tLnJlZWx0cmFja2Vy
-Lm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNrZXIubW9kZWwu
-RGVjaXNpb24uRW50ZXJSZWVscwppbXBvcnQgY29tLnJlZWx0cmFja2VyLm1v
-ZGVsLkRlY2lzaW9uLkV4aXRSZWVscwppbXBvcnQgY29tLnJlZWx0cmFja2Vy
-Lm1vZGVsLlVpU2lnbmFsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2Vy
-dEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQpp
-bXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcu
-anVuaXQuVGVzdAoKY2xhc3MgRGV0ZWN0b3JUZXN0IHsKCiAgICBwcml2YXRl
-IHZhbCBkID0gRGV0ZWN0b3IoKQogICAgcHJpdmF0ZSB2YXIgdCA9IDBMCgog
-ICAgcHJpdmF0ZSBmdW4gcGFnZShpbmRleDogSW50LCBjb3VudDogSW50ID0g
-MzAsIGZyb206IEludCA9IGluZGV4LCBpZDogU3RyaW5nPyA9IFBBR0VSX0lE
-KSA9CiAgICAgICAgZC5hY2NlcHQoVWlTaWduYWwuU2Nyb2xsZWQoZnJvbSwg
-aW5kZXgsIGNvdW50LCAxNTAwLCAwLCBpZCwgImFuZHJvaWR4LnZpZXdwYWdl
-ci53aWRnZXQuVmlld1BhZ2VyIiwgdCsrKSkKCiAgICBwcml2YXRlIGZ1biB5
-b3V0dWJlUGFnZSgKICAgICAgICBpbmRleDogSW50LAogICAgICAgIGNvdW50
-OiBJbnQgPSAzMCwKICAgICAgICBmcm9tOiBJbnQgPSBpbmRleCwKICAgICAg
-ICBpZDogU3RyaW5nPyA9IFlPVVRVQkVfUEFHRVJfSUQsCiAgICAgICAgYXQ6
-IExvbmcgPSB0KyssCiAgICApID0gZC5hY2NlcHQoVWlTaWduYWwuU2Nyb2xs
-ZWQoZnJvbSwgaW5kZXgsIGNvdW50LCAxNTAwLCAwLCBpZCwgImFuZHJvaWR4
-LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3IiwgYXQpKQoKICAg
-IHByaXZhdGUgZnVuIHRhYihuYW1lOiBTdHJpbmcpID0gZC5hY2NlcHQoVWlT
-aWduYWwuU2VsZWN0ZWQoImNvbS5pbnN0YWdyYW0uYW5kcm9pZDppZC8kbmFt
-ZSIsIHQrKykpCgogICAgcHJpdmF0ZSBmdW4gY29uZmlybWVkKGRzOiBMaXN0
-PERlY2lzaW9uPikgPSBkcy5maWx0ZXJJc0luc3RhbmNlPERlY2lzaW9uLlJl
-ZWxDb25maXJtZWQ+KCkubWFwIHsgaXQua2V5IH0KCiAgICBAVGVzdAogICAg
-ZnVuIGByZWVscyB0YWIgZW50ZXJzLCBzd2lwZXMgY291bnQsIG90aGVyIHRh
-YiBleGl0c2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihFbnRl
-clJlZWxzKSwgdGFiKCJjbGlwc190YWIiKSkKICAgICAgICBhc3NlcnRFcXVh
-bHMobGlzdE9mKDEpLCBjb25maXJtZWQocGFnZSgxKSkpCiAgICAgICAgYXNz
-ZXJ0RXF1YWxzKGxpc3RPZigyKSwgY29uZmlybWVkKHBhZ2UoMikpKQogICAg
-ICAgIGFzc2VydEVxdWFscyhsaXN0T2YoRXhpdFJlZWxzKSwgdGFiKCJmZWVk
-X3RhYiIpKQogICAgICAgIGFzc2VydEZhbHNlKGQuaW5SZWVscykKICAgIH0K
-CiAgICBAVGVzdAogICAgZnVuIGBmaXJzdCBwYWdlciBzY3JvbGwgZnJvbSBl
-bHNld2hlcmUgZW50ZXJzIGFuZCBjb3VudHMgaW4gb25lIHN0ZXBgKCkgewog
-ICAgICAgIHZhbCBvdXQgPSBwYWdlKDEpCiAgICAgICAgYXNzZXJ0RXF1YWxz
-KEVudGVyUmVlbHMsIG91dFswXSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlz
-dE9mKDEpLCBjb25maXJtZWQob3V0KSkKICAgIH0KCiAgICBAVGVzdAogICAg
-ZnVuIGByZXBlYXQgZXZlbnRzIGZvciBvbmUgZ2VzdHVyZSBjb3VudCBvbmNl
-YCgpIHsKICAgICAgICBwYWdlKDEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGVt
-cHR5TGlzdDxJbnQ+KCksIGNvbmZpcm1lZChwYWdlKDEpKSkKICAgICAgICBh
-c3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludD4oKSwgY29uZmlybWVkKHBhZ2Uo
-MSkpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN3aXBpbmcgYmFjayBh
-bmQgZm9yd2FyZCBhZ2FpbiBkb2VzIG5vdCByZWNvdW50YCgpIHsKICAgICAg
-ICBwYWdlKDEpOyBwYWdlKDIpOyBwYWdlKDMpCiAgICAgICAgYXNzZXJ0RXF1
-YWxzKGVtcHR5TGlzdDxJbnQ+KCksIGNvbmZpcm1lZChwYWdlKDIpKSkKICAg
-ICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludD4oKSwgY29uZmlybWVk
-KHBhZ2UoMykpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoNCksIGNv
-bmZpcm1lZChwYWdlKDQpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBy
-YW5nZS1yZXBvcnRpbmcgcGFnZXIgbWlkLXN3aXBlIGRvZXMgbm90IGNvdW50
-IHVudGlsIHNldHRsZWRgKCkgewogICAgICAgIHBhZ2UoMSkKICAgICAgICBh
-c3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludD4oKSwgY29uZmlybWVkKHBhZ2Uo
-aW5kZXggPSAyLCBmcm9tID0gMSkpKQogICAgICAgIGFzc2VydEVxdWFscyhl
-bXB0eUxpc3Q8SW50PigpLCBjb25maXJtZWQocGFnZSgxKSkpIC8vIGJvdW5j
-ZWQgYmFjawogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMiksIGNvbmZp
-cm1lZChwYWdlKDIpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzZXNz
-aW9uIHNwbGl0IGJ5IGEgZGlhbG9nIGRvZXMgbm90IHJlY291bnQgb2xkIHJl
-ZWxzYCgpIHsKICAgICAgICBwYWdlKDEpOyBwYWdlKDIpCiAgICAgICAgYXNz
-ZXJ0RXF1YWxzKGxpc3RPZihFeGl0UmVlbHMpLCBkLmFjY2VwdChVaVNpZ25h
-bC5XaW5kb3dTdGF0ZSgic29tZS5Db21tZW50c0RpYWxvZyIsIDAsIHQrKykp
-KQogICAgICAgIHZhbCBiYWNrID0gcGFnZSgyKQogICAgICAgIGFzc2VydEVx
-dWFscyhFbnRlclJlZWxzLCBiYWNrWzBdKQogICAgICAgIGFzc2VydEVxdWFs
-cyhlbXB0eUxpc3Q8SW50PigpLCBjb25maXJtZWQoYmFjaykpCiAgICB9Cgog
-ICAgQFRlc3QKICAgIGZ1biBgZnJlc2ggZmVlZCBzdGFydHMgYSBuZXcgZXBv
-Y2ggd2l0aCBkaXN0aW5jdCBrZXlzYCgpIHsKICAgICAgICBwYWdlKDUsIGNv
-dW50ID0gMzApOyBwYWdlKDYsIGNvdW50ID0gMzApCiAgICAgICAgdmFsIGtl
-eXMgPSBjb25maXJtZWQocGFnZSgxLCBjb3VudCA9IDgpKQogICAgICAgIGFz
-c2VydEVxdWFscygxLCBrZXlzLnNpemUpCiAgICAgICAgYXNzZXJ0VHJ1ZSgi
-a2V5IG11c3Qgbm90IGNvbGxpZGUgd2l0aCBpbmRleCAxIG9mIHRoZSBvbGQg
-ZmVlZCIsIGtleXNbMF0gIT0gMSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVu
-IGBpdGVtIHJlbW92ZWQgd2hpbGUgbW92aW5nIGZvcndhcmQgaXMgbm90IGEg
-ZnJlc2ggZmVlZGAoKSB7CiAgICAgICAgcGFnZSg1LCBjb3VudCA9IDMwKQog
-ICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoNiksIGNvbmZpcm1lZChwYWdl
-KDYsIGNvdW50ID0gMjkpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlM
-aXN0PEludD4oKSwgY29uZmlybWVkKHBhZ2UoNSwgY291bnQgPSAyOSkpKQog
-ICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG1pc3NpbmcgaW5kaWNlcyBtaWQt
-c2Vzc2lvbiBzdG9wIGNvdW50aW5nYCgpIHsKICAgICAgICBwYWdlKDEpCiAg
-ICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihFeGl0UmVlbHMpLCBwYWdlKC0x
-LCBjb3VudCA9IC0xLCBmcm9tID0gLTEpKQogICAgICAgIGFzc2VydEZhbHNl
-KGQuaW5SZWVscykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzY3JvbGxz
-IGZyb20gb3RoZXIgbGlzdHMgYXJlIGlnbm9yZWRgKCkgewogICAgICAgIHRh
-YigiY2xpcHNfdGFiIikKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0
-PERlY2lzaW9uPigpLCBwYWdlKDUsIGlkID0gImFuZHJvaWQ6aWQvbGlzdCIp
-KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxlYXZpbmcgaW5zdGFncmFt
-IGV4aXRzLCBzeXN0ZW0gdWkgZG9lcyBub3RgKCkgewogICAgICAgIHBhZ2Uo
-MSkKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PERlY2lzaW9uPigp
-LCBkLmFjY2VwdChVaVNpZ25hbC5Gb3JlZ3JvdW5kKCJjb20uYW5kcm9pZC5z
-eXN0ZW11aSIsIG51bGwsIHQrKykpKQogICAgICAgIGFzc2VydFRydWUoZC5p
-blJlZWxzKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoRXhpdFJlZWxz
-KSwgZC5hY2NlcHQoVWlTaWduYWwuRm9yZWdyb3VuZCgiY29tLmFuZHJvaWQu
-bGF1bmNoZXIzIiwgbnVsbCwgdCsrKSkpCiAgICB9CgogICAgQFRlc3QKICAg
-IGZ1biBgYnJhaW5yb3Qgb3ZlcmxheSBrZWVwcyByZWVscywgYnJhaW5yb3Qg
-YXBwIGV4aXRzYCgpIHsKICAgICAgICBwYWdlKDEpCiAgICAgICAgYXNzZXJ0
-RXF1YWxzKGVtcHR5TGlzdDxEZWNpc2lvbj4oKSwgZC5hY2NlcHQoVWlTaWdu
-YWwuRm9yZWdyb3VuZCgiY29tLnJlZWx0cmFja2VyIiwgImFuZHJvaWQud2lk
-Z2V0LkZyYW1lTGF5b3V0IiwgdCsrKSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShk
-LmluUmVlbHMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihFeGl0UmVl
-bHMpLCBkLmFjY2VwdChVaVNpZ25hbC5Gb3JlZ3JvdW5kKCJjb20ucmVlbHRy
-YWNrZXIiLCAiY29tLnJlZWx0cmFja2VyLnVpLk1haW5BY3Rpdml0eSIsIHQr
-KykpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG1haW4gYWN0aXZpdHkg
-d2luZG93IHN0YXRlIGtlZXBzIHVzIGluIHJlZWxzYCgpIHsKICAgICAgICBw
-YWdlKDEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBlbXB0
-eUxpc3Q8RGVjaXNpb24+KCksCiAgICAgICAgICAgIGQuYWNjZXB0KFVpU2ln
-bmFsLldpbmRvd1N0YXRlKCJjb20uaW5zdGFncmFtLm1haW5hY3Rpdml0eS5J
-bnN0YWdyYW1NYWluQWN0aXZpdHkiLCAwLCB0KyspKSwKICAgICAgICApCiAg
-ICAgICAgYXNzZXJ0VHJ1ZShkLmluUmVlbHMpCiAgICB9CgogICAgQFRlc3QK
-ICAgIGZ1biBgeW91dHViZSBzaG9ydHMgdXNlcyB0aGUgc2FtZSBpbmRleCBj
-b3VudGVyYCgpIHsKICAgICAgICB2YWwgcmF3VGltZSA9IHQrKwogICAgICAg
-IHZhbCByYXcgPSBSYXdFdmVudCgKICAgICAgICAgICAgdHlwZSA9IFNpZ25h
-bE1hcHBlci5UWVBFX1ZJRVdfU0NST0xMRUQsCiAgICAgICAgICAgIHBrZyA9
-IFlPVVRVQkVfUEFDS0FHRSwKICAgICAgICAgICAgY2xzID0gImFuZHJvaWR4
-LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3IiwKICAgICAgICAg
-ICAgZnJvbUluZGV4ID0gMSwKICAgICAgICAgICAgdG9JbmRleCA9IDEsCiAg
-ICAgICAgICAgIGl0ZW1Db3VudCA9IDMwLAogICAgICAgICAgICBzY3JvbGxE
-ZWx0YVkgPSAxNTAwLAogICAgICAgICAgICBzY3JvbGxZID0gMCwKICAgICAg
-ICAgICAgc291cmNlSWQgPSBZT1VUVUJFX1BBR0VSX0lELAogICAgICAgICAg
-ICBzb3VyY2VDbGFzcyA9ICJhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0
-LlJlY3ljbGVyVmlldyIsCiAgICAgICAgICAgIGRlc2NIYXNoID0gMCwKICAg
-ICAgICAgICAgdCA9IHJhd1RpbWUsCiAgICAgICAgKQogICAgICAgIGFzc2Vy
-dFRydWUoU2lnbmFsTWFwcGVyLm5lZWRzU291cmNlKFNpZ25hbE1hcHBlci5U
-WVBFX1ZJRVdfU0NST0xMRUQsIFlPVVRVQkVfUEFDS0FHRSkpCiAgICAgICAg
-dmFsIHNpZ25hbCA9IFNpZ25hbE1hcHBlci5tYXAocmF3KSBhcyBVaVNpZ25h
-bC5TY3JvbGxlZAogICAgICAgIHZhbCBvdXQgPSBkLmFjY2VwdChzaWduYWwp
-CiAgICAgICAgYXNzZXJ0RXF1YWxzKEVudGVyUmVlbHMsIG91dFswXSkKICAg
-ICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEpLCBjb25maXJtZWQob3V0KSkK
-ICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludD4oKSwgY29uZmly
-bWVkKHlvdXR1YmVQYWdlKDEsIGF0ID0gcmF3VGltZSArIDEwMCkpKQogICAg
-ICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMiksIGNvbmZpcm1lZCh5b3V0dWJl
-UGFnZSgyLCBhdCA9IHJhd1RpbWUgKyA5MDApKSkKICAgIH0KCiAKICAgIEBU
-ZXN0CiAgICBmdW4gYHlvdXR1YmUgY291bnRzIHZlcnRpY2FsIHN3aXBlcyB3
-aGVuIHJlY3ljbGVyIGluZGV4ZXMgYXJlIHVuYXZhaWxhYmxlYCgpIHsKICAg
-ICAgICB2YWwgZmlyc3QgPSB5b3V0dWJlUGFnZShpbmRleCA9IC0xLCBjb3Vu
-dCA9IC0xLCBmcm9tID0gLTEsIGF0ID0gMTBfMDAwKQogICAgICAgIGFzc2Vy
-dEVxdWFscyhFbnRlclJlZWxzLCBmaXJzdFswXSkKICAgICAgICBhc3NlcnRF
-cXVhbHMobGlzdE9mKDEpLCBjb25maXJtZWQoZmlyc3QpKQogICAgICAgIGFz
-c2VydEVxdWFscyhlbXB0eUxpc3Q8SW50PigpLCBjb25maXJtZWQoeW91dHVi
-ZVBhZ2UoLTEsIC0xLCAtMSwgYXQgPSAxMF8xMDApKSkKICAgICAgICBhc3Nl
-cnRFcXVhbHMobGlzdE9mKDIpLCBjb25maXJtZWQoeW91dHViZVBhZ2UoLTEs
-IC0xLCAtMSwgYXQgPSAxMF85MDApKSkKICAgIH0KCiAgICBAVGVzdAogICAg
-ZnVuIGBpbnN0YWdyYW0gYW5kIHlvdXR1YmUga2VlcCBzZXBhcmF0ZSBzZWVu
-IGluZGV4IHNldHNgKCkgewogICAgICAgIHBhZ2UoMSkKICAgICAgICBhc3Nl
-cnRFcXVhbHMobGlzdE9mKEV4aXRSZWVscyksIGQuYWNjZXB0KFVpU2lnbmFs
-LkZvcmVncm91bmQoWU9VVFVCRV9QQUNLQUdFLCBudWxsLCB0KyspKSkKICAg
-ICAgICB2YWwgeW91dHViZSA9IHlvdXR1YmVQYWdlKDEpCiAgICAgICAgYXNz
-ZXJ0RXF1YWxzKEVudGVyUmVlbHMsIHlvdXR1YmVbMF0pCiAgICAgICAgYXNz
-ZXJ0RXF1YWxzKGxpc3RPZigxKSwgY29uZmlybWVkKHlvdXR1YmUpKQogICAg
-fQoKICAgIEBUZXN0CiAgICBmdW4gYHNjcm9sbGluZyB5b3V0dWJlIG91dHNp
-ZGUgc2hvcnRzIGV4aXRzIHNob3J0cyB0cmFja2luZ2AoKSB7CiAgICAgICAg
-eW91dHViZVBhZ2UoMSkKICAgICAgICB2YWwgb3V0ID0gZC5hY2NlcHQoCiAg
-ICAgICAgICAgIFVpU2lnbmFsLlNjcm9sbGVkKDEsIDIsIDMwLCAxMjAwLCAw
-LCAiJFlPVVRVQkVfUEFDS0FHRTppZC93YXRjaF9wbGF5ZXIiLCAiYW5kcm9p
-ZC52aWV3LlZpZXciLCB0KyspLAogICAgICAgICkKICAgICAgICBhc3NlcnRF
-cXVhbHMobGlzdE9mKEV4aXRSZWVscyksIG91dCkKICAgICAgICBhc3NlcnRG
-YWxzZShkLmluUmVlbHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVj
-b3JkZXIgZXhwb3J0IHJvdW5kLXRyaXBzIHN0cnVjdHVyZWAoKSB7CiAgICAg
-ICAgdmFsIHIgPSBTaWduYWxSZWNvcmRlcihjYXBhY2l0eSA9IDMpCiAgICAg
-ICAgcmVwZWF0KDUpIHsgaSAtPiByLnJlY29yZChVaVNpZ25hbC5TZWxlY3Rl
-ZCgieFwiJGkiLCBpLnRvTG9uZygpKSwgbGlzdE9mKEVudGVyUmVlbHMpKSB9
-CiAgICAgICAgdmFsIGpzb24gPSByLmV4cG9ydEpzb24obWFwT2YoImlnVmVy
-c2lvbiIgdG8gIjQ0NyIpKQogICAgICAgIGFzc2VydFRydWUoanNvbi5jb250
-YWlucygiXCJpZ1ZlcnNpb25cIjpcIjQ0N1wiIikpCiAgICAgICAgYXNzZXJ0
-RmFsc2UoIm9sZGVzdCBlbnRyaWVzIGV2aWN0ZWQiLCBqc29uLmNvbnRhaW5z
-KCJ4XFxcIjEiKSkKICAgICAgICBhc3NlcnRUcnVlKGpzb24uY29udGFpbnMo
-InhcXFwiNCIpKQogICAgfQp9Cg==
+package com.reeltracker.detect
+
+import com.reeltracker.detect.ReelsContext.PAGER_ID
+import com.reeltracker.detect.ReelsContext.YOUTUBE_PACKAGE
+import com.reeltracker.detect.ReelsContext.YOUTUBE_PAGER_ID
+import com.reeltracker.model.Decision
+import com.reeltracker.model.Decision.EnterReels
+import com.reeltracker.model.Decision.ExitReels
+import com.reeltracker.model.UiSignal
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class DetectorTest {
+
+    private val d = Detector()
+    private var t = 0L
+
+    private fun page(index: Int, count: Int = 30, from: Int = index, id: String? = PAGER_ID) =
+        d.accept(UiSignal.Scrolled(from, index, count, 1500, 0, id, "androidx.viewpager.widget.ViewPager", t++))
+
+    private fun youtubePage(
+        index: Int,
+        count: Int = 30,
+        from: Int = index,
+        id: String? = YOUTUBE_PAGER_ID,
+        at: Long = t++,
+    ) = d.accept(UiSignal.Scrolled(from, index, count, 1500, 0, id, "androidx.recyclerview.widget.RecyclerView", at))
+
+    private fun tab(name: String) = d.accept(UiSignal.Selected("com.instagram.android:id/$name", t++))
+
+    private fun confirmed(ds: List<Decision>) = ds.filterIsInstance<Decision.ReelConfirmed>().map { it.key }
+
+    @Test
+    fun `reels tab enters, swipes count, other tab exits`() {
+        assertEquals(listOf(EnterReels), tab("clips_tab"))
+        assertEquals(listOf(1), confirmed(page(1)))
+        assertEquals(listOf(2), confirmed(page(2)))
+        assertEquals(listOf(ExitReels), tab("feed_tab"))
+        assertFalse(d.inReels)
+    }
+
+    @Test
+    fun `first pager scroll from elsewhere enters and counts in one step`() {
+        val out = page(1)
+        assertEquals(EnterReels, out[0])
+        assertEquals(listOf(1), confirmed(out))
+    }
+
+    @Test
+    fun `repeat events for one gesture count once`() {
+        page(1)
+        assertEquals(emptyList<Int>(), confirmed(page(1)))
+        assertEquals(emptyList<Int>(), confirmed(page(1)))
+    }
+
+    @Test
+    fun `swiping back and forward again does not recount`() {
+        page(1); page(2); page(3)
+        assertEquals(emptyList<Int>(), confirmed(page(2)))
+        assertEquals(emptyList<Int>(), confirmed(page(3)))
+        assertEquals(listOf(4), confirmed(page(4)))
+    }
+
+    @Test
+    fun `range-reporting pager mid-swipe does not count until settled`() {
+        page(1)
+        assertEquals(emptyList<Int>(), confirmed(page(index = 2, from = 1)))
+        assertEquals(emptyList<Int>(), confirmed(page(1))) // bounced back
+        assertEquals(listOf(2), confirmed(page(2)))
+    }
+
+    @Test
+    fun `session split by a dialog does not recount old reels`() {
+        page(1); page(2)
+        assertEquals(listOf(ExitReels), d.accept(UiSignal.WindowState("some.CommentsDialog", 0, t++)))
+        val back = page(2)
+        assertEquals(EnterReels, back[0])
+        assertEquals(emptyList<Int>(), confirmed(back))
+    }
+
+    @Test
+    fun `fresh feed starts a new epoch with distinct keys`() {
+        page(5, count = 30); page(6, count = 30)
+        val keys = confirmed(page(1, count = 8))
+        assertEquals(1, keys.size)
+        assertTrue("key must not collide with index 1 of the old feed", keys[0] != 1)
+    }
+
+    @Test
+    fun `item removed while moving forward is not a fresh feed`() {
+        page(5, count = 30)
+        assertEquals(listOf(6), confirmed(page(6, count = 29)))
+        assertEquals(emptyList<Int>(), confirmed(page(5, count = 29)))
+    }
+
+    @Test
+    fun `missing indices mid-session stop counting`() {
+        page(1)
+        assertEquals(listOf(ExitReels), page(-1, count = -1, from = -1))
+        assertFalse(d.inReels)
+    }
+
+    @Test
+    fun `scrolls from other lists are ignored`() {
+        tab("clips_tab")
+        assertEquals(emptyList<Decision>(), page(5, id = "android:id/list"))
+    }
+
+    @Test
+    fun `leaving instagram exits, system ui does not`() {
+        page(1)
+        assertEquals(emptyList<Decision>(), d.accept(UiSignal.Foreground("com.android.systemui", null, t++)))
+        assertTrue(d.inReels)
+        assertEquals(listOf(ExitReels), d.accept(UiSignal.Foreground("com.android.launcher3", null, t++)))
+    }
+
+    @Test
+    fun `brainrot overlay keeps reels, brainrot app exits`() {
+        page(1)
+        assertEquals(emptyList<Decision>(), d.accept(UiSignal.Foreground("com.reeltracker", "android.widget.FrameLayout", t++)))
+        assertTrue(d.inReels)
+        assertEquals(listOf(ExitReels), d.accept(UiSignal.Foreground("com.reeltracker", "com.reeltracker.ui.MainActivity", t++)))
+    }
+
+    @Test
+    fun `main activity window state keeps us in reels`() {
+        page(1)
+        assertEquals(
+            emptyList<Decision>(),
+            d.accept(UiSignal.WindowState("com.instagram.mainactivity.InstagramMainActivity", 0, t++)),
+        )
+        assertTrue(d.inReels)
+    }
+
+    @Test
+    fun `youtube shorts uses the same index counter`() {
+        val rawTime = t++
+        val raw = RawEvent(
+            type = SignalMapper.TYPE_VIEW_SCROLLED,
+            pkg = YOUTUBE_PACKAGE,
+            cls = "androidx.recyclerview.widget.RecyclerView",
+            fromIndex = 1,
+            toIndex = 1,
+            itemCount = 30,
+            scrollDeltaY = 1500,
+            scrollY = 0,
+            sourceId = YOUTUBE_PAGER_ID,
+            sourceClass = "androidx.recyclerview.widget.RecyclerView",
+            descHash = 0,
+            t = rawTime,
+        )
+        assertTrue(SignalMapper.needsSource(SignalMapper.TYPE_VIEW_SCROLLED, YOUTUBE_PACKAGE))
+        val signal = SignalMapper.map(raw) as UiSignal.Scrolled
+        val out = d.accept(signal)
+        assertEquals(EnterReels, out[0])
+        assertEquals(listOf(1), confirmed(out))
+        assertEquals(emptyList<Int>(), confirmed(youtubePage(1, at = rawTime + 100)))
+        assertEquals(listOf(2), confirmed(youtubePage(2, at = rawTime + 900)))
+    }
+
+ 
+    @Test
+    fun `youtube counts vertical swipes when recycler indexes are unavailable`() {
+        val first = youtubePage(index = -1, count = -1, from = -1, at = 10_000)
+        assertEquals(EnterReels, first[0])
+        assertEquals(listOf(1), confirmed(first))
+        assertEquals(emptyList<Int>(), confirmed(youtubePage(-1, -1, -1, at = 10_100)))
+        assertEquals(listOf(2), confirmed(youtubePage(-1, -1, -1, at = 10_900)))
+    }
+
+    @Test
+    fun `instagram and youtube keep separate seen index sets`() {
+        page(1)
+        assertEquals(listOf(ExitReels), d.accept(UiSignal.Foreground(YOUTUBE_PACKAGE, null, t++)))
+        val youtube = youtubePage(1)
+        assertEquals(EnterReels, youtube[0])
+        assertEquals(listOf(1), confirmed(youtube))
+    }
+
+    @Test
+    fun `scrolling youtube outside shorts exits shorts tracking`() {
+        youtubePage(1)
+        val out = d.accept(
+            UiSignal.Scrolled(1, 2, 30, 1200, 0, "$YOUTUBE_PACKAGE:id/watch_player", "android.view.View", t++),
+        )
+        assertEquals(listOf(ExitReels), out)
+        assertFalse(d.inReels)
+    }
+
+    @Test
+    fun `recorder export round-trips structure`() {
+        val r = SignalRecorder(capacity = 3)
+        repeat(5) { i -> r.record(UiSignal.Selected("x\"$i", i.toLong()), listOf(EnterReels)) }
+        val json = r.exportJson(mapOf("igVersion" to "447"))
+        assertTrue(json.contains("\"igVersion\":\"447\""))
+        assertFalse("oldest entries evicted", json.contains("x\\\"1"))
+        assertTrue(json.contains("x\\\"4"))
+    }
+}
