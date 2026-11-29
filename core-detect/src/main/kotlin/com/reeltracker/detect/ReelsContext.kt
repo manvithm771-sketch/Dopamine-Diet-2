@@ -1,68 +1,70 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgovKioKICogSWRlbnRp
-ZmllcnMgZm9yIHRoZSBzaG9ydC1mb3JtIHZpZGVvIGZlZWRzIHN1cHBvcnRl
-ZCBieSB0aGUgY291bnRlci4KICoKICogSW5zdGFncmFtJ3MgaWRlbnRpZmll
-cnMgd2VyZSBvYnNlcnZlZCBpbiB0aGUgb3JpZ2luYWwgTTAgY2FwdHVyZS4K
-ICogWW91VHViZSBTaG9ydHMgdXNlcyBpdHMgU2hvcnRzIHJlY3ljbGVyL3Jv
-b3QgaWRlbnRpZmllcnMuIEFwcCB1cGRhdGVzIGNhbiBjaGFuZ2UKICogdGhl
-c2UgaW50ZXJuYWwgSURzLCBzbyBrZWVwIHRoZSBpZGVudGlmaWVycyBpc29s
-YXRlZCBoZXJlLgogKi8Kb2JqZWN0IFJlZWxzQ29udGV4dCB7CiAgICBjb25z
-dCB2YWwgUEFDS0FHRSA9ICJjb20uaW5zdGFncmFtLmFuZHJvaWQiCiAgICBj
-b25zdCB2YWwgWU9VVFVCRV9QQUNLQUdFID0gImNvbS5nb29nbGUuYW5kcm9p
-ZC55b3V0dWJlIgoKICAgIHByaXZhdGUgY29uc3QgdmFsIElEID0gIiRQQUNL
-QUdFOmlkLyIKICAgIGNvbnN0IHZhbCBQQUdFUl9JRCA9ICIke0lEfWNsaXBz
-X3ZpZXdlcl92aWV3X3BhZ2VyIgogICAgY29uc3QgdmFsIFJFRUxTX1RBQl9J
-RCA9ICIke0lEfWNsaXBzX3RhYiIKCiAgICBjb25zdCB2YWwgWU9VVFVCRV9Q
-QUdFUl9JRCA9ICIkWU9VVFVCRV9QQUNLQUdFOmlkL3JlZWxfcmVjeWNsZXIi
-CgogICAgcHJpdmF0ZSB2YWwgeW91dHViZVNob3J0c1BhZ2VySWRzID0gc2V0
-T2YoCiAgICAgICAgWU9VVFVCRV9QQUdFUl9JRCwKICAgICAgICAiJFlPVVRV
-QkVfUEFDS0FHRTppZC9yZWVsX3dhdGNoX2ZyYWdtZW50X3Jvb3QiLAogICAg
-KQoKICAgIC8qKiBCb3R0b20tbmF2IHRhYiBpZHMgbG9vayBsaWtlIGBmZWVk
-X3RhYmAsIGBzZWFyY2hfdGFiYCwgYHByb2ZpbGVfdGFiYC4gKi8KICAgIHBy
-aXZhdGUgdmFsIHRhYklkID0gUmVnZXgoIiIiXiR7UmVnZXguZXNjYXBlKElE
-KX1cdytfdGFiJCIiIikKCiAgICAvKiogV2luZG93cyBpbnNpZGUgSW5zdGFn
-cmFtIHRoYXQgZG9uJ3QgbWVhbiB3ZSd2ZSBsZWZ0IFJlZWxzLiAqLwogICAg
-cHJpdmF0ZSB2YWwgaG9zdFdpbmRvd3MgPSBzZXRPZigiY29tLmluc3RhZ3Jh
-bS5tYWluYWN0aXZpdHkuSW5zdGFncmFtTWFpbkFjdGl2aXR5IikKCiAgICAv
-KiogV2luZG93cyBmcm9tIG90aGVyIHBhY2thZ2VzIHRoYXQgZmxvYXQgb3Zl
-ciBlaXRoZXIgdHJhY2tlZCBhcHAuICovCiAgICBwcml2YXRlIHZhbCBvdmVy
-bGF5UGFja2FnZXMgPSBzZXRPZigiY29tLmFuZHJvaWQuc3lzdGVtdWkiLCAi
-Y29tLnJlZWx0cmFja2VyIikKCiAgICBmdW4gaXNUcmFja2VkUGFja2FnZShw
-a2c6IFN0cmluZz8pOiBCb29sZWFuID0KICAgICAgICBwa2cgPT0gUEFDS0FH
-RSB8fCBwa2cgPT0gWU9VVFVCRV9QQUNLQUdFCgogICAgZnVuIHBhY2thZ2VG
-cm9tU291cmNlKHNvdXJjZUlkOiBTdHJpbmc/KTogU3RyaW5nPyA9IHdoZW4g
-ewogICAgICAgIHNvdXJjZUlkPy5zdGFydHNXaXRoKElEKSA9PSB0cnVlIC0+
-IFBBQ0tBR0UKICAgICAgICBzb3VyY2VJZD8uc3RhcnRzV2l0aCgiJFlPVVRV
-QkVfUEFDS0FHRTppZC8iKSA9PSB0cnVlIC0+IFlPVVRVQkVfUEFDS0FHRQog
-ICAgICAgIGVsc2UgLT4gbnVsbAogICAgfQoKICAgIGZ1biBpc1BhZ2VyKHNv
-dXJjZUlkOiBTdHJpbmc/LCBzb3VyY2VDbGFzczogU3RyaW5nPyA9IG51bGws
-IGRlbHRhWTogSW50ID0gMCk6IEJvb2xlYW4gewogICAgICAgIGlmIChzb3Vy
-Y2VJZCA9PSBQQUdFUl9JRCB8fCBzb3VyY2VJZCBpbiB5b3V0dWJlU2hvcnRz
-UGFnZXJJZHMpIHJldHVybiB0cnVlCiAgICAgICAgaWYgKCFpc1lvdVR1YmVT
-b3VyY2Uoc291cmNlSWQpKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgaWQg
-PSBzb3VyY2VJZC5vckVtcHR5KCkubG93ZXJjYXNlKCkKICAgICAgICB2YWwg
-Y2xzID0gc291cmNlQ2xhc3Mub3JFbXB0eSgpLmxvd2VyY2FzZSgpCiAgICAg
-ICAgLy8gWW91VHViZSBjaGFuZ2VzIGludGVybmFsIHJlc291cmNlIElEcyBi
-ZXR3ZWVuIGFwcCB2ZXJzaW9ucy4gS2VlcCBkZXRlY3Rpb24KICAgICAgICAv
-LyBzY29wZWQgdG8gaXRzIHNob3J0LWZvcm0gcGxheWVyL3JlZWwgdmlld3Mg
-YW5kIHZlcnRpY2FsbHkgc2Nyb2xsaW5nIGNvbnRhaW5lcnMuCiAgICAgICAg
-dmFsIHNob3J0VmlldyA9IGlkLmNvbnRhaW5zKCJyZWVsIikgfHwgaWQuY29u
-dGFpbnMoInNob3J0IikKICAgICAgICB2YWwgc2Nyb2xsQ29udGFpbmVyID0g
-Y2xzLmNvbnRhaW5zKCJyZWN5Y2xlcnZpZXciKSB8fAogICAgICAgICAgICBj
-bHMuY29udGFpbnMoInZpZXdwYWdlciIpIHx8IGNscy5jb250YWlucygic2Ny
-b2xsdmlldyIpCiAgICAgICAgcmV0dXJuIHNob3J0VmlldyAmJiAoc2Nyb2xs
-Q29udGFpbmVyIHx8IGRlbHRhWSAhPSAwKQogICAgfQoKICAgIGZ1biBpc1lv
-dVR1YmVTb3VyY2Uoc291cmNlSWQ6IFN0cmluZz8pOiBCb29sZWFuID0KICAg
-ICAgICBzb3VyY2VJZD8uc3RhcnRzV2l0aCgiJFlPVVRVQkVfUEFDS0FHRTpp
-ZC8iKSA9PSB0cnVlCgogICAgZnVuIGlzUmVlbHNUYWIoc291cmNlSWQ6IFN0
-cmluZz8pOiBCb29sZWFuID0gc291cmNlSWQgPT0gUkVFTFNfVEFCX0lECgog
-ICAgZnVuIGlzT3RoZXJUYWIoc291cmNlSWQ6IFN0cmluZz8pOiBCb29sZWFu
-ID0KICAgICAgICBzb3VyY2VJZCAhPSBudWxsICYmIHNvdXJjZUlkICE9IFJF
-RUxTX1RBQl9JRCAmJiB0YWJJZC5tYXRjaGVzKHNvdXJjZUlkKQoKICAgIGZ1
-biBpc0hvc3RXaW5kb3coY2xzOiBTdHJpbmc/KTogQm9vbGVhbiA9IGNscyBp
-biBob3N0V2luZG93cwoKICAgIC8qKiBNYW52aXRoWCdzIG93biBzY3JlZW4g
-cmVwbGFjZXMgdGhlIHRyYWNrZWQgYXBwOyBpdHMgb3ZlcmxheSBkb2VzIG5v
-dC4gKi8KICAgIHByaXZhdGUgY29uc3QgdmFsIE9XTl9BQ1RJVklUWSA9ICJj
-b20ucmVlbHRyYWNrZXIudWkuTWFpbkFjdGl2aXR5IgoKICAgIGZ1biBpc092
-ZXJsYXkocGtnOiBTdHJpbmcsIGNsczogU3RyaW5nPyk6IEJvb2xlYW4gPSBw
-a2cgaW4gb3ZlcmxheVBhY2thZ2VzICYmIGNscyAhPSBPV05fQUNUSVZJVFkK
-fQo=
+package com.reeltracker.detect
+
+/**
+ * Identifiers for the short-form video feeds supported by the counter.
+ *
+ * Instagram's identifiers were observed in the original M0 capture.
+ * YouTube Shorts uses its Shorts recycler/root identifiers. App updates can change
+ * these internal IDs, so keep the identifiers isolated here.
+ */
+object ReelsContext {
+    const val PACKAGE = "com.instagram.android"
+    const val YOUTUBE_PACKAGE = "com.google.android.youtube"
+
+    private const val ID = "$PACKAGE:id/"
+    const val PAGER_ID = "${ID}clips_viewer_view_pager"
+    const val REELS_TAB_ID = "${ID}clips_tab"
+
+    const val YOUTUBE_PAGER_ID = "$YOUTUBE_PACKAGE:id/reel_recycler"
+
+    private val youtubeShortsPagerIds = setOf(
+        YOUTUBE_PAGER_ID,
+        "$YOUTUBE_PACKAGE:id/reel_watch_fragment_root",
+    )
+
+    /** Bottom-nav tab ids look like `feed_tab`, `search_tab`, `profile_tab`. */
+    private val tabId = Regex("""^${Regex.escape(ID)}\w+_tab$""")
+
+    /** Windows inside Instagram that don't mean we've left Reels. */
+    private val hostWindows = setOf("com.instagram.mainactivity.InstagramMainActivity")
+
+    /** Windows from other packages that float over either tracked app. */
+    private val overlayPackages = setOf("com.android.systemui", "com.reeltracker")
+
+    fun isTrackedPackage(pkg: String?): Boolean =
+        pkg == PACKAGE || pkg == YOUTUBE_PACKAGE
+
+    fun packageFromSource(sourceId: String?): String? = when {
+        sourceId?.startsWith(ID) == true -> PACKAGE
+        sourceId?.startsWith("$YOUTUBE_PACKAGE:id/") == true -> YOUTUBE_PACKAGE
+        else -> null
+    }
+
+    fun isPager(sourceId: String?, sourceClass: String? = null, deltaY: Int = 0): Boolean {
+        if (sourceId == PAGER_ID || sourceId in youtubeShortsPagerIds) return true
+        if (!isYouTubeSource(sourceId)) return false
+        val id = sourceId.orEmpty().lowercase()
+        val cls = sourceClass.orEmpty().lowercase()
+        // YouTube changes internal resource IDs between app versions. Keep detection
+        // scoped to its short-form player/reel views and vertically scrolling containers.
+        val shortView = id.contains("reel") || id.contains("short")
+        val scrollContainer = cls.contains("recyclerview") ||
+            cls.contains("viewpager") || cls.contains("scrollview")
+        return shortView && (scrollContainer || deltaY != 0)
+    }
+
+    fun isYouTubeSource(sourceId: String?): Boolean =
+        sourceId?.startsWith("$YOUTUBE_PACKAGE:id/") == true
+
+    fun isReelsTab(sourceId: String?): Boolean = sourceId == REELS_TAB_ID
+
+    fun isOtherTab(sourceId: String?): Boolean =
+        sourceId != null && sourceId != REELS_TAB_ID && tabId.matches(sourceId)
+
+    fun isHostWindow(cls: String?): Boolean = cls in hostWindows
+
+    /** ManvithX's own screen replaces the tracked app; its overlay does not. */
+    private const val OWN_ACTIVITY = "com.reeltracker.ui.MainActivity"
+
+    fun isOverlay(pkg: String, cls: String?): Boolean = pkg in overlayPackages && cls != OWN_ACTIVITY
+}

@@ -1,61 +1,73 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNr
-ZXIubW9kZWwuVWlTaWduYWwKCi8qKgogKiBDb3VudHMgYSBzZXR0bGVkIHBh
-Z2VyIGluZGV4IG9uY2UgcGVyIGZlZWQuIEluc3RhZ3JhbSBhbmQgWW91VHVi
-ZSBrZWVwIGluZGVwZW5kZW50IGhpc3Rvcmllcy4KICovCmNsYXNzIEluZGV4
-U3RyYXRlZ3kgOiBEZXRlY3Rpb25TdHJhdGVneSB7CiAgICBvdmVycmlkZSB2
-YWwgaWQgPSAiaW5kZXgtdjEiCgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEZl
-ZWRTdGF0ZSgKICAgICAgICB2YWwgc2VlbjogSGFzaFNldDxJbnQ+ID0gSGFz
-aFNldCgpLAogICAgICAgIHZhciBlcG9jaDogSW50ID0gMCwKICAgICAgICB2
-YXIgbGFzdEluZGV4OiBJbnQgPSAtMSwKICAgICAgICB2YXIgbGFzdEl0ZW1D
-b3VudDogSW50ID0gLTEsCiAgICAgICAgdmFyIGxhc3RZb3VUdWJlU3dpcGVB
-dDogTG9uZyA9IExvbmcuTUlOX1ZBTFVFLAogICAgICAgIHZhciB5b3V0dWJl
-U2VxdWVuY2U6IEludCA9IDAsCiAgICApCgogICAgcHJpdmF0ZSB2YWwgZmVl
-ZHMgPSBIYXNoTWFwPFN0cmluZywgRmVlZFN0YXRlPigpCgogICAgb3ZlcnJp
-ZGUgZnVuIHN1cHBvcnRzKHByb2JlOiBTaWduYWxQcm9iZSk6IEJvb2xlYW4g
-ewogICAgICAgIHZhbCBzID0gcHJvYmUubGFzdFBhZ2VyU2Nyb2xsKCkgPzog
-cmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHlvdXR1YmUgPSBSZWVsc0NvbnRl
-eHQucGFja2FnZUZyb21Tb3VyY2Uocy5zb3VyY2VJZCkgPT0gUmVlbHNDb250
-ZXh0LllPVVRVQkVfUEFDS0FHRQogICAgICAgIHJldHVybiBpZiAoeW91dHVi
-ZSkgcy5kZWx0YVkgIT0gMCBlbHNlIHMudG9JbmRleCA+PSAwICYmIHMuaXRl
-bUNvdW50ID49IDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYWNjZXB0KHNp
-Z25hbDogVWlTaWduYWwuU2Nyb2xsZWQpOiBEZWNpc2lvbiB7CiAgICAgICAg
-dmFsIGFwcCA9IFJlZWxzQ29udGV4dC5wYWNrYWdlRnJvbVNvdXJjZShzaWdu
-YWwuc291cmNlSWQpID86IHJldHVybiBEZWNpc2lvbi5FeGl0UmVlbHMKICAg
-ICAgICB2YWwgc3RhdGUgPSBmZWVkcy5nZXRPclB1dChhcHApIHsgRmVlZFN0
-YXRlKCkgfQoKICAgICAgICBpZiAoYXBwID09IFJlZWxzQ29udGV4dC5ZT1VU
-VUJFX1BBQ0tBR0UpIHsKICAgICAgICAgICAgLy8gU2hvcnRzIG9mdGVuIHJl
-Y3ljbGUgb25lIGl0ZW0gYW5kIHJlcG9ydCAtMS8wIGluZGV4ZXMuIENvdW50
-IGEgdmVydGljYWwKICAgICAgICAgICAgLy8gc3dpcGUgb25jZSwgc3VwcHJl
-c3NpbmcgcmVwZWF0ZWQgYWNjZXNzaWJpbGl0eSBldmVudHMgZnJvbSB0aGUg
-c2FtZSBnZXN0dXJlLgogICAgICAgICAgICBpZiAoc2lnbmFsLmRlbHRhWSA9
-PSAwKSByZXR1cm4gRGVjaXNpb24uSWdub3JlCiAgICAgICAgICAgIGlmIChz
-dGF0ZS5sYXN0WW91VHViZVN3aXBlQXQgIT0gTG9uZy5NSU5fVkFMVUUgJiYK
-ICAgICAgICAgICAgICAgIHNpZ25hbC50IC0gc3RhdGUubGFzdFlvdVR1YmVT
-d2lwZUF0IDwgWU9VVFVCRV9TV0lQRV9ERUJPVU5DRV9NUwogICAgICAgICAg
-ICApIHJldHVybiBEZWNpc2lvbi5JZ25vcmUKICAgICAgICAgICAgc3RhdGUu
-bGFzdFlvdVR1YmVTd2lwZUF0ID0gc2lnbmFsLnQKICAgICAgICAgICAgc3Rh
-dGUueW91dHViZVNlcXVlbmNlKysKICAgICAgICAgICAgcmV0dXJuIERlY2lz
-aW9uLlJlZWxDb25maXJtZWQoCiAgICAgICAgICAgICAgICBrZXkgPSBzdGF0
-ZS5lcG9jaCAqIEVQT0NIX1NUUklERSArIHN0YXRlLnlvdXR1YmVTZXF1ZW5j
-ZSwKICAgICAgICAgICAgICAgIHN0cmF0ZWd5SWQgPSAiJGlkQCRhcHAiLAog
-ICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBpZiAoc2lnbmFsLnRv
-SW5kZXggPCAwIHx8IHNpZ25hbC5pdGVtQ291bnQgPCAwKSByZXR1cm4gRGVj
-aXNpb24uRXhpdFJlZWxzCiAgICAgICAgaWYgKHNpZ25hbC5mcm9tSW5kZXgg
-Pj0gMCAmJiBzaWduYWwuZnJvbUluZGV4ICE9IHNpZ25hbC50b0luZGV4KSBy
-ZXR1cm4gRGVjaXNpb24uSWdub3JlCgogICAgICAgIGlmIChzaWduYWwuaXRl
-bUNvdW50IDwgc3RhdGUubGFzdEl0ZW1Db3VudCAmJiBzaWduYWwudG9JbmRl
-eCA8IHN0YXRlLmxhc3RJbmRleCkgewogICAgICAgICAgICBzdGF0ZS5lcG9j
-aCsrCiAgICAgICAgICAgIHN0YXRlLnNlZW4uY2xlYXIoKQogICAgICAgIH0K
-ICAgICAgICBzdGF0ZS5sYXN0SXRlbUNvdW50ID0gc2lnbmFsLml0ZW1Db3Vu
-dAogICAgICAgIHN0YXRlLmxhc3RJbmRleCA9IHNpZ25hbC50b0luZGV4Cgog
-ICAgICAgIGlmICghc3RhdGUuc2Vlbi5hZGQoc2lnbmFsLnRvSW5kZXgpKSBy
-ZXR1cm4gRGVjaXNpb24uSWdub3JlCiAgICAgICAgcmV0dXJuIERlY2lzaW9u
-LlJlZWxDb25maXJtZWQoCiAgICAgICAgICAgIGtleSA9IHN0YXRlLmVwb2No
-ICogRVBPQ0hfU1RSSURFICsgc2lnbmFsLnRvSW5kZXgsCiAgICAgICAgICAg
-IHN0cmF0ZWd5SWQgPSAiJGlkQCRhcHAiLAogICAgICAgICkKICAgIH0KCiAg
-ICBvdmVycmlkZSBmdW4gcmVzZXQoKSB7CiAgICAgICAgZmVlZHMuY2xlYXIo
-KQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAg
-ICAgY29uc3QgdmFsIEVQT0NIX1NUUklERSA9IDEwMF8wMDAKICAgICAgICBj
-b25zdCB2YWwgWU9VVFVCRV9TV0lQRV9ERUJPVU5DRV9NUyA9IDcwMEwKICAg
-IH0KfQo=
+package com.reeltracker.detect
+
+import com.reeltracker.model.Decision
+import com.reeltracker.model.UiSignal
+
+/**
+ * Counts a settled pager index once per feed. Instagram and YouTube keep independent histories.
+ */
+class IndexStrategy : DetectionStrategy {
+    override val id = "index-v1"
+
+    private data class FeedState(
+        val seen: HashSet<Int> = HashSet(),
+        var epoch: Int = 0,
+        var lastIndex: Int = -1,
+        var lastItemCount: Int = -1,
+        var lastYouTubeSwipeAt: Long = Long.MIN_VALUE,
+        var youtubeSequence: Int = 0,
+    )
+
+    private val feeds = HashMap<String, FeedState>()
+
+    override fun supports(probe: SignalProbe): Boolean {
+        val s = probe.lastPagerScroll() ?: return false
+        val youtube = ReelsContext.packageFromSource(s.sourceId) == ReelsContext.YOUTUBE_PACKAGE
+        return if (youtube) s.deltaY != 0 else s.toIndex >= 0 && s.itemCount >= 0
+    }
+
+    override fun accept(signal: UiSignal.Scrolled): Decision {
+        val app = ReelsContext.packageFromSource(signal.sourceId) ?: return Decision.ExitReels
+        val state = feeds.getOrPut(app) { FeedState() }
+
+        if (app == ReelsContext.YOUTUBE_PACKAGE) {
+            // Shorts often recycle one item and report -1/0 indexes. Count a vertical
+            // swipe once, suppressing repeated accessibility events from the same gesture.
+            if (signal.deltaY == 0) return Decision.Ignore
+            if (state.lastYouTubeSwipeAt != Long.MIN_VALUE &&
+                signal.t - state.lastYouTubeSwipeAt < YOUTUBE_SWIPE_DEBOUNCE_MS
+            ) return Decision.Ignore
+            state.lastYouTubeSwipeAt = signal.t
+            state.youtubeSequence++
+            return Decision.ReelConfirmed(
+                key = state.epoch * EPOCH_STRIDE + state.youtubeSequence,
+                strategyId = "$id@$app",
+            )
+        }
+
+        if (signal.toIndex < 0 || signal.itemCount < 0) return Decision.ExitReels
+        if (signal.fromIndex >= 0 && signal.fromIndex != signal.toIndex) return Decision.Ignore
+
+        if (signal.itemCount < state.lastItemCount && signal.toIndex < state.lastIndex) {
+            state.epoch++
+            state.seen.clear()
+        }
+        state.lastItemCount = signal.itemCount
+        state.lastIndex = signal.toIndex
+
+        if (!state.seen.add(signal.toIndex)) return Decision.Ignore
+        return Decision.ReelConfirmed(
+            key = state.epoch * EPOCH_STRIDE + signal.toIndex,
+            strategyId = "$id@$app",
+        )
+    }
+
+    override fun reset() {
+        feeds.clear()
+    }
+
+    private companion object {
+        const val EPOCH_STRIDE = 100_000
+        const val YOUTUBE_SWIPE_DEBOUNCE_MS = 700L
+    }
+}

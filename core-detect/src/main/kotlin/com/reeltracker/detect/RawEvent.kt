@@ -1,40 +1,56 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLlVpU2lnbmFsCgovKioKICogRmxhdCBjb3B5IG9m
-IHRoZSBBY2Nlc3NpYmlsaXR5RXZlbnQgZmllbGRzIHdlIHJlYWQuIFRoZSBz
-ZXJ2aWNlIGZpbGxzIGl0IGZyb20gdGhlIGxpdmUgZXZlbnQ7CiAqIHJlcGxh
-eSB0ZXN0cyBmaWxsIGl0IGZyb20gYSBjYXB0dXJlLiBPbmUgbWFwcGluZywg
-dHdvIHNvdXJjZXMsIHNvIHRlc3RzIGV4ZXJjaXNlIHRoZSBzYW1lIHBhdGgu
-CiAqLwpkYXRhIGNsYXNzIFJhd0V2ZW50KAogICAgdmFsIHR5cGU6IEludCwK
-ICAgIHZhbCBwa2c6IFN0cmluZz8sCiAgICB2YWwgY2xzOiBTdHJpbmc/LAog
-ICAgdmFsIGZyb21JbmRleDogSW50LAogICAgdmFsIHRvSW5kZXg6IEludCwK
-ICAgIHZhbCBpdGVtQ291bnQ6IEludCwKICAgIHZhbCBzY3JvbGxEZWx0YVk6
-IEludCwKICAgIHZhbCBzY3JvbGxZOiBJbnQsCiAgICB2YWwgc291cmNlSWQ6
-IFN0cmluZz8sCiAgICB2YWwgc291cmNlQ2xhc3M6IFN0cmluZz8sCiAgICB2
-YWwgZGVzY0hhc2g6IEludCwKICAgIHZhbCB0OiBMb25nLAopCgpvYmplY3Qg
-U2lnbmFsTWFwcGVyIHsKICAgIC8vIE1pcnJvcnMgb2YgYW5kcm9pZC52aWV3
-LmFjY2Vzc2liaWxpdHkuQWNjZXNzaWJpbGl0eUV2ZW50IGNvbnN0YW50cy4K
-ICAgIGNvbnN0IHZhbCBUWVBFX1ZJRVdfU0VMRUNURUQgPSAweDQKICAgIGNv
-bnN0IHZhbCBUWVBFX1dJTkRPV19TVEFURV9DSEFOR0VEID0gMHgyMAogICAg
-Y29uc3QgdmFsIFRZUEVfVklFV19TQ1JPTExFRCA9IDB4MTAwMAoKICAgIC8q
-KiBUcnVlIHdoZW4gdGhlIGV2ZW50IG5lZWRzIGBldmVudC5zb3VyY2VgIHJl
-YWQgdG8gYmUgbWFwcGVkLiAqLwogICAgZnVuIG5lZWRzU291cmNlKHR5cGU6
-IEludCwgcGtnOiBTdHJpbmc/KTogQm9vbGVhbiA9IHdoZW4gKHR5cGUpIHsK
-ICAgICAgICBUWVBFX1ZJRVdfU0NST0xMRUQgLT4gUmVlbHNDb250ZXh0Lmlz
-VHJhY2tlZFBhY2thZ2UocGtnKQogICAgICAgIFRZUEVfVklFV19TRUxFQ1RF
-RCAtPiBwa2cgPT0gUmVlbHNDb250ZXh0LlBBQ0tBR0UKICAgICAgICBlbHNl
-IC0+IGZhbHNlCiAgICB9CgogICAgZnVuIG1hcChlOiBSYXdFdmVudCk6IFVp
-U2lnbmFsPyA9IHdoZW4gKGUudHlwZSkgewogICAgICAgIFRZUEVfV0lORE9X
-X1NUQVRFX0NIQU5HRUQgLT4gd2hlbiAoZS5wa2cpIHsKICAgICAgICAgICAg
-bnVsbCAtPiBudWxsCiAgICAgICAgICAgIFJlZWxzQ29udGV4dC5QQUNLQUdF
-IC0+IFVpU2lnbmFsLldpbmRvd1N0YXRlKGUuY2xzLCBlLmRlc2NIYXNoLCBl
-LnQpCiAgICAgICAgICAgIGVsc2UgLT4gVWlTaWduYWwuRm9yZWdyb3VuZChl
-LnBrZywgZS5jbHMsIGUudCkKICAgICAgICB9CgogICAgICAgIFRZUEVfVklF
-V19TQ1JPTExFRCAtPgogICAgICAgICAgICBpZiAoIVJlZWxzQ29udGV4dC5p
-c1RyYWNrZWRQYWNrYWdlKGUucGtnKSkgbnVsbAogICAgICAgICAgICBlbHNl
-IFVpU2lnbmFsLlNjcm9sbGVkKAogICAgICAgICAgICAgICAgZS5mcm9tSW5k
-ZXgsIGUudG9JbmRleCwgZS5pdGVtQ291bnQsIGUuc2Nyb2xsRGVsdGFZLCBl
-LnNjcm9sbFksCiAgICAgICAgICAgICAgICBlLnNvdXJjZUlkLCBlLnNvdXJj
-ZUNsYXNzLCBlLnQsCiAgICAgICAgICAgICkKCiAgICAgICAgVFlQRV9WSUVX
-X1NFTEVDVEVEIC0+CiAgICAgICAgICAgIGlmIChlLnBrZyAhPSBSZWVsc0Nv
-bnRleHQuUEFDS0FHRSkgbnVsbCBlbHNlIFVpU2lnbmFsLlNlbGVjdGVkKGUu
-c291cmNlSWQsIGUudCkKCiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9Cn0K
+package com.reeltracker.detect
+
+import com.reeltracker.model.UiSignal
+
+/**
+ * Flat copy of the AccessibilityEvent fields we read. The service fills it from the live event;
+ * replay tests fill it from a capture. One mapping, two sources, so tests exercise the same path.
+ */
+data class RawEvent(
+    val type: Int,
+    val pkg: String?,
+    val cls: String?,
+    val fromIndex: Int,
+    val toIndex: Int,
+    val itemCount: Int,
+    val scrollDeltaY: Int,
+    val scrollY: Int,
+    val sourceId: String?,
+    val sourceClass: String?,
+    val descHash: Int,
+    val t: Long,
+)
+
+object SignalMapper {
+    // Mirrors of android.view.accessibility.AccessibilityEvent constants.
+    const val TYPE_VIEW_SELECTED = 0x4
+    const val TYPE_WINDOW_STATE_CHANGED = 0x20
+    const val TYPE_VIEW_SCROLLED = 0x1000
+
+    /** True when the event needs `event.source` read to be mapped. */
+    fun needsSource(type: Int, pkg: String?): Boolean = when (type) {
+        TYPE_VIEW_SCROLLED -> ReelsContext.isTrackedPackage(pkg)
+        TYPE_VIEW_SELECTED -> pkg == ReelsContext.PACKAGE
+        else -> false
+    }
+
+    fun map(e: RawEvent): UiSignal? = when (e.type) {
+        TYPE_WINDOW_STATE_CHANGED -> when (e.pkg) {
+            null -> null
+            ReelsContext.PACKAGE -> UiSignal.WindowState(e.cls, e.descHash, e.t)
+            else -> UiSignal.Foreground(e.pkg, e.cls, e.t)
+        }
+
+        TYPE_VIEW_SCROLLED ->
+            if (!ReelsContext.isTrackedPackage(e.pkg)) null
+            else UiSignal.Scrolled(
+                e.fromIndex, e.toIndex, e.itemCount, e.scrollDeltaY, e.scrollY,
+                e.sourceId, e.sourceClass, e.t,
+            )
+
+        TYPE_VIEW_SELECTED ->
+            if (e.pkg != ReelsContext.PACKAGE) null else UiSignal.Selected(e.sourceId, e.t)
+
+        else -> null
+    }
+}

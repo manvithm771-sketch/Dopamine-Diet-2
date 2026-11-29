@@ -1,77 +1,108 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNr
-ZXIubW9kZWwuVWlTaWduYWwKCi8qKgogKiBPVVRTSURFIDwtPiBTSE9SVC1G
-T1JNIEZFRUQgc3RhdGUgbWFjaGluZS4gUHVyZTogbm8gQW5kcm9pZCwgbm8g
-SS9PLCBubyBjbG9ja3Mgb2YgaXRzIG93bi4KICoKICogQWNjdXJhY3kgcG9s
-aWN5IChkZXNpZ24gc2VjdGlvbiA5KTogd2hlbmV2ZXIgd2UgY2FuJ3QgYmUg
-c3VyZSB3ZSdyZSBpbiBhIHRyYWNrZWQgZmVlZCwgZXhpdC4KICogQSBtaXNz
-ZWQgdmlkZW8gbWFrZXMgdGhlIG51bWJlciBsb3c7IGEgcGhhbnRvbSBvbmUg
-bWFrZXMgaXQgd3JvbmcgZm9yZXZlci4KICovCmNsYXNzIERldGVjdG9yKAog
-ICAgcHJpdmF0ZSB2YWwgc3RyYXRlZ2llczogTGlzdDxEZXRlY3Rpb25TdHJh
-dGVneT4gPSBsaXN0T2YoSW5kZXhTdHJhdGVneSgpKSwKKSB7CiAgICB2YXIg
-aW5SZWVscyA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICB2YXIg
-YWN0aXZlUGFja2FnZTogU3RyaW5nPyA9IG51bGwKICAgICAgICBwcml2YXRl
-IHNldAogICAgcHJpdmF0ZSB2YXIgcGlubmVkOiBEZXRlY3Rpb25TdHJhdGVn
-eT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCByZWNlbnQgPSBBcnJheURlcXVl
-PFVpU2lnbmFsPihSRUNFTlQpCgogICAgZnVuIHJlc2V0KCkgewogICAgICAg
-IGluUmVlbHMgPSBmYWxzZQogICAgICAgIGFjdGl2ZVBhY2thZ2UgPSBudWxs
-CiAgICAgICAgcGlubmVkID0gbnVsbAogICAgICAgIHJlY2VudC5jbGVhcigp
-CiAgICAgICAgc3RyYXRlZ2llcy5mb3JFYWNoIHsgaXQucmVzZXQoKSB9CiAg
-ICB9CgogICAgZnVuIGFjY2VwdChzaWduYWw6IFVpU2lnbmFsKTogTGlzdDxE
-ZWNpc2lvbj4gewogICAgICAgIGlmIChyZWNlbnQuc2l6ZSA9PSBSRUNFTlQp
-IHJlY2VudC5yZW1vdmVGaXJzdCgpCiAgICAgICAgcmVjZW50LmFkZExhc3Qo
-c2lnbmFsKQoKICAgICAgICByZXR1cm4gd2hlbiAoc2lnbmFsKSB7CiAgICAg
-ICAgICAgIGlzIFVpU2lnbmFsLkZvcmVncm91bmQgLT4gd2hlbiB7CiAgICAg
-ICAgICAgICAgICBSZWVsc0NvbnRleHQuaXNPdmVybGF5KHNpZ25hbC5wa2cs
-IHNpZ25hbC5jbHMpIC0+IE5PTkUKICAgICAgICAgICAgICAgIFJlZWxzQ29u
-dGV4dC5pc1RyYWNrZWRQYWNrYWdlKHNpZ25hbC5wa2cpIC0+CiAgICAgICAg
-ICAgICAgICAgICAgaWYgKGluUmVlbHMgJiYgYWN0aXZlUGFja2FnZSAhPSBz
-aWduYWwucGtnKSBleGl0KCkgZWxzZSBOT05FCiAgICAgICAgICAgICAgICBl
-bHNlIC0+IGV4aXQoKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpcyBV
-aVNpZ25hbC5XaW5kb3dTdGF0ZSAtPgogICAgICAgICAgICAgICAgaWYgKGFj
-dGl2ZVBhY2thZ2UgPT0gUmVlbHNDb250ZXh0LlBBQ0tBR0UgJiYgIVJlZWxz
-Q29udGV4dC5pc0hvc3RXaW5kb3coc2lnbmFsLmNscykpIGV4aXQoKQogICAg
-ICAgICAgICAgICAgZWxzZSBOT05FCgogICAgICAgICAgICBpcyBVaVNpZ25h
-bC5TZWxlY3RlZCAtPiB3aGVuIHsKICAgICAgICAgICAgICAgIFJlZWxzQ29u
-dGV4dC5pc1JlZWxzVGFiKHNpZ25hbC5zb3VyY2VJZCkgLT4gZW50ZXIoUmVl
-bHNDb250ZXh0LlBBQ0tBR0UpCiAgICAgICAgICAgICAgICBSZWVsc0NvbnRl
-eHQuaXNPdGhlclRhYihzaWduYWwuc291cmNlSWQpICYmIGFjdGl2ZVBhY2th
-Z2UgPT0gUmVlbHNDb250ZXh0LlBBQ0tBR0UgLT4gZXhpdCgpCiAgICAgICAg
-ICAgICAgICBlbHNlIC0+IE5PTkUKICAgICAgICAgICAgfQoKICAgICAgICAg
-ICAgaXMgVWlTaWduYWwuU2Nyb2xsZWQgLT4gb25TY3JvbGwoc2lnbmFsKQog
-ICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblNjcm9sbChzOiBV
-aVNpZ25hbC5TY3JvbGxlZCk6IExpc3Q8RGVjaXNpb24+IHsKICAgICAgICB2
-YWwgc291cmNlUGFja2FnZSA9IFJlZWxzQ29udGV4dC5wYWNrYWdlRnJvbVNv
-dXJjZShzLnNvdXJjZUlkKQoKICAgICAgICBpZiAoIVJlZWxzQ29udGV4dC5p
-c1BhZ2VyKHMuc291cmNlSWQsIHMuc291cmNlQ2xhc3MsIHMuZGVsdGFZKSkg
-ewogICAgICAgICAgICAvLyBBIFlvdVR1YmUgc2Nyb2xsIG9uIGEgbm9uLVNo
-b3J0cyB2aWV3IG1lYW5zIHRoZSB1c2VyIGxlZnQgU2hvcnRzLgogICAgICAg
-ICAgICByZXR1cm4gaWYgKHNvdXJjZVBhY2thZ2UgPT0gUmVlbHNDb250ZXh0
-LllPVVRVQkVfUEFDS0FHRSAmJgogICAgICAgICAgICAgICAgYWN0aXZlUGFj
-a2FnZSA9PSBSZWVsc0NvbnRleHQuWU9VVFVCRV9QQUNLQUdFCiAgICAgICAg
-ICAgICkgZXhpdCgpIGVsc2UgTk9ORQogICAgICAgIH0KCiAgICAgICAgdmFs
-IGFwcCA9IHNvdXJjZVBhY2thZ2UgPzogcmV0dXJuIE5PTkUKICAgICAgICB2
-YWwgb3V0ID0gQXJyYXlMaXN0PERlY2lzaW9uPigzKQogICAgICAgIGlmICgh
-aW5SZWVscykgewogICAgICAgICAgICBvdXQgKz0gZW50ZXIoYXBwKQogICAg
-ICAgIH0gZWxzZSBpZiAoYWN0aXZlUGFja2FnZSAhPSBhcHApIHsKICAgICAg
-ICAgICAgb3V0ICs9IGV4aXQoKQogICAgICAgICAgICBvdXQgKz0gZW50ZXIo
-YXBwKQogICAgICAgIH0KCiAgICAgICAgdmFsIHN0cmF0ZWd5ID0gcGlubmVk
-CiAgICAgICAgICAgID86IHN0cmF0ZWdpZXMuZmlyc3RPck51bGwgeyBpdC5z
-dXBwb3J0cyhTaWduYWxQcm9iZShyZWNlbnQudG9MaXN0KCkpKSB9Py5hbHNv
-IHsgcGlubmVkID0gaXQgfQogICAgICAgICAgICA/OiByZXR1cm4gb3V0ICsg
-ZXhpdCgpCgogICAgICAgIHdoZW4gKHZhbCBkID0gc3RyYXRlZ3kuYWNjZXB0
-KHMpKSB7CiAgICAgICAgICAgIERlY2lzaW9uLkV4aXRSZWVscyAtPiBvdXQg
-Kz0gZXhpdCgpCiAgICAgICAgICAgIERlY2lzaW9uLklnbm9yZSAtPiBVbml0
-CiAgICAgICAgICAgIGVsc2UgLT4gb3V0ICs9IGQKICAgICAgICB9CiAgICAg
-ICAgcmV0dXJuIG91dAogICAgfQoKICAgIHByaXZhdGUgZnVuIGVudGVyKHBr
-ZzogU3RyaW5nKTogTGlzdDxEZWNpc2lvbj4gewogICAgICAgIGlmIChpblJl
-ZWxzKSByZXR1cm4gTk9ORQogICAgICAgIGluUmVlbHMgPSB0cnVlCiAgICAg
-ICAgYWN0aXZlUGFja2FnZSA9IHBrZwogICAgICAgIHBpbm5lZCA9IG51bGwK
-ICAgICAgICByZXR1cm4gbGlzdE9mKERlY2lzaW9uLkVudGVyUmVlbHMpCiAg
-ICB9CgogICAgcHJpdmF0ZSBmdW4gZXhpdCgpOiBMaXN0PERlY2lzaW9uPiB7
-CiAgICAgICAgaWYgKCFpblJlZWxzKSByZXR1cm4gTk9ORQogICAgICAgIGlu
-UmVlbHMgPSBmYWxzZQogICAgICAgIGFjdGl2ZVBhY2thZ2UgPSBudWxsCiAg
-ICAgICAgcGlubmVkID0gbnVsbAogICAgICAgIHJldHVybiBsaXN0T2YoRGVj
-aXNpb24uRXhpdFJlZWxzKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9u
-IG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFJFQ0VOVCA9IDQwCiAgICAg
-ICAgdmFsIE5PTkUgPSBlbXB0eUxpc3Q8RGVjaXNpb24+KCkKICAgIH0KfQo=
+package com.reeltracker.detect
+
+import com.reeltracker.model.Decision
+import com.reeltracker.model.UiSignal
+
+/**
+ * OUTSIDE <-> SHORT-FORM FEED state machine. Pure: no Android, no I/O, no clocks of its own.
+ *
+ * Accuracy policy (design section 9): whenever we can't be sure we're in a tracked feed, exit.
+ * A missed video makes the number low; a phantom one makes it wrong forever.
+ */
+class Detector(
+    private val strategies: List<DetectionStrategy> = listOf(IndexStrategy()),
+) {
+    var inReels = false
+        private set
+
+    var activePackage: String? = null
+        private set
+    private var pinned: DetectionStrategy? = null
+    private val recent = ArrayDeque<UiSignal>(RECENT)
+
+    fun reset() {
+        inReels = false
+        activePackage = null
+        pinned = null
+        recent.clear()
+        strategies.forEach { it.reset() }
+    }
+
+    fun accept(signal: UiSignal): List<Decision> {
+        if (recent.size == RECENT) recent.removeFirst()
+        recent.addLast(signal)
+
+        return when (signal) {
+            is UiSignal.Foreground -> when {
+                ReelsContext.isOverlay(signal.pkg, signal.cls) -> NONE
+                ReelsContext.isTrackedPackage(signal.pkg) ->
+                    if (inReels && activePackage != signal.pkg) exit() else NONE
+                else -> exit()
+            }
+
+            is UiSignal.WindowState ->
+                if (activePackage == ReelsContext.PACKAGE && !ReelsContext.isHostWindow(signal.cls)) exit()
+                else NONE
+
+            is UiSignal.Selected -> when {
+                ReelsContext.isReelsTab(signal.sourceId) -> enter(ReelsContext.PACKAGE)
+                ReelsContext.isOtherTab(signal.sourceId) && activePackage == ReelsContext.PACKAGE -> exit()
+                else -> NONE
+            }
+
+            is UiSignal.Scrolled -> onScroll(signal)
+        }
+    }
+
+    private fun onScroll(s: UiSignal.Scrolled): List<Decision> {
+        val sourcePackage = ReelsContext.packageFromSource(s.sourceId)
+
+        if (!ReelsContext.isPager(s.sourceId, s.sourceClass, s.deltaY)) {
+            // A YouTube scroll on a non-Shorts view means the user left Shorts.
+            return if (sourcePackage == ReelsContext.YOUTUBE_PACKAGE &&
+                activePackage == ReelsContext.YOUTUBE_PACKAGE
+            ) exit() else NONE
+        }
+
+        val app = sourcePackage ?: return NONE
+        val out = ArrayList<Decision>(3)
+        if (!inReels) {
+            out += enter(app)
+        } else if (activePackage != app) {
+            out += exit()
+            out += enter(app)
+        }
+
+        val strategy = pinned
+            ?: strategies.firstOrNull { it.supports(SignalProbe(recent.toList())) }?.also { pinned = it }
+            ?: return out + exit()
+
+        when (val d = strategy.accept(s)) {
+            Decision.ExitReels -> out += exit()
+            Decision.Ignore -> Unit
+            else -> out += d
+        }
+        return out
+    }
+
+    private fun enter(pkg: String): List<Decision> {
+        if (inReels) return NONE
+        inReels = true
+        activePackage = pkg
+        pinned = null
+        return listOf(Decision.EnterReels)
+    }
+
+    private fun exit(): List<Decision> {
+        if (!inReels) return NONE
+        inReels = false
+        activePackage = null
+        pinned = null
+        return listOf(Decision.ExitReels)
+    }
+
+    private companion object {
+        const val RECENT = 40
+        val NONE = emptyList<Decision>()
+    }
+}
