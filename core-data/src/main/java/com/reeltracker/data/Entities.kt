@@ -1,12 +1,18 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGF0YQoKaW1wb3J0IGFuZHJvaWR4
-LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9y
-dCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCi8qKiBTdG9yZSBldmVudHMs
-IGRlcml2ZSBjb3VudGVycywgbmV2ZXIgc3RvcmUgYSBjb3VudGVyLiAqLwpA
-RW50aXR5KAogICAgdGFibGVOYW1lID0gInJlZWxfZXZlbnRzIiwKICAgIGlu
-ZGljZXMgPSBbSW5kZXgodmFsdWUgPSBbInNlc3Npb25JZCIsICJrZXkiXSwg
-dW5pcXVlID0gdHJ1ZSksIEluZGV4KCJ3YWxsQ2xvY2siKV0sCikKZGF0YSBj
-bGFzcyBSZWVsRXZlbnQoCiAgICBAUHJpbWFyeUtleShhdXRvR2VuZXJhdGUg
-PSB0cnVlKSB2YWwgaWQ6IExvbmcgPSAwLAogICAgdmFsIHNlc3Npb25JZDog
-TG9uZywKICAgIHZhbCBrZXk6IEludCwKICAgIHZhbCB3YWxsQ2xvY2s6IExv
-bmcsICAgICAgICAvLyBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAg
-dmFsIHN0cmF0ZWd5SWQ6IFN0cmluZywKKQ==
+package com.reeltracker.data
+
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+/** Store events, derive counters, never store a counter. */
+@Entity(
+    tableName = "reel_events",
+    indices = [Index(value = ["sessionId", "key"], unique = true), Index("wallClock")],
+)
+data class ReelEvent(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val sessionId: Long,
+    val key: Int,
+    val wallClock: Long,        // System.currentTimeMillis()
+    val strategyId: String,
+)

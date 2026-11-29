@@ -1,8 +1,9 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBs
-aWNhdGlvbikgYXBwbHkgZmFsc2UKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5h
-bmRyb2lkLmxpYnJhcnkpIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhsaWJzLnBs
-dWdpbnMua290bGluLmFuZHJvaWQpIGFwcGx5IGZhbHNlCiAgICBhbGlhcyhs
-aWJzLnBsdWdpbnMua290bGluLmp2bSkgYXBwbHkgZmFsc2UKICAgIGFsaWFz
-KGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkgYXBwbHkgZmFsc2UKICAg
-IGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4ua2FwdCkgYXBwbHkgZmFsc2UK
-ICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rc3ApIGFwcGx5IGZhbHNlCn0K
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.android.library) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.jvm) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.kotlin.kapt) apply false
+    alias(libs.plugins.ksp) apply false
+}

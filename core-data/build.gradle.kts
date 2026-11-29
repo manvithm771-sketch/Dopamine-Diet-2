@@ -1,13 +1,24 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5saWJy
-YXJ5KQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5hbmRyb2lkKQog
-ICAgYWxpYXMobGlicy5wbHVnaW5zLmtzcCkKfQoKYW5kcm9pZCB7CiAgICBu
-YW1lc3BhY2UgPSAiY29tLnJlZWx0cmFja2VyLmRhdGEiCiAgICBjb21waWxl
-U2RrID0gMzUKICAgIGRlZmF1bHRDb25maWcgeyBtaW5TZGsgPSAyOSB9CiAg
-ICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0
-eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRDb21w
-YXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgfQogICAg
-a290bGluT3B0aW9ucyB7IGp2bVRhcmdldCA9ICIxNyIgfQp9CgpkZXBlbmRl
-bmNpZXMgewogICAgYXBpKHByb2plY3QoIjpjb3JlLW1vZGVsIikpCiAgICBh
-cGkobGlicy5jb3JvdXRpbmVzLmNvcmUpCiAgICBpbXBsZW1lbnRhdGlvbihs
-aWJzLnJvb20ucnVudGltZSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMucm9v
-bS5rdHgpCiAgICBrc3AobGlicy5yb29tLmNvbXBpbGVyKQp9Cg==
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.ksp)
+}
+
+android {
+    namespace = "com.reeltracker.data"
+    compileSdk = 35
+    defaultConfig { minSdk = 29 }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = "17" }
+}
+
+dependencies {
+    api(project(":core-model"))
+    api(libs.coroutines.core)
+    implementation(libs.room.runtime)
+    implementation(libs.room.ktx)
+    ksp(libs.room.compiler)
+}
