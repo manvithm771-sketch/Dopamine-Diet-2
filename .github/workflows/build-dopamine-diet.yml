@@ -1,4 +1,5 @@
 name: Build Dopamine Diet APK
+# Rebuild trigger: verify the backup repository can produce a test APK.
 on:
   pull_request:
     branches: [main]
