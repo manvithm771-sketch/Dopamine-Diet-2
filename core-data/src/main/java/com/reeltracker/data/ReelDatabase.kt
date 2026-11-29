@@ -1,27 +1,37 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGF0YQoKaW1wb3J0IGFuZHJvaWQu
-Y29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkeC5yb29tLkRhdGFiYXNl
-CmltcG9ydCBhbmRyb2lkeC5yb29tLlJvb20KaW1wb3J0IGFuZHJvaWR4LnJv
-b20uUm9vbURhdGFiYXNlCmltcG9ydCBhbmRyb2lkeC5yb29tLm1pZ3JhdGlv
-bi5NaWdyYXRpb24KaW1wb3J0IGFuZHJvaWR4LnNxbGl0ZS5kYi5TdXBwb3J0
-U1FMaXRlRGF0YWJhc2UKCkBEYXRhYmFzZShlbnRpdGllcyA9IFtSZWVsRXZl
-bnQ6OmNsYXNzXSwgdmVyc2lvbiA9IDIsIGV4cG9ydFNjaGVtYSA9IGZhbHNl
-KQphYnN0cmFjdCBjbGFzcyBSZWVsRGF0YWJhc2UgOiBSb29tRGF0YWJhc2Uo
-KSB7CiAgICBhYnN0cmFjdCBmdW4gZGFvKCk6IFJlZWxEYW8KCiAgICBjb21w
-YW5pb24gb2JqZWN0IHsKICAgICAgICAvLyBEcm9wIHRoZSBvbGQgdGltaW5n
-IHRhYmxlIHdoaWxlIHByZXNlcnZpbmcgYWxsIHJlY29yZGVkIHJlZWwgZXZl
-bnRzLgogICAgICAgIHZhbCBNSUdSQVRJT05fMV8yID0gb2JqZWN0IDogTWln
-cmF0aW9uKDEsIDIpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG1pZ3Jh
-dGUoZGI6IFN1cHBvcnRTUUxpdGVEYXRhYmFzZSkgewogICAgICAgICAgICAg
-ICAgZGIuZXhlY1NRTCgiRFJPUCBUQUJMRSBJRiBFWElTVFMgc2Vzc2lvbnMi
-KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpvYmplY3QgUmVl
-bEdyYXBoIHsKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgcmVwbzog
-UmVlbFJlcG9zaXRvcnk/ID0gbnVsbAoKICAgIGZ1biByZXBvc2l0b3J5KGNv
-bnRleHQ6IENvbnRleHQpOiBSZWVsUmVwb3NpdG9yeSA9CiAgICAgICAgcmVw
-byA/OiBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICByZXBvID86
-IFJlZWxSZXBvc2l0b3J5KAogICAgICAgICAgICAgICAgUm9vbS5kYXRhYmFz
-ZUJ1aWxkZXIoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQsIFJlZWxEYXRh
-YmFzZTo6Y2xhc3MuamF2YSwgInJlZWxzLmRiIikKICAgICAgICAgICAgICAg
-ICAgICAuYWRkTWlncmF0aW9ucyhSZWVsRGF0YWJhc2UuTUlHUkFUSU9OXzFf
-MikKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAg
-ICAgICAgIC5kYW8oKQogICAgICAgICAgICApLmFsc28geyByZXBvID0gaXQg
-fQogICAgICAgIH0KfQo=
+package com.reeltracker.data
+
+import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
+
+@Database(entities = [ReelEvent::class], version = 2, exportSchema = false)
+abstract class ReelDatabase : RoomDatabase() {
+    abstract fun dao(): ReelDao
+
+    companion object {
+        // Drop the old timing table while preserving all recorded reel events.
+        val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("DROP TABLE IF EXISTS sessions")
+            }
+        }
+    }
+}
+
+object ReelGraph {
+    @Volatile
+    private var repo: ReelRepository? = null
+
+    fun repository(context: Context): ReelRepository =
+        repo ?: synchronized(this) {
+            repo ?: ReelRepository(
+                Room.databaseBuilder(context.applicationContext, ReelDatabase::class.java, "reels.db")
+                    .addMigrations(ReelDatabase.MIGRATION_1_2)
+                    .build()
+                    .dao()
+            ).also { repo = it }
+        }
+}

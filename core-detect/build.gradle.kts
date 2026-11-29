@@ -1,7 +1,12 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmp2bSkK
-fQoKa290bGluIHsganZtVG9vbGNoYWluKDE3KSB9CgovLyBObyBBbmRyb2lk
-IGRlcGVuZGVuY3ksIGV2ZXIuIElmIHRoaXMgbW9kdWxlIG5lZWRzIG9uZSwg
-dGhlIHNpZ25hbCBib3VuZGFyeSBoYXMgYmVlbiBicmVhY2hlZC4KZGVwZW5k
-ZW5jaWVzIHsKICAgIGFwaShwcm9qZWN0KCI6Y29yZS1tb2RlbCIpKQogICAg
-dGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCiAgICB0ZXN0SW1wbGVt
-ZW50YXRpb24obGlicy5zZXJpYWxpemF0aW9uLmpzb24pCn0K
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+}
+
+kotlin { jvmToolchain(17) }
+
+// No Android dependency, ever. If this module needs one, the signal boundary has been breached.
+dependencies {
+    api(project(":core-model"))
+    testImplementation(libs.junit)
+    testImplementation(libs.serialization.json)
+}

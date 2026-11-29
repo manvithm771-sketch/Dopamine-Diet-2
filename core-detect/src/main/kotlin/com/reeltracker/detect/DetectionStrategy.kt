@@ -1,21 +1,26 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGV0ZWN0CgppbXBvcnQgY29tLnJl
-ZWx0cmFja2VyLm1vZGVsLkRlY2lzaW9uCmltcG9ydCBjb20ucmVlbHRyYWNr
-ZXIubW9kZWwuVWlTaWduYWwKCi8qKiBSZWFkLW9ubHkgdmlldyBvZiB0aGUg
-bW9zdCByZWNlbnQgc2lnbmFscywgdXNlZCBvbmNlIHBlciBSZWVscyBlbnRy
-eSB0byBwaWNrIGEgc3RyYXRlZ3kuICovCmNsYXNzIFNpZ25hbFByb2JlKHZh
-bCByZWNlbnQ6IExpc3Q8VWlTaWduYWw+KSB7CiAgICBmdW4gbGFzdFBhZ2Vy
-U2Nyb2xsKCk6IFVpU2lnbmFsLlNjcm9sbGVkPyA9CiAgICAgICAgcmVjZW50
-Lmxhc3RPck51bGwgewogICAgICAgICAgICBpdCBpcyBVaVNpZ25hbC5TY3Jv
-bGxlZCAmJgogICAgICAgICAgICAgICAgUmVlbHNDb250ZXh0LmlzUGFnZXIo
-aXQuc291cmNlSWQsIGl0LnNvdXJjZUNsYXNzLCBpdC5kZWx0YVkpCiAgICAg
-ICAgfSBhcyBVaVNpZ25hbC5TY3JvbGxlZD8KfQoKaW50ZXJmYWNlIERldGVj
-dGlvblN0cmF0ZWd5IHsKICAgIC8qKiBQZXJzaXN0ZWQgd2l0aCBldmVyeSBl
-dmVudCBzbyBoaXN0b3JpY2FsIGRhdGEgc3RheXMgaW50ZXJwcmV0YWJsZSBh
-ZnRlciBzdHJhdGVnaWVzIGNoYW5nZS4gKi8KICAgIHZhbCBpZDogU3RyaW5n
-CgogICAgZnVuIHN1cHBvcnRzKHByb2JlOiBTaWduYWxQcm9iZSk6IEJvb2xl
-YW4KCiAgICAvKiogT25seSBjYWxsZWQgd2l0aCBwYWdlciBzY3JvbGxzLiBS
-ZXR1cm5pbmcgW0RlY2lzaW9uLkV4aXRSZWVsc10gbWVhbnMgIkkgY2FuIG5v
-IGxvbmdlciBjb3VudCIuICovCiAgICBmdW4gYWNjZXB0KHNpZ25hbDogVWlT
-aWduYWwuU2Nyb2xsZWQpOiBEZWNpc2lvbgoKICAgIC8qKiBGb3JnZXQgZXZl
-cnl0aGluZy4gQ2FsbGVkIHdoZW4gdGhlIHNlcnZpY2UgKHJlKWNvbm5lY3Rz
-LiAqLwogICAgZnVuIHJlc2V0KCkKfQo=
+package com.reeltracker.detect
+
+import com.reeltracker.model.Decision
+import com.reeltracker.model.UiSignal
+
+/** Read-only view of the most recent signals, used once per Reels entry to pick a strategy. */
+class SignalProbe(val recent: List<UiSignal>) {
+    fun lastPagerScroll(): UiSignal.Scrolled? =
+        recent.lastOrNull {
+            it is UiSignal.Scrolled &&
+                ReelsContext.isPager(it.sourceId, it.sourceClass, it.deltaY)
+        } as UiSignal.Scrolled?
+}
+
+interface DetectionStrategy {
+    /** Persisted with every event so historical data stays interpretable after strategies change. */
+    val id: String
+
+    fun supports(probe: SignalProbe): Boolean
+
+    /** Only called with pager scrolls. Returning [Decision.ExitReels] means "I can no longer count". */
+    fun accept(signal: UiSignal.Scrolled): Decision
+
+    /** Forget everything. Called when the service (re)connects. */
+    fun reset()
+}

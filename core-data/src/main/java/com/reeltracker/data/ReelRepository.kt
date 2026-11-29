@@ -1,100 +1,101 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuZGF0YQoKaW1wb3J0IGNvbS5yZWVs
-dHJhY2tlci5tb2RlbC5EYWlseVJlZWxDb3VudAppbXBvcnQgY29tLnJlZWx0
-cmFja2VyLm1vZGVsLkRheVN0YXRzCmltcG9ydCBjb20ucmVlbHRyYWNrZXIu
-bW9kZWwuUGVyaW9kQ291bnRzCmltcG9ydCBjb20ucmVlbHRyYWNrZXIubW9k
-ZWwuVXNhZ2VPdmVydmlldwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkV4
-cGVyaW1lbnRhbENvcm91dGluZXNBcGkKaW1wb3J0IGtvdGxpbnguY29yb3V0
-aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxv
-dwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY29tYmluZQppbXBv
-cnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZGlzdGluY3RVbnRpbENoYW5n
-ZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsYXRNYXBMYXRl
-c3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9y
-dCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93CmltcG9ydCBqYXZhLnRp
-bWUuTG9jYWxEYXRlCmltcG9ydCBqYXZhLnRpbWUuWm9uZUlkCmltcG9ydCBq
-YXZhLnRpbWUudGVtcG9yYWwuVGVtcG9yYWxBZGp1c3RlcnMKaW1wb3J0IGph
-dmEudGltZS5EYXlPZldlZWsKCkBPcHRJbihFeHBlcmltZW50YWxDb3JvdXRp
-bmVzQXBpOjpjbGFzcykKY2xhc3MgUmVlbFJlcG9zaXRvcnkgaW50ZXJuYWwg
-Y29uc3RydWN0b3IocHJpdmF0ZSB2YWwgZGFvOiBSZWVsRGFvKSB7CiAgICB2
-YWwgdG9kYXlDb3VudDogRmxvdzxJbnQ+ID0gdG9kYXkoKS5mbGF0TWFwTGF0
-ZXN0IHsgZGFvLmNvdW50U2luY2UoaXQpIH0KICAgIHZhbCBsYXN0RXZlbnRB
-dDogRmxvdzxMb25nPz4gPSBkYW8ubGFzdEV2ZW50QXQoKQoKICAgIC8qKiBE
-YWlseSB0b3RhbHMgYXJlIHJlYWQgZnJvbSB0aGUgbG9jYWwgZXZlbnQgbG9n
-OyBubyBjbG91ZCBvciBuZXR3b3JrIHN0b3JhZ2UgaXMgdXNlZC4gKi8KICAg
-IHZhbCBkYWlseUNvdW50czogRmxvdzxMaXN0PERhaWx5UmVlbENvdW50Pj4g
-PSBkYW8uZGFpbHlDb3VudHMoKQoKICAgIC8qKiBDdXJyZW50IGRhaWx5IGNv
-dW50IGZvciBBbmRyb2lkIHdpZGdldCBjYWxsZXJzLiAqLwogICAgc3VzcGVu
-ZCBmdW4gdG9kYXlDb3VudE5vdygpOiBJbnQgPSB0b2RheUNvdW50LmZpcnN0
-KCkKCiAgICB2YWwgdG9kYXlTdGF0czogRmxvdzxEYXlTdGF0cz4gPSB0b2Rh
-eSgpLmZsYXRNYXBMYXRlc3QgeyBzdGFydCAtPgogICAgICAgIGNvbWJpbmUo
-CiAgICAgICAgICAgIGRhby5pbnN0YWdyYW1Db3VudFNpbmNlKHN0YXJ0LCBZ
-T1VUVUJFX1NUUkFURUdZKSwKICAgICAgICAgICAgZGFvLnlvdXR1YmVTaG9y
-dHNDb3VudFNpbmNlKHN0YXJ0LCBZT1VUVUJFX1NUUkFURUdZKSwKICAgICAg
-ICAgICAgZGFvLmxhc3RFdmVudEF0KCksCiAgICAgICAgKSB7IGluc3RhZ3Jh
-bUNvdW50LCBzaG9ydHNDb3VudCwgbGFzdEF0IC0+CiAgICAgICAgICAgIERh
-eVN0YXRzKGluc3RhZ3JhbUNvdW50LCBzaG9ydHNDb3VudCwgbGFzdEF0KQog
-ICAgICAgIH0KICAgIH0KCiAgICAvKiogUmVjb21wdXRlcyBhdCB0aGUgbmV4
-dCBsb2NhbCBNb25kYXkvbW9udGggYm91bmRhcnkgYW5kIHdoZW5ldmVyIHJl
-Y29yZGVkIGV2ZW50cyBjaGFuZ2UuICovCiAgICB2YWwgdXNhZ2VPdmVydmll
-dzogRmxvdzxVc2FnZU92ZXJ2aWV3PiA9IHBlcmlvZFN0YXJ0cygpLmZsYXRN
-YXBMYXRlc3QgeyBzdGFydHMgLT4KICAgICAgICB2YWwgd2VlayA9IGNvbWJp
-bmUoCiAgICAgICAgICAgIGRhby5pbnN0YWdyYW1Db3VudFNpbmNlKHN0YXJ0
-cy53ZWVrLCBZT1VUVUJFX1NUUkFURUdZKSwKICAgICAgICAgICAgZGFvLnlv
-dXR1YmVTaG9ydHNDb3VudFNpbmNlKHN0YXJ0cy53ZWVrLCBZT1VUVUJFX1NU
-UkFURUdZKSwKICAgICAgICApIHsgaW5zdGFncmFtLCB5b3V0dWJlIC0+IFBl
-cmlvZENvdW50cyhpbnN0YWdyYW0sIHlvdXR1YmUpIH0KICAgICAgICB2YWwg
-bW9udGggPSBjb21iaW5lKAogICAgICAgICAgICBkYW8uaW5zdGFncmFtQ291
-bnRTaW5jZShzdGFydHMubW9udGgsIFlPVVRVQkVfU1RSQVRFR1kpLAogICAg
-ICAgICAgICBkYW8ueW91dHViZVNob3J0c0NvdW50U2luY2Uoc3RhcnRzLm1v
-bnRoLCBZT1VUVUJFX1NUUkFURUdZKSwKICAgICAgICApIHsgaW5zdGFncmFt
-LCB5b3V0dWJlIC0+IFBlcmlvZENvdW50cyhpbnN0YWdyYW0sIHlvdXR1YmUp
-IH0KICAgICAgICB2YWwgdG90YWwgPSBjb21iaW5lKAogICAgICAgICAgICBk
-YW8uaW5zdGFncmFtVG90YWxDb3VudChZT1VUVUJFX1NUUkFURUdZKSwKICAg
-ICAgICAgICAgZGFvLnlvdXR1YmVTaG9ydHNUb3RhbENvdW50KFlPVVRVQkVf
-U1RSQVRFR1kpLAogICAgICAgICkgeyBpbnN0YWdyYW0sIHlvdXR1YmUgLT4g
-UGVyaW9kQ291bnRzKGluc3RhZ3JhbSwgeW91dHViZSkgfQogICAgICAgIGNv
-bWJpbmUod2VlaywgbW9udGgsIHRvdGFsKSB7IHdlZWtDb3VudHMsIG1vbnRo
-Q291bnRzLCB0b3RhbENvdW50cyAtPgogICAgICAgICAgICBVc2FnZU92ZXJ2
-aWV3KHdlZWtDb3VudHMsIG1vbnRoQ291bnRzLCB0b3RhbENvdW50cykKICAg
-ICAgICB9CiAgICB9CgogICAgLyoqIGZlZWRWaXNpdElkIHByZXZlbnRzIGR1
-cGxpY2F0ZSBpbmRleGVzIHdpdGhpbiBvbmUgdmlzaXQ7IGl0IGRvZXMgbm90
-IG1lYXN1cmUgZHVyYXRpb24uICovCiAgICBzdXNwZW5kIGZ1biByZWNvcmQo
-ZmVlZFZpc2l0SWQ6IExvbmcsIGtleTogSW50LCBzdHJhdGVneUlkOiBTdHJp
-bmcpIHsKICAgICAgICBkYW8uaW5zZXJ0RXZlbnQoUmVlbEV2ZW50KHNlc3Np
-b25JZCA9IGZlZWRWaXNpdElkLCBrZXkgPSBrZXksIHdhbGxDbG9jayA9IG5v
-dygpLCBzdHJhdGVneUlkID0gc3RyYXRlZ3lJZCkpCiAgICB9CgogICAgcHJp
-dmF0ZSBmdW4gbm93KCkgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQoK
-ICAgIHByaXZhdGUgZnVuIHRvZGF5KCk6IEZsb3c8TG9uZz4gPSBmbG93IHsK
-ICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgem9uZSA9
-IFpvbmVJZC5zeXN0ZW1EZWZhdWx0KCkKICAgICAgICAgICAgdmFsIGRhdGUg
-PSBMb2NhbERhdGUubm93KHpvbmUpCiAgICAgICAgICAgIGVtaXQoZGF0ZS5h
-dFN0YXJ0T2ZEYXkoem9uZSkudG9JbnN0YW50KCkudG9FcG9jaE1pbGxpKCkp
-CiAgICAgICAgICAgIHZhbCBuZXh0ID0gZGF0ZS5wbHVzRGF5cygxKS5hdFN0
-YXJ0T2ZEYXkoem9uZSkudG9JbnN0YW50KCkudG9FcG9jaE1pbGxpKCkKICAg
-ICAgICAgICAgZGVsYXkoKG5leHQgLSBTeXN0ZW0uY3VycmVudFRpbWVNaWxs
-aXMoKSkuY29lcmNlQXRMZWFzdCgwKSArIDFfMDAwKQogICAgICAgIH0KICAg
-IH0uZGlzdGluY3RVbnRpbENoYW5nZWQoKQoKICAgIHByaXZhdGUgZGF0YSBj
-bGFzcyBQZXJpb2RTdGFydHModmFsIHdlZWs6IExvbmcsIHZhbCBtb250aDog
-TG9uZykKCiAgICBwcml2YXRlIGZ1biBwZXJpb2RTdGFydHMoKTogRmxvdzxQ
-ZXJpb2RTdGFydHM+ID0gZmxvdyB7CiAgICAgICAgd2hpbGUgKHRydWUpIHsK
-ICAgICAgICAgICAgdmFsIHpvbmUgPSBab25lSWQuc3lzdGVtRGVmYXVsdCgp
-CiAgICAgICAgICAgIHZhbCB0b2RheSA9IExvY2FsRGF0ZS5ub3coem9uZSkK
-ICAgICAgICAgICAgdmFsIHdlZWtTdGFydCA9IHRvZGF5LndpdGgoVGVtcG9y
-YWxBZGp1c3RlcnMucHJldmlvdXNPclNhbWUoRGF5T2ZXZWVrLk1PTkRBWSkp
-CiAgICAgICAgICAgIHZhbCBtb250aFN0YXJ0ID0gdG9kYXkud2l0aERheU9m
-TW9udGgoMSkKICAgICAgICAgICAgdmFsIG5leHRXZWVrID0gd2Vla1N0YXJ0
-LnBsdXNXZWVrcygxKS5hdFN0YXJ0T2ZEYXkoem9uZSkudG9JbnN0YW50KCku
-dG9FcG9jaE1pbGxpKCkKICAgICAgICAgICAgdmFsIG5leHRNb250aCA9IG1v
-bnRoU3RhcnQucGx1c01vbnRocygxKS5hdFN0YXJ0T2ZEYXkoem9uZSkudG9J
-bnN0YW50KCkudG9FcG9jaE1pbGxpKCkKICAgICAgICAgICAgZW1pdCgKICAg
-ICAgICAgICAgICAgIFBlcmlvZFN0YXJ0cygKICAgICAgICAgICAgICAgICAg
-ICB3ZWVrID0gd2Vla1N0YXJ0LmF0U3RhcnRPZkRheSh6b25lKS50b0luc3Rh
-bnQoKS50b0Vwb2NoTWlsbGkoKSwKICAgICAgICAgICAgICAgICAgICBtb250
-aCA9IG1vbnRoU3RhcnQuYXRTdGFydE9mRGF5KHpvbmUpLnRvSW5zdGFudCgp
-LnRvRXBvY2hNaWxsaSgpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAg
-ICApCiAgICAgICAgICAgIHZhbCBuZXh0Qm91bmRhcnkgPSBtaW5PZihuZXh0
-V2VlaywgbmV4dE1vbnRoKQogICAgICAgICAgICBkZWxheSgobmV4dEJvdW5k
-YXJ5IC0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpLmNvZXJjZUF0TGVh
-c3QoMCkgKyAxXzAwMCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBj
-b21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgWU9VVFVCRV9T
-VFJBVEVHWSA9ICJpbmRleC12MUBjb20uZ29vZ2xlLmFuZHJvaWQueW91dHVi
-ZSIKICAgIH0KfQo=
+package com.reeltracker.data
+
+import com.reeltracker.model.DailyReelCount
+import com.reeltracker.model.DayStats
+import com.reeltracker.model.PeriodCounts
+import com.reeltracker.model.UsageOverview
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flow
+import java.time.LocalDate
+import java.time.ZoneId
+import java.time.temporal.TemporalAdjusters
+import java.time.DayOfWeek
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class ReelRepository internal constructor(private val dao: ReelDao) {
+    val todayCount: Flow<Int> = today().flatMapLatest { dao.countSince(it) }
+    val lastEventAt: Flow<Long?> = dao.lastEventAt()
+
+    /** Daily totals are read from the local event log; no cloud or network storage is used. */
+    val dailyCounts: Flow<List<DailyReelCount>> = dao.dailyCounts()
+
+    /** Current daily count for Android widget callers. */
+    suspend fun todayCountNow(): Int = todayCount.first()
+
+    val todayStats: Flow<DayStats> = today().flatMapLatest { start ->
+        combine(
+            dao.instagramCountSince(start, YOUTUBE_STRATEGY),
+            dao.youtubeShortsCountSince(start, YOUTUBE_STRATEGY),
+            dao.lastEventAt(),
+        ) { instagramCount, shortsCount, lastAt ->
+            DayStats(instagramCount, shortsCount, lastAt)
+        }
+    }
+
+    /** Recomputes at the next local Monday/month boundary and whenever recorded events change. */
+    val usageOverview: Flow<UsageOverview> = periodStarts().flatMapLatest { starts ->
+        val week = combine(
+            dao.instagramCountSince(starts.week, YOUTUBE_STRATEGY),
+            dao.youtubeShortsCountSince(starts.week, YOUTUBE_STRATEGY),
+        ) { instagram, youtube -> PeriodCounts(instagram, youtube) }
+        val month = combine(
+            dao.instagramCountSince(starts.month, YOUTUBE_STRATEGY),
+            dao.youtubeShortsCountSince(starts.month, YOUTUBE_STRATEGY),
+        ) { instagram, youtube -> PeriodCounts(instagram, youtube) }
+        val total = combine(
+            dao.instagramTotalCount(YOUTUBE_STRATEGY),
+            dao.youtubeShortsTotalCount(YOUTUBE_STRATEGY),
+        ) { instagram, youtube -> PeriodCounts(instagram, youtube) }
+        combine(week, month, total) { weekCounts, monthCounts, totalCounts ->
+            UsageOverview(weekCounts, monthCounts, totalCounts)
+        }
+    }
+
+    /** feedVisitId prevents duplicate indexes within one visit; it does not measure duration. */
+    suspend fun record(feedVisitId: Long, key: Int, strategyId: String) {
+        dao.insertEvent(ReelEvent(sessionId = feedVisitId, key = key, wallClock = now(), strategyId = strategyId))
+    }
+
+    private fun now() = System.currentTimeMillis()
+
+    private fun today(): Flow<Long> = flow {
+        while (true) {
+            val zone = ZoneId.systemDefault()
+            val date = LocalDate.now(zone)
+            emit(date.atStartOfDay(zone).toInstant().toEpochMilli())
+            val next = date.plusDays(1).atStartOfDay(zone).toInstant().toEpochMilli()
+            delay((next - System.currentTimeMillis()).coerceAtLeast(0) + 1_000)
+        }
+    }.distinctUntilChanged()
+
+    private data class PeriodStarts(val week: Long, val month: Long)
+
+    private fun periodStarts(): Flow<PeriodStarts> = flow {
+        while (true) {
+            val zone = ZoneId.systemDefault()
+            val today = LocalDate.now(zone)
+            val weekStart = today.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY))
+            val monthStart = today.withDayOfMonth(1)
+            val nextWeek = weekStart.plusWeeks(1).atStartOfDay(zone).toInstant().toEpochMilli()
+            val nextMonth = monthStart.plusMonths(1).atStartOfDay(zone).toInstant().toEpochMilli()
+            emit(
+                PeriodStarts(
+                    week = weekStart.atStartOfDay(zone).toInstant().toEpochMilli(),
+                    month = monthStart.atStartOfDay(zone).toInstant().toEpochMilli(),
+                )
+            )
+            val nextBoundary = minOf(nextWeek, nextMonth)
+            delay((nextBoundary - System.currentTimeMillis()).coerceAtLeast(0) + 1_000)
+        }
+    }
+
+    private companion object {
+        const val YOUTUBE_STRATEGY = "index-v1@com.google.android.youtube"
+    }
+}
