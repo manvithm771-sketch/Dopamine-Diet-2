@@ -1,3 +1,9 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmp2bSkK
-fQoKa290bGluIHsganZtVG9vbGNoYWluKDE3KSB9CgpkZXBlbmRlbmNpZXMg
-ewogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCn0K
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+}
+
+kotlin { jvmToolchain(17) }
+
+dependencies {
+    testImplementation(libs.junit)
+}

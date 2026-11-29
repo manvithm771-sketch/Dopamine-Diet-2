@@ -1,22 +1,37 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIubW9kZWwKCi8qKiBDb3VudHMgZm9y
-IHRoZSBjdXJyZW50IGRheS4gRXZlbnQgdGltZXN0YW1wcyBhcmUgcmV0YWlu
-ZWQgZm9yIGNhbGVuZGFyIGdyb3VwaW5nIG9ubHkuICovCmRhdGEgY2xhc3Mg
-RGF5U3RhdHMoCiAgICB2YWwgY291bnQ6IEludCwKICAgIHZhbCBzaG9ydHND
-b3VudDogSW50ID0gMCwKICAgIHZhbCBsYXN0QXQ6IExvbmc/ID0gbnVsbCwK
-KSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgRU1QVFkg
-PSBEYXlTdGF0cygwLCAwLCBudWxsKQogICAgfQp9CgovKiogT25lIGxvY2Fs
-IGNhbGVuZGFyIGRheSdzIGNvdW50LCBkZXJpdmVkIGZyb20gdGhlIHBlcnNp
-c3RlZCByZWVsIGV2ZW50IGhpc3RvcnkuICovCmRhdGEgY2xhc3MgRGFpbHlS
-ZWVsQ291bnQoCiAgICB2YWwgZGF5OiBTdHJpbmcsCiAgICB2YWwgdG90YWw6
-IEludCwKKQoKLyoqIFBsYXRmb3JtIHRvdGFscyBmb3Igb25lIGNhbGVuZGFy
-IHBlcmlvZC4gKi8KZGF0YSBjbGFzcyBQZXJpb2RDb3VudHMoCiAgICB2YWwg
-aW5zdGFncmFtUmVlbHM6IEludCA9IDAsCiAgICB2YWwgeW91dHViZVNob3J0
-czogSW50ID0gMCwKKSB7CiAgICB2YWwgdG90YWw6IEludCBnZXQoKSA9IGlu
-c3RhZ3JhbVJlZWxzICsgeW91dHViZVNob3J0cwp9CgovKiogTW9uZGF5LXRv
-LVN1bmRheSwgY3VycmVudC1tb250aCwgYW5kIGFsbC10aW1lIGNvdW50cy4g
-Ki8KZGF0YSBjbGFzcyBVc2FnZU92ZXJ2aWV3KAogICAgdmFsIHRoaXNXZWVr
-OiBQZXJpb2RDb3VudHMgPSBQZXJpb2RDb3VudHMoKSwKICAgIHZhbCB0aGlz
-TW9udGg6IFBlcmlvZENvdW50cyA9IFBlcmlvZENvdW50cygpLAogICAgdmFs
-IHRvdGFsOiBQZXJpb2RDb3VudHMgPSBQZXJpb2RDb3VudHMoKSwKKSB7CiAg
-ICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgRU1QVFkgPSBVc2Fn
-ZU92ZXJ2aWV3KCkKICAgIH0KfQo=
+package com.reeltracker.model
+
+/** Counts for the current day. Event timestamps are retained for calendar grouping only. */
+data class DayStats(
+    val count: Int,
+    val shortsCount: Int = 0,
+    val lastAt: Long? = null,
+) {
+    companion object {
+        val EMPTY = DayStats(0, 0, null)
+    }
+}
+
+/** One local calendar day's count, derived from the persisted reel event history. */
+data class DailyReelCount(
+    val day: String,
+    val total: Int,
+)
+
+/** Platform totals for one calendar period. */
+data class PeriodCounts(
+    val instagramReels: Int = 0,
+    val youtubeShorts: Int = 0,
+) {
+    val total: Int get() = instagramReels + youtubeShorts
+}
+
+/** Monday-to-Sunday, current-month, and all-time counts. */
+data class UsageOverview(
+    val thisWeek: PeriodCounts = PeriodCounts(),
+    val thisMonth: PeriodCounts = PeriodCounts(),
+    val total: PeriodCounts = PeriodCounts(),
+) {
+    companion object {
+        val EMPTY = UsageOverview()
+    }
+}

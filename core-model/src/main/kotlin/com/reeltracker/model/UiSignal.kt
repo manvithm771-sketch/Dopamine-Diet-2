@@ -1,29 +1,41 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIubW9kZWwKCi8qKgogKiBFdmVyeXRo
-aW5nIHRoZSBkZXRlY3RvciBpcyBhbGxvd2VkIHRvIGtub3cgYWJvdXQgdGhl
-IG91dHNpZGUgd29ybGQuCiAqIGB0YCBpcyBTeXN0ZW1DbG9jay5lbGFwc2Vk
-UmVhbHRpbWUoKSBhdCB0aGUgdGltZSBvZiB0aGUgZXZlbnQuCiAqLwpzZWFs
-ZWQgaW50ZXJmYWNlIFVpU2lnbmFsIHsKICAgIHZhbCB0OiBMb25nCgogICAg
-ZGF0YSBjbGFzcyBGb3JlZ3JvdW5kKAogICAgICAgIHZhbCBwa2c6IFN0cmlu
-ZywKICAgICAgICB2YWwgY2xzOiBTdHJpbmc/LAogICAgICAgIG92ZXJyaWRl
-IHZhbCB0OiBMb25nLAogICAgKSA6IFVpU2lnbmFsCgogICAgZGF0YSBjbGFz
-cyBTY3JvbGxlZCgKICAgICAgICB2YWwgZnJvbUluZGV4OiBJbnQsICAgICAg
-Ly8gLTEgd2hlbiB0aGUgZXZlbnQgZG9lc24ndCBleHBvc2UgaXQKICAgICAg
-ICB2YWwgdG9JbmRleDogSW50LCAgICAgICAgLy8gLTEgd2hlbiB0aGUgZXZl
-bnQgZG9lc24ndCBleHBvc2UgaXQKICAgICAgICB2YWwgaXRlbUNvdW50OiBJ
-bnQsICAgICAgLy8gLTEgd2hlbiB0aGUgZXZlbnQgZG9lc24ndCBleHBvc2Ug
-aXQKICAgICAgICB2YWwgZGVsdGFZOiBJbnQsCiAgICAgICAgdmFsIHNjcm9s
-bFk6IEludCwKICAgICAgICB2YWwgc291cmNlSWQ6IFN0cmluZz8sICAgLy8g
-dmlld0lkUmVzb3VyY2VOYW1lCiAgICAgICAgdmFsIHNvdXJjZUNsYXNzOiBT
-dHJpbmc/LAogICAgICAgIG92ZXJyaWRlIHZhbCB0OiBMb25nLAogICAgKSA6
-IFVpU2lnbmFsCgogICAgZGF0YSBjbGFzcyBXaW5kb3dTdGF0ZSgKICAgICAg
-ICB2YWwgY2xzOiBTdHJpbmc/LAogICAgICAgIHZhbCByb290RGVzY0hhc2g6
-IEludCwgICAvLyBoYXNoIG9ubHkg4oCUIG5ldmVyIHRoZSB0ZXh0IGl0c2Vs
-ZgogICAgICAgIG92ZXJyaWRlIHZhbCB0OiBMb25nLAogICAgKSA6IFVpU2ln
-bmFsCgogICAgLyoqCiAgICAgKiBUWVBFX1ZJRVdfU0VMRUNURUQuIE5vdCBp
-biB0aGUgb3JpZ2luYWwgZGVzaWduOiBNMCBzaG93ZWQgdGhhdCBJbnN0YWdy
-YW0ncyB0YWIgc3dpdGNoZXMKICAgICAqIGZpcmUgbm8gd2luZG93LXN0YXRl
-IGNoYW5nZSwgb25seSBhIHNlbGVjdGlvbiBvbiB0aGUgdGFiIHZpZXcgKGBj
-bGlwc190YWJgLCBgZmVlZF90YWJgLCAuLi4pLgogICAgICovCiAgICBkYXRh
-IGNsYXNzIFNlbGVjdGVkKAogICAgICAgIHZhbCBzb3VyY2VJZDogU3RyaW5n
-PywKICAgICAgICBvdmVycmlkZSB2YWwgdDogTG9uZywKICAgICkgOiBVaVNp
-Z25hbAp9Cg==
+package com.reeltracker.model
+
+/**
+ * Everything the detector is allowed to know about the outside world.
+ * `t` is SystemClock.elapsedRealtime() at the time of the event.
+ */
+sealed interface UiSignal {
+    val t: Long
+
+    data class Foreground(
+        val pkg: String,
+        val cls: String?,
+        override val t: Long,
+    ) : UiSignal
+
+    data class Scrolled(
+        val fromIndex: Int,      // -1 when the event doesn't expose it
+        val toIndex: Int,        // -1 when the event doesn't expose it
+        val itemCount: Int,      // -1 when the event doesn't expose it
+        val deltaY: Int,
+        val scrollY: Int,
+        val sourceId: String?,   // viewIdResourceName
+        val sourceClass: String?,
+        override val t: Long,
+    ) : UiSignal
+
+    data class WindowState(
+        val cls: String?,
+        val rootDescHash: Int,   // hash only — never the text itself
+        override val t: Long,
+    ) : UiSignal
+
+    /**
+     * TYPE_VIEW_SELECTED. Not in the original design: M0 showed that Instagram's tab switches
+     * fire no window-state change, only a selection on the tab view (`clips_tab`, `feed_tab`, ...).
+     */
+    data class Selected(
+        val sourceId: String?,
+        override val t: Long,
+    ) : UiSignal
+}

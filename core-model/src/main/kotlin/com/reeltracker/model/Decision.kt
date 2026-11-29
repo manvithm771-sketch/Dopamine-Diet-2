@@ -1,8 +1,10 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIubW9kZWwKCnNlYWxlZCBpbnRlcmZh
-Y2UgRGVjaXNpb24gewogICAgZGF0YSBvYmplY3QgSWdub3JlIDogRGVjaXNp
-b24KICAgIGRhdGEgb2JqZWN0IEVudGVyUmVlbHMgOiBEZWNpc2lvbgogICAg
-ZGF0YSBvYmplY3QgRXhpdFJlZWxzIDogRGVjaXNpb24KCiAgICAvKiogW2tl
-eV0gaXMgdW5pcXVlIHdpdGhpbiBhIHNlc3Npb247IFtzdHJhdGVneUlkXSBp
-cyBwZXJzaXN0ZWQgd2l0aCB0aGUgZXZlbnQuICovCiAgICBkYXRhIGNsYXNz
-IFJlZWxDb25maXJtZWQodmFsIGtleTogSW50LCB2YWwgc3RyYXRlZ3lJZDog
-U3RyaW5nKSA6IERlY2lzaW9uCn0K
+package com.reeltracker.model
+
+sealed interface Decision {
+    data object Ignore : Decision
+    data object EnterReels : Decision
+    data object ExitReels : Decision
+
+    /** [key] is unique within a session; [strategyId] is persisted with the event. */
+    data class ReelConfirmed(val key: Int, val strategyId: String) : Decision
+}
