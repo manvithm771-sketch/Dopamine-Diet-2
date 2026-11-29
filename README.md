@@ -1,29 +1,28 @@
-IyBEb3BhbWluZSBEaWV0CgpPbmUgbmF0aXZlIEFuZHJvaWQgYXBwbGljYXRp
-b24gY29tYmluaW5nIFJlZWxzL3Nob3J0LWZvcm0gdHJhY2tpbmcsIGRpZ2l0
-YWwtd2VsbGJlaW5nIHRvb2xzLCBmb2N1cyBzZXNzaW9ucywgYXBwIHJlc3Ry
-aWN0aW9ucywgc2NyZWVuLXRpbWUgcmVwb3J0aW5nLCBhbmQgdGhlIHVuaWZp
-ZWQgZm91ci1kZXN0aW5hdGlvbiBpbnRlcmZhY2UuCgojIyBTdHJ1Y3R1cmUK
-Ci0gYGFwcC9gIOKAlCB0aGUgb25seSBBbmRyb2lkIGFwcGxpY2F0aW9uLCBs
-YXVuY2hlciBhY3Rpdml0eSwgYW5kIHVuaWZpZWQgbmF2aWdhdGlvbi4KLSBg
-cmVlbHMvYCDigJQgUmVlbHMvc2hvcnQtZm9ybSB0cmFja2luZyBVSSBhbmQg
-ZmVhdHVyZSBpbnRlZ3JhdGlvbi4KLSBgd2VsbGJlaW5nL2Ag4oCUIGZvY3Vz
-IHNlc3Npb25zLCB1c2FnZSBzdGF0aXN0aWNzLCByZXN0cmljdGlvbnMsIGFu
-ZCB3ZWxsYmVpbmcgc2VydmljZXMuCi0gYHNlcnZpY2UvYCDigJQgYWNjZXNz
-aWJpbGl0eSBhbmQgb3ZlcmxheSBzZXJ2aWNlcyBmb3IgUmVlbHMgdHJhY2tp
-bmcuCi0gYGNvcmUtbW9kZWwvYCwgYGNvcmUtZGV0ZWN0L2AsIGBjb3JlLWRh
-dGEvYCDigJQgc2hhcmVkIHRyYWNraW5nIG1vZGVsLCBkZXRlY3Rpb24sIGFu
-ZCBwZXJzaXN0ZW5jZS4KLSBgZG9jcy9gIOKAlCBwcm9qZWN0IGRvY3VtZW50
-YXRpb24uCgpUaGUgcmVwb3NpdG9yeSBoYXMgb25lIEdyYWRsZSByb290IHBy
-b2plY3QgbmFtZWQgKipEb3BhbWluZSBEaWV0KiogYW5kIG9uZSBpbnN0YWxs
-YWJsZSBhcHBsaWNhdGlvbiBJRDogYGNvbS5kb3BhbWluZWRpZXRgLgoKIyMg
-QnVpbGQKClJlcXVpcmVzIEpESyAxNyBhbmQgQW5kcm9pZCBTREsgMzUuCgpg
-YGBiYXNoCi4vZ3JhZGxldyA6YXBwOmFzc2VtYmxlRGVidWcKYGBgCgpUaGUg
-ZGVidWcgQVBLIGlzIGdlbmVyYXRlZCBhdCBgYXBwL2J1aWxkL291dHB1dHMv
-YXBrL2RlYnVnL2FwcC1kZWJ1Zy5hcGtgLgoKIyMgQVBLIGRlbGl2ZXJ5CgpB
-UEsgYnVpbGRzIGFyZSBwdWJsaXNoZWQgb25seSBhcyBHaXRIdWIgQWN0aW9u
-cyB3b3JrZmxvdyBhcnRpZmFjdHMuIE9wZW4gdGhlIGxhdGVzdCBzdWNjZXNz
-ZnVsICoqQnVpbGQgRG9wYW1pbmUgRGlldCBBUEsqKiB3b3JrZmxvdyBydW4g
-YW5kIGRvd25sb2FkIHRoZSAqKkRvcGFtaW5lLURpZXQtZGVidWctYXBrKiog
-YXJ0aWZhY3QsIHRoZW4gZXh0cmFjdCBgYXBwLWRlYnVnLmFwa2AuIFRoZSBi
-dWlsZCB3b3JrZmxvdyBkb2VzIG5vdCBwdWJsaXNoIEFQS3MgYXMgR2l0SHVi
-IHJlbGVhc2UgYXNzZXRzLgo=
+# Dopamine Diet
+
+One native Android application combining Reels/short-form tracking, digital-wellbeing tools, focus sessions, app restrictions, screen-time reporting, and the unified four-destination interface.
+
+## Structure
+
+- `app/` — the only Android application, launcher activity, and unified navigation.
+- `reels/` — Reels/short-form tracking UI and feature integration.
+- `wellbeing/` — focus sessions, usage statistics, restrictions, and wellbeing services.
+- `service/` — accessibility and overlay services for Reels tracking.
+- `core-model/`, `core-detect/`, `core-data/` — shared tracking model, detection, and persistence.
+- `docs/` — project documentation.
+
+The repository has one Gradle root project named **Dopamine Diet** and one installable application ID: `com.dopaminediet`.
+
+## Build
+
+Requires JDK 17 and Android SDK 35.
+
+```bash
+./gradlew :app:assembleDebug
+```
+
+The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
+
+## APK delivery
+
+APK builds are published only as GitHub Actions workflow artifacts. Open the latest successful **Build Dopamine Diet APK** workflow run and download the **Dopamine-Diet-debug-apk** artifact, then extract `app-debug.apk`. The build workflow does not publish APKs as GitHub release assets.

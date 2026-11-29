@@ -1,21 +1,32 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBs
-aWNhdGlvbikKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uYW5kcm9p
-ZCkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkKfQph
-bmRyb2lkIHsKICAgIG5hbWVzcGFjZSA9ICJjb20uZm9jdXNkdW8iCiAgICBj
-b21waWxlU2RrID0gMzUKICAgIGRlZmF1bHRDb25maWcgewogICAgICAgIGFw
-cGxpY2F0aW9uSWQgPSAiY29tLmRvcGFtaW5lZGlldCIKICAgICAgICBtaW5T
-ZGsgPSAyOQogICAgICAgIHRhcmdldFNkayA9IDM1CiAgICAgICAgdmVyc2lv
-bkNvZGUgPSAxCiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMS4wIgogICAgfQog
-ICAgYnVpbGRGZWF0dXJlcyB7IGNvbXBvc2UgPSB0cnVlIH0KICAgIGNvbXBp
-bGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2
-YVZlcnNpb24uVkVSU0lPTl8xNwogICAgICAgIHRhcmdldENvbXBhdGliaWxp
-dHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CiAgICBrb3RsaW5P
-cHRpb25zIHsganZtVGFyZ2V0ID0gIjE3IiB9Cn0KZGVwZW5kZW5jaWVzIHsK
-ICAgIGltcGxlbWVudGF0aW9uKHByb2plY3QoIjpyZWVscyIpKQogICAgaW1w
-bGVtZW50YXRpb24ocHJvamVjdCgiOndlbGxiZWluZyIpKQogICAgaW1wbGVt
-ZW50YXRpb24obGlicy5hY3Rpdml0eS5jb21wb3NlKQogICAgaW1wbGVtZW50
-YXRpb24ocGxhdGZvcm0obGlicy5jb21wb3NlLmJvbSkpCiAgICBpbXBsZW1l
-bnRhdGlvbihsaWJzLmNvbXBvc2UudWkpCiAgICBpbXBsZW1lbnRhdGlvbihs
-aWJzLmNvbXBvc2UubWF0ZXJpYWwzKQogICAgaW1wbGVtZW50YXRpb24obGli
-cy5saWZlY3ljbGUucnVudGltZS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRp
-b24obGlicy5saWZlY3ljbGUudmlld21vZGVsLmNvbXBvc2UpCn0K
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
+android {
+    namespace = "com.focusduo"
+    compileSdk = 35
+    defaultConfig {
+        applicationId = "com.dopaminediet"
+        minSdk = 29
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+    }
+    buildFeatures { compose = true }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation(project(":reels"))
+    implementation(project(":wellbeing"))
+    implementation(libs.activity.compose)
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.material3)
+    implementation(libs.lifecycle.runtime.compose)
+    implementation(libs.lifecycle.viewmodel.compose)
+}

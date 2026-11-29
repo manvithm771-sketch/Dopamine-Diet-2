@@ -1,60 +1,64 @@
-cGFja2FnZSBjb20uZm9jdXNkdW8KCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLm1hdGVyaWFsMy5kYXJrQ29sb3JTY2hlbWUKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBjb20uZm9jdXNkdW8u
-dWkuRG9wYW1pbmVEaWV0SGFiaXRzRGVzdGluYXRpb24KaW1wb3J0IGNvbS5m
-b2N1c2R1by51aS5Eb3BhbWluZURpZXROYXZpZ2F0aW9uU2hlbGwKaW1wb3J0
-IGNvbS5mb2N1c2R1by51aS5Eb3BhbWluZURpZXRTY3JlZW5UaW1lRGVzdGlu
-YXRpb24KaW1wb3J0IGNvbS5mb2N1c2R1by51aS5Eb3BhbWluZURpZXRTY3Jv
-bGxEZXN0aW5hdGlvbgppbXBvcnQgY29tLmZvY3VzZHVvLnVpLkRvcGFtaW5l
-RGlldFNldHRpbmdzRGVzdGluYXRpb24KaW1wb3J0IGNvbS5taW5kZnVsLmFu
-ZHJvaWQubmF0aXZlYXBwLk1haW5BY3Rpdml0eSBhcyBNaW5kZnVsSG9zdEFj
-dGl2aXR5CgovKioKICogVGhlIHNpbmdsZSBwcm9kdWN0IGFjdGl2aXR5Lgog
-KgogKiBNaW5kZnVsJ3Mgc3RhcnR1cCBjb29yZGluYXRvciwgZGF0YWJhc2Ug
-bWlncmF0aW9uLCBwZXJtaXNzaW9uIGZsb3csIHVzYWdlCiAqIHJlZnJlc2gs
-IGZvY3VzLXNlc3Npb24gcmVjb3ZlcnkgYW5kIHJlc3RyaWN0aW9uIHN5bmNo
-cm9uaXphdGlvbiByZW1haW4gaW4KICogdGhlIGluaGVyaXRlZCBob3N0LiBP
-bmx5IHRoZSBwb3N0LW9uYm9hcmRpbmcgY29udGVudCBpcyByZXBsYWNlZCB3
-aXRoIHRoZQogKiB1bmlmaWVkIERvcGFtaW5lIERpZXQgZXhwZXJpZW5jZS4K
-ICovCmNsYXNzIERvcGFtaW5lRGlldEFjdGl2aXR5IDogTWluZGZ1bEhvc3RB
-Y3Rpdml0eSgpIHsKCiAgICBAQ29tcG9zYWJsZQogICAgb3ZlcnJpZGUgZnVu
-IE1haW5Db250ZW50KCkgewogICAgICAgIHZhbCBiYWNrZ3JvdW5kID0gQ29s
-b3IoMHhGRjA5MDkwRCkKICAgICAgICB2YWwgc3VyZmFjZSA9IENvbG9yKDB4
-RkYxNzE3MUYpCiAgICAgICAgdmFsIHZpb2xldCA9IENvbG9yKDB4RkZCNjlB
-RkYpCgogICAgICAgIE1hdGVyaWFsVGhlbWUoCiAgICAgICAgICAgIGNvbG9y
-U2NoZW1lID0gZGFya0NvbG9yU2NoZW1lKAogICAgICAgICAgICAgICAgcHJp
-bWFyeSA9IHZpb2xldCwKICAgICAgICAgICAgICAgIHNlY29uZGFyeSA9IENv
-bG9yKDB4RkZEM0MyRkYpLAogICAgICAgICAgICAgICAgYmFja2dyb3VuZCA9
-IGJhY2tncm91bmQsCiAgICAgICAgICAgICAgICBzdXJmYWNlID0gc3VyZmFj
-ZSwKICAgICAgICAgICAgICAgIG9uUHJpbWFyeSA9IENvbG9yKDB4RkYxNzEy
-MUYpLAogICAgICAgICAgICAgICAgb25CYWNrZ3JvdW5kID0gQ29sb3IoMHhG
-RkY3RjVGQyksCiAgICAgICAgICAgICAgICBvblN1cmZhY2UgPSBDb2xvcigw
-eEZGRjdGNUZDKQogICAgICAgICAgICApCiAgICAgICAgKSB7CiAgICAgICAg
-ICAgIERvcGFtaW5lRGlldE5hdmlnYXRpb25TaGVsbCgKICAgICAgICAgICAg
-ICAgIGhhYml0cyA9IHsgRG9wYW1pbmVEaWV0SGFiaXRzRGVzdGluYXRpb24o
-KSB9LAogICAgICAgICAgICAgICAgc2Nyb2xsID0geyBEb3BhbWluZURpZXRT
-Y3JvbGxEZXN0aW5hdGlvbigpIH0sCiAgICAgICAgICAgICAgICBzY3JlZW5U
-aW1lID0geyBEb3BhbWluZURpZXRTY3JlZW5UaW1lRGVzdGluYXRpb24oKSB9
-LAogICAgICAgICAgICAgICAgc2V0dGluZ3MgPSB7CiAgICAgICAgICAgICAg
-ICAgICAgRG9wYW1pbmVEaWV0U2V0dGluZ3NEZXN0aW5hdGlvbigKICAgICAg
-ICAgICAgICAgICAgICAgICAgZGF0YWJhc2UgPSBkYXRhYmFzZSwKICAgICAg
-ICAgICAgICAgICAgICAgICAgb25TdGFydEZvY3VzID0gOjpzdGFydEZvY3Vz
-U2Vzc2lvbiwKICAgICAgICAgICAgICAgICAgICAgICAgb25GaW5pc2hGb2N1
-cyA9IDo6ZmluaXNoRm9jdXNTZXNzaW9uLAogICAgICAgICAgICAgICAgICAg
-ICAgICBvblNhdmVGb2N1c1Byb2ZpbGUgPSA6OnNhdmVGb2N1c1Byb2ZpbGUs
-CiAgICAgICAgICAgICAgICAgICAgICAgIG9uU2F2ZUZvY3VzUmVmbGVjdGlv
-biA9IDo6c2F2ZUZvY3VzUmVmbGVjdGlvbiwKICAgICAgICAgICAgICAgICAg
-ICAgICAgb25SZXF1ZXN0T3ZlcmxheUFjY2VzcyA9IDo6cmVxdWVzdE92ZXJs
-YXlBY2Nlc3MsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQXBwbHlSZXN0
-cmljdGlvbnMgPSA6OmFwcGx5U2F2ZWRSZXN0cmljdGlvbnMsCiAgICAgICAg
-ICAgICAgICAgICAgICAgIG9uU2F2ZUFwcFJlc3RyaWN0aW9uID0gOjpzYXZl
-QXBwUmVzdHJpY3Rpb24sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRGVs
-ZXRlQXBwUmVzdHJpY3Rpb24gPSA6OmRlbGV0ZUFwcFJlc3RyaWN0aW9uLAog
-ICAgICAgICAgICAgICAgICAgICAgICBvblNhdmVSZXN0cmljdGlvbkdyb3Vw
-ID0gOjpzYXZlUmVzdHJpY3Rpb25Hcm91cCwKICAgICAgICAgICAgICAgICAg
-ICAgICAgb25EZWxldGVSZXN0cmljdGlvbkdyb3VwID0gOjpkZWxldGVSZXN0
-cmljdGlvbkdyb3VwLAogICAgICAgICAgICAgICAgICAgICAgICBvblNhdmVX
-ZWxsYmVpbmcgPSA6OnNhdmVXZWxsYmVpbmcKICAgICAgICAgICAgICAgICAg
-ICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9
-CiAgICB9Cn0K
+package com.focusduo
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+import com.focusduo.ui.DopamineDietHabitsDestination
+import com.focusduo.ui.DopamineDietNavigationShell
+import com.focusduo.ui.DopamineDietScreenTimeDestination
+import com.focusduo.ui.DopamineDietScrollDestination
+import com.focusduo.ui.DopamineDietSettingsDestination
+import com.mindful.android.nativeapp.MainActivity as MindfulHostActivity
+
+/**
+ * The single product activity.
+ *
+ * Mindful's startup coordinator, database migration, permission flow, usage
+ * refresh, focus-session recovery and restriction synchronization remain in
+ * the inherited host. Only the post-onboarding content is replaced with the
+ * unified Dopamine Diet experience.
+ */
+class DopamineDietActivity : MindfulHostActivity() {
+
+    @Composable
+    override fun MainContent() {
+        val background = Color(0xFF09090D)
+        val surface = Color(0xFF17171F)
+        val violet = Color(0xFFB69AFF)
+
+        MaterialTheme(
+            colorScheme = darkColorScheme(
+                primary = violet,
+                secondary = Color(0xFFD3C2FF),
+                background = background,
+                surface = surface,
+                onPrimary = Color(0xFF17121F),
+                onBackground = Color(0xFFF7F5FC),
+                onSurface = Color(0xFFF7F5FC)
+            )
+        ) {
+            DopamineDietNavigationShell(
+                habits = { DopamineDietHabitsDestination() },
+                scroll = { DopamineDietScrollDestination() },
+                screenTime = { DopamineDietScreenTimeDestination() },
+                settings = {
+                    DopamineDietSettingsDestination(
+                        database = database,
+                        onStartFocus = ::startFocusSession,
+                        onFinishFocus = ::finishFocusSession,
+                        onSaveFocusProfile = ::saveFocusProfile,
+                        onSaveFocusReflection = ::saveFocusReflection,
+                        onRequestOverlayAccess = ::requestOverlayAccess,
+                        onApplyRestrictions = ::applySavedRestrictions,
+                        onSaveAppRestriction = ::saveAppRestriction,
+                        onDeleteAppRestriction = ::deleteAppRestriction,
+                        onSaveRestrictionGroup = ::saveRestrictionGroup,
+                        onDeleteRestrictionGroup = ::deleteRestrictionGroup,
+                        onSaveWellbeing = ::saveWellbeing
+                    )
+                }
+            )
+        }
+    }
+}
