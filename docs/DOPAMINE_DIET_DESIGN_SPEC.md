@@ -1,180 +1,145 @@
-IyBEb3BhbWluZSBEaWV0IOKAlCBVbmlmaWVkIFVJIERlc2lnbiBTcGVjaWZp
-Y2F0aW9uCgpTdGF0dXM6IERlc2lnbiBmb3VuZGF0aW9uLCBhcHByb3ZlZCBk
-aXJlY3Rpb24gZnJvbSBwcm9kdWN0IGRlY2lzaW9ucyAgClByb2R1Y3Q6IERv
-cGFtaW5lIERpZXQgIApQbGF0Zm9ybTogQW5kcm9pZCAoSmV0cGFjayBDb21w
-b3NlKSAgClZpc3VhbCBkaXJlY3Rpb246IERhcmstZmlyc3QsIGlPUy1zdGFu
-ZGFyZCBpbnRlcmFjdGlvbiBxdWFsaXR5LCBpbnNwaXJlZCBieSBPcGFsCgoj
-IyAxLiBQcm9kdWN0IHN0cnVjdHVyZQoKRG9wYW1pbmUgRGlldCBpcyBvbmUg
-QW5kcm9pZCBhcHBsaWNhdGlvbiBhc3NlbWJsZWQgZnJvbSB0aGUgZXhpc3Rp
-bmcgTWluZGZ1bCBhbmQgRG9wYW1pbmUgRGlldCBwcm9qZWN0cy4gSXQgaXMg
-bm90IGEgbGF1bmNoZXIgZm9yIHR3byBzZXBhcmF0ZSBhcHAgZXhwZXJpZW5j
-ZXMuCgpUaGUgdW5pZmllZCBhcHAgaGFzIGV4YWN0bHkgZm91ciBwcmltYXJ5
-IGRlc3RpbmF0aW9ucyBpbiBhIHBlcnNpc3RlbnQgYm90dG9tIG5hdmlnYXRp
-b24gYmFyOgoKMS4gSGFiaXRzCjIuIFNjcm9sbAozLiBTY3JlZW4gdGltZQo0
-LiBTZXR0aW5ncwoKSGFiaXRzIGlzIHRoZSBpbml0aWFsIGRlc3RpbmF0aW9u
-IGFmdGVyIGxhdW5jaC4KClRoZSB0aGlyZCBwcm9qZWN0IGlzIG5vdCBwYXJ0
-IG9mIHRoaXMgZGVzaWduIGltcGxlbWVudGF0aW9uIHVudGlsIGl0cyBwcm9j
-ZXNzaW5nIGlzIGNvbXBsZXRlIGFuZCBpdCBpcyBleHBsaWNpdGx5IGFkZGVk
-IHRvIHRoZSBwcm9kdWN0LgoKIyMgMi4gRGVzaWduIHByaW5jaXBsZXMKCi0g
-RGFyay1maXJzdDogdXNlIGEgZGVlcCBjaGFyY29hbC9uZWFyLWJsYWNrIGNh
-bnZhcywgbm90IGEgZmxhdCBncmV5IHNjcmVlbi4KLSBpT1Mtc3RhbmRhcmQg
-cXVhbGl0eTogc3Ryb25nIHR5cG9ncmFwaGljIGhpZXJhcmNoeSwgY29uc2lz
-dGVudCBzcGFjaW5nLCBjbGVhciB0b3VjaCB0YXJnZXRzLCByZXN0cmFpbmVk
-IHNlcGFyYXRvcnMsIHByZWRpY3RhYmxlIG5hdmlnYXRpb24sIHBvbGlzaGVk
-IHNoZWV0cy9kaWFsb2dzLCBhbmQgZGVsaWJlcmF0ZSBtb3Rpb24uCi0gT3Bh
-bC1pbnNwaXJlZCB2aXN1YWwgbGFuZ3VhZ2U6IGNhbG0gZGFyayBzdXJmYWNl
-cywgbHVtaW5vdXMgdmlvbGV0IGFjY2VudHMsIGNsZWFyIGZvY3VzLW9yaWVu
-dGVkIGluZm9ybWF0aW9uIGhpZXJhcmNoeSwgcHVycG9zZWZ1bCBwcm9ncmVz
-cyB2aXN1YWxzLCByZWZpbmVkIGNhcmRzLCBhbmQgbG93LW5vaXNlIGxheW91
-dHMuCi0gT3JpZ2luYWwgRG9wYW1pbmUgRGlldCBpZGVudGl0eTogZG8gbm90
-IHJldXNlIE9wYWwgbG9nb3MsIHByb3ByaWV0YXJ5IGlsbHVzdHJhdGlvbnMs
-IGV4YWN0IHNjcmVlbiBjb21wb3NpdGlvbnMsIGNvcHksIG9yIGJyYW5kZWQg
-YXNzZXRzLgotIEZ1bmN0aW9uYWxpdHkgYmVmb3JlIGRlY29yYXRpb246IHBy
-ZXNlcnZlIGV4aXN0aW5nIE1pbmRmdWwgYW5kIERvcGFtaW5lIERpZXQgY2Fw
-YWJpbGl0aWVzIHdoaWxlIHJlZGVzaWduaW5nIHRoZWlyIHByZXNlbnRhdGlv
-bi4KLSBUcnV0aGZ1bCBkYXRhOiBuZXZlciBkaXNwbGF5IGludmVudGVkIHVz
-YWdlIG51bWJlcnMsIHN0cmVha3MsIHByb2dyZXNzLCBvciBwZXJtaXNzaW9u
-IHN0YXRlcyBpbiBwcm9kdWN0aW9uIFVJLgotIEFjY2Vzc2liaWxpdHk6IG1h
-aW50YWluIHJlYWRhYmxlIGNvbnRyYXN0LCBzY2FsYWJsZSB0ZXh0LCBtZWFu
-aW5nZnVsIGNvbnRlbnQgZGVzY3JpcHRpb25zLCBhbmQgdG91Y2ggdGFyZ2V0
-cyBzdWl0YWJsZSBmb3IgQW5kcm9pZC4KCiMjIDMuIEluaXRpYWwgZGVzaWdu
-IHRva2VucwoKVGhlc2UgYXJlIHN0YXJ0aW5nIHRva2Vucy4gVGhleSBzaG91
-bGQgYmUgY2VudHJhbGl6ZWQgaW4gdGhlIENvbXBvc2UgdGhlbWUgYW5kIHJl
-ZmluZWQgZHVyaW5nIGltcGxlbWVudGF0aW9uLgoKfCBUb2tlbiB8IEluaXRp
-YWwgdmFsdWUgfCBQdXJwb3NlIHwKfC0tLXwtLS18LS0tfAp8IEFwcCBiYWNr
-Z3JvdW5kIHwgIzBCMEIxMCB8IE1haW4gc2NyZWVuIGNhbnZhcyB8CnwgU3Vy
-ZmFjZSB8ICMxNTE1MUQgfCBQcmltYXJ5IGNhcmRzIGFuZCBuYXZpZ2F0aW9u
-IHwKfCBFbGV2YXRlZCBzdXJmYWNlIHwgIzIwMjAyQSB8IE5lc3RlZCBjYXJk
-cyBhbmQgc2VsZWN0ZWQgY29udHJvbHMgfAp8IFByaW1hcnkgdGV4dCB8ICNG
-NUY1RkEgfCBNYWluIGxhYmVscyBhbmQgdmFsdWVzIHwKfCBTZWNvbmRhcnkg
-dGV4dCB8ICNBN0E3QjUgfCBTdXBwb3J0aW5nIGluZm9ybWF0aW9uIHwKfCBN
-dXRlZCB0ZXh0IHwgIzc3Nzc4NSB8IExvdy1wcmlvcml0eSBtZXRhZGF0YSB8
-CnwgQWNjZW50IHZpb2xldCB8ICNBNzhCRkEgfCBQcmltYXJ5IGFjdGlvbnMg
-YW5kIGFjdGl2ZSBzdGF0ZXMgfAp8IEFjY2VudCB2aW9sZXQgYnJpZ2h0IHwg
-I0M0QjVGRCB8IEhpZ2hsaWdodHMgYW5kIHByb2dyZXNzIHwKfCBQb3NpdGl2
-ZSB8ICM2MkQ2QTMgfCBTdWNjZXNzZnVsIHByb2dyZXNzL3N0YXR1cyB8Cnwg
-V2FybmluZyB8ICNGMkMwNzggfCBBdHRlbnRpb24gYW5kIHBlcm1pc3Npb24g
-c3RhdGVzIHwKfCBEaXZpZGVyIHwgIzMwMzAzQSB8IFN1YnRsZSBzZXBhcmF0
-aW9uIHwKClVzZSByb3VuZGVkIHNoYXBlcyBjb25zaXN0ZW50bHksIGJ1dCBh
-dm9pZCBtYWtpbmcgZXZlcnkgc3VyZmFjZSBhIHNlcGFyYXRlIGNhcmQuIFJl
-c2VydmUgZ3JhZGllbnRzIGFuZCBnbG93IGZvciBhIHNtYWxsIG51bWJlciBv
-ZiBtZWFuaW5nZnVsIGZvY3VzL3Byb2dyZXNzIG1vbWVudHMuCgojIyA0LiBT
-aGFyZWQgYXBwbGljYXRpb24gc2hlbGwKCi0gT25lIGxhdW5jaGVyIGFjdGl2
-aXR5IGFuZCBvbmUgYXBwbGljYXRpb24gbmF2aWdhdGlvbiBzdGF0ZS4KLSBQ
-ZXJzaXN0ZW50IGJvdHRvbSBuYXZpZ2F0aW9uOiBIYWJpdHMsIFNjcm9sbCwg
-U2NyZWVuIHRpbWUsIFNldHRpbmdzLgotIFByZXNlcnZlIGVhY2ggZGVzdGlu
-YXRpb24ncyBzY3JvbGwgcG9zaXRpb24gYW5kIHJlbGV2YW50IGxvY2FsIHN0
-YXRlIHdoZW4gc3dpdGNoaW5nIHRhYnMuCi0gVXNlIGEgY29uc2lzdGVudCB0
-b3AtbGV2ZWwgdGl0bGUvaGVhZGVyIHBhdHRlcm4sIHNhZmUtYXJlYSBoYW5k
-bGluZywgYW5kIHN5c3RlbS1iYXIgdHJlYXRtZW50LgotIFVzZSBuYXRpdmUg
-QW5kcm9pZCBiYWNrIGJlaGF2aW91ciBmb3IgbmVzdGVkIGRldGFpbCBzY3Jl
-ZW5zIGFuZCBzaGVldHMuCi0gQXZvaWQgbmVzdGVkIGJvdHRvbSBuYXZpZ2F0
-aW9uIGJhcnMuIEV4aXN0aW5nIHByb2plY3Qgc2NyZWVucyBtdXN0IGJlIHJl
-ZmFjdG9yZWQgaW50byBjb250ZW50IGRlc3RpbmF0aW9ucyBiZWZvcmUgYmVp
-bmcgaG9zdGVkIGJ5IHRoZSB1bmlmaWVkIHNoZWxsLgoKIyMgNS4gRGVzdGlu
-YXRpb24gZGVzaWduIGJyaWVmcwoKIyMjIEhhYml0cyDigJQgbmV3IGRlc2ln
-bgoKQ3JlYXRlIHRoaXMgZXhwZXJpZW5jZSBmcm9tIHNjcmF0Y2guIERvIG5v
-dCByZXVzZSBNaW5kZnVsJ3MgZXhpc3RpbmcgSGFiaXRzIFVJIG9yIG1ha2Ug
-YSBoeWJyaWQgb2YgdGhlIG9sZCBzY3JlZW4uCgpUaGUgbmV3IHBhZ2Ugc2hv
-dWxkIHN1cHBvcnQgdGhlIGhhYml0IGNhcGFiaWxpdGllcyBhY3R1YWxseSBw
-cmVzZW50IG9yIGV4cGxpY2l0bHkgYXBwcm92ZWQgZm9yIHRoZSBwcm9kdWN0
-LiBUaGUgaW5pdGlhbCB2aXN1YWwgaGllcmFyY2h5IHNob3VsZCBiZToKCi0g
-QSBjb25jaXNlIGdyZWV0aW5nIGFuZCBkYXRlLgotIEEgY29tcGFjdCB3ZWVr
-L2RheSBzZWxlY3RvciB3aGVyZSB1c2VmdWwuCi0gQSBjbGVhciBkYWlseSBw
-cm9ncmVzcyBzdW1tYXJ5LgotIEEgcmVhZGFibGUgbGlzdCBvZiB0b2RheSdz
-IGhhYml0cyB3aXRoIGNvbXBsZXRpb24gc3RhdGUuCi0gQSBkZWxpYmVyYXRl
-IGFkZC9tYW5hZ2UgaGFiaXQgYWN0aW9uLgotIEhhYml0IGRldGFpbCwgc2No
-ZWR1bGluZywgcmVtaW5kZXIsIGFuZCBoaXN0b3J5IHN0YXRlcyBvbmx5IHdo
-ZXJlIGJhY2tlZCBieSBpbXBsZW1lbnRlZCBmdW5jdGlvbmFsaXR5LgoKRG8g
-bm90IGludmVudCBnYW1pZmljYXRpb24sIHN0cmVhayBydWxlcywgWFAsIHJl
-d2FyZHMsIG9yIGhhYml0IHR5cGVzIGJlZm9yZSB0aGVpciBiZWhhdmlvdXIg
-aXMgZGVmaW5lZC4KCiMjIyBTY3JvbGwg4oCUIGV4aXN0aW5nIERvcGFtaW5l
-IERpZXQgZnVuY3Rpb25hbGl0eQoKUmVkZXNpZ24gaXRzIHByZXNlbnRhdGlv
-biBpbiB0aGUgc2hhcmVkIHZpc3VhbCBzeXN0ZW0gd2hpbGUgcHJlc2Vydmlu
-ZyB0aGUgZXhpc3Rpbmcgc2Nyb2xsaW5nLXRyYWNraW5nIGZ1bmN0aW9uYWxp
-dHkgYW5kIGRhdGEgc2VtYW50aWNzLgoKS2VlcCB0aGUgZXhpc3RpbmcgZmVh
-dHVyZSBiZWhhdmlvdXIsIHRyYWNraW5nIHN0YXR1cywgYWNjZXNzaWJpbGl0
-eS1wZXJtaXNzaW9uIHBhdGgsIFJlZWxzL1Nob3J0cyBjb3VudHMsIHBlcmlv
-ZCBzdW1tYXJpZXMsIGJyYWluLXN0YXR1cyBmZWF0dXJlLCBhbmQgb3RoZXIg
-dmVyaWZpZWQgY2FwYWJpbGl0aWVzLiBEbyBub3QgcmVtb3ZlIG9yIHNpbGVu
-dGx5IGNoYW5nZSB3b3JraW5nIGJlaGF2aW91ciBhcyBwYXJ0IG9mIHRoZSB2
-aXN1YWwgcmVkZXNpZ24uCgojIyMgU2NyZWVuIHRpbWUg4oCUIGV4aXN0aW5n
-IE1pbmRmdWwgZnVuY3Rpb25hbGl0eQoKUmVkZXNpZ24gaXRzIHByZXNlbnRh
-dGlvbiBpbiB0aGUgc2hhcmVkIHZpc3VhbCBzeXN0ZW0gd2hpbGUgcHJlc2Vy
-dmluZyBNaW5kZnVsJ3MgZXhpc3RpbmcgdXNhZ2UgZGF0YSBhbmQgYW5hbHl0
-aWNzIGJlaGF2aW91ci4KClJldGFpbiB0aGUgdmVyaWZpZWQgZGFpbHkvd2Vl
-a2x5IHVzYWdlIHZpZXdzLCBhcHAtbGV2ZWwgdXNhZ2UgZGV0YWlscywgbWV0
-cmljIHNlbGVjdGlvbiwgZGF0ZSBuYXZpZ2F0aW9uLCBhbmQgdXNhZ2UtYWNj
-ZXNzL2VtcHR5L2Vycm9yIHN0YXRlcy4gS2VlcCBkYXRhIHNvdXJjZWQgZnJv
-bSB0aGUgZXhpc3RpbmcgTWluZGZ1bCByZXBvc2l0b3JpZXMgYW5kIGRhdGFi
-YXNlLgoKIyMjIFNldHRpbmdzIOKAlCB1bmlmaWVkCgpDcmVhdGUgb25lIFNl
-dHRpbmdzIGRlc3RpbmF0aW9uIHVzaW5nIG9ubHkgcmVsZXZhbnQgZXhpc3Rp
-bmcgc2V0dGluZ3MgZnJvbSBib3RoIHByb2plY3RzLiBBdWRpdCBhbmQgZ3Jv
-dXAgc2V0dGluZ3MgYmVmb3JlIGltcGxlbWVudGF0aW9uIHNvIGR1cGxpY2F0
-ZXMgZG8gbm90IGFwcGVhci4KClVzZSBjbGVhciBncm91cHMgc3VjaCBhcyBh
-cHAgcHJlZmVyZW5jZXMsIG5vdGlmaWNhdGlvbnMvcmVtaW5kZXJzLCBwZXJt
-aXNzaW9ucywgcHJpdmFjeS9kYXRhLCBhbmQgYWJvdXQgb25seSB3aGVuIHRo
-b3NlIG9wdGlvbnMgYXJlIHN1cHBvcnRlZCBieSB0aGUgZXhpc3RpbmcgcHJv
-ZHVjdC4gRG8gbm90IGludmVudCBjb250cm9scyB0aGF0IGhhdmUgbm8gYmFj
-a2luZyBiZWhhdmlvdXIuCgojIyA2LiBTaGFyZWQgY29tcG9uZW50cwoKQnVp
-bGQgcmV1c2FibGUgQ29tcG9zZSBjb21wb25lbnRzIGZvcjoKLSBTY3JlZW4g
-aGVhZGVycyBhbmQgc2VjdGlvbiBoZWFkaW5ncwotIFByaW1hcnkgYW5kIHNl
-Y29uZGFyeSBidXR0b25zCi0gUXVpZXQgaWNvbiBidXR0b25zCi0gTWV0cmlj
-L3Byb2dyZXNzIGNhcmRzCi0gSGFiaXQgcm93cyBhbmQgc3RhdHVzIGluZGlj
-YXRvcnMKLSBTZWdtZW50ZWQgc2VsZWN0b3JzCi0gQ2hhcnRzIGFuZCBjaGFy
-dCBsZWdlbmRzCi0gU2V0dGluZ3Mgcm93cyBhbmQgZ3JvdXBlZCBzZXR0aW5n
-cyBwYW5lbHMKLSBFbXB0eSwgbG9hZGluZywgcGVybWlzc2lvbi1yZXF1aXJl
-ZCwgYW5kIGVycm9yIHN0YXRlcwotIENvbmZpcm1hdGlvbiBkaWFsb2dzIGFu
-ZCBib3R0b20gc2hlZXRzCgpDb21wb25lbnRzIG11c3QgZXhwb3NlIHN0YXRl
-IGFuZCBjYWxsYmFja3M7IHRoZXkgbXVzdCBub3QgY29udGFpbiBmYWtlIHN0
-YXRpYyBwcm9kdWN0aW9uIGRhdGEuCgojIyA3LiBNb3Rpb24gYW5kIGludGVy
-YWN0aW9uCgotIFVzZSBzaG9ydCwgc3VidGxlIHRyYW5zaXRpb25zIGZvciB0
-YWIgY2hhbmdlcyBhbmQgc3RhdGUgdXBkYXRlcy4KLSBBdm9pZCBjb250aW51
-b3VzIGRlY29yYXRpdmUgYW5pbWF0aW9uIHRoYXQgaGFybXMgYmF0dGVyeSwg
-YWNjZXNzaWJpbGl0eSwgb3IgcGVyY2VpdmVkIHBlcmZvcm1hbmNlLgotIFVz
-ZSBoYXB0aWNzIG9ubHkgZm9yIG1lYW5pbmdmdWwgY29tcGxldGlvbiBvciBj
-b25maXJtYXRpb24gYWN0aW9ucy4KLSBFbnN1cmUgc2Nyb2xsIHJlbWFpbnMg
-c3RhYmxlOyBkbyBub3QgaW50cm9kdWNlIG92ZXJsYXlzIG9yIGFuaW1hdGVk
-IGxheW91dCBzaGlmdHMgdGhhdCBjYXVzZSBmbGlja2VyLgoKIyMgOC4gSW1w
-bGVtZW50YXRpb24gc2VxdWVuY2UKCjEuIFByZXNlcnZlIHRoZSBjdXJyZW50
-IHByb2plY3QgYmVoYXZpb3VyIGFuZCBtYXAgdGhlIGFjdHVhbCBzY3JlZW5z
-LCBkYXRhIG93bmVycywgcGVybWlzc2lvbiBmbG93cywgYW5kIG5hdmlnYXRp
-b24uCjIuIEJ1aWxkIHRoZSBzaGFyZWQgZGFyayB0aGVtZSwgdHlwb2dyYXBo
-eSwgc3BhY2luZywgc2hhcGVzLCBpY29ucywgYW5kIHJldXNhYmxlIGNvbXBv
-bmVudHMuCjMuIFJlcGxhY2UgdGhlIGN1cnJlbnQgdHdvLWNob2ljZSBsYXVu
-Y2hlciB3aXRoIG9uZSBmb3VyLWRlc3RpbmF0aW9uIGFwcGxpY2F0aW9uIHNo
-ZWxsLgo0LiBCdWlsZCB0aGUgbmV3IEhhYml0cyBkZXN0aW5hdGlvbi4KNS4g
-UmVmYWN0b3IgRG9wYW1pbmUgRGlldCBTY3JvbGwgY29udGVudCBpbnRvIGEg
-ZGVzdGluYXRpb24gd2l0aG91dCBjaGFuZ2luZyBpdHMgdHJhY2tpbmcgbG9n
-aWMuCjYuIFJlZmFjdG9yIE1pbmRmdWwgU2NyZWVuIFRpbWUgY29udGVudCBp
-bnRvIGEgZGVzdGluYXRpb24gd2l0aG91dCBjaGFuZ2luZyBpdHMgdXNhZ2Ug
-bG9naWMuCjcuIENvbnNvbGlkYXRlIFNldHRpbmdzIGFuZCByZW1vdmUgZHVw
-bGljYXRlIG5hdmlnYXRpb24vc2V0dGluZ3Mgb25seSBhZnRlciBhdWRpdGlu
-ZyB0aGVpciBiZWhhdmlvdXIuCjguIFZhbGlkYXRlIGNvbXBpbGF0aW9uLCBv
-bmJvYXJkaW5nLCBwZXJtaXNzaW9ucywgZGF0YWJhc2UgbWlncmF0aW9uLCBh
-bGwgZm91ciBkZXN0aW5hdGlvbnMsIGJhY2sgbmF2aWdhdGlvbiwgYW5kIEFQ
-SyBpbnN0YWxsYXRpb24uCgojIyA5LiBDdXJyZW50IGFyY2hpdGVjdHVyZSBm
-aW5kaW5nCgpBdCB0aGUgdGltZSB0aGlzIHNwZWNpZmljYXRpb24gd2FzIGNy
-ZWF0ZWQsIGBVbmlmaWVkQXBwL2FwcGAgc3RpbGwgY29udGFpbnMgYSBgTGF1
-bmNoZXJBY3Rpdml0eWAgdGhhdCBwcmVzZW50cyBzZXBhcmF0ZSBidXR0b25z
-IGZvciBEb3BhbWluZSBEaWV0IGFuZCBNaW5kZnVsIGFuZCBzdGFydHMgdGhl
-aXIgc2VwYXJhdGUgYWN0aXZpdGllcy4gVGhlIE1pbmRmdWwgaG9tZSBzY3Jl
-ZW4gYWxzbyBoYXMgaXRzIG93biBpbnRlcm5hbCBuYXZpZ2F0aW9uLiBUaGlz
-IGlzIG5vdCB5ZXQgdGhlIHJlcXVlc3RlZCBzaW5nbGUgZm91ci1kZXN0aW5h
-dGlvbiBhcHBsaWNhdGlvbi4KClRoZSBjdXJyZW50IG1vZHVsZSBsYXlvdXQg
-YWxyZWFkeSBpbmNsdWRlcyBgOmRvcGFtaW5lYCBhbmQgYDptaW5kZnVsYCBh
-cyBsaWJyYXJpZXMsIHNvIHRoZSByZWRlc2lnbiBzaG91bGQgcmV1c2UgdGhl
-aXIgdW5kZXJseWluZyBmdW5jdGlvbmFsaXR5IHJhdGhlciB0aGFuIGxhdW5j
-aCB0aGVtIGFzIHNlcGFyYXRlIGFwcCBleHBlcmllbmNlcy4gVGhlIGN1cnJl
-bnQgZW50cnkgcG9pbnQgYW5kIHNjcmVlbiBjb21wb3NpdGlvbiBuZWVkIGEg
-ZGVsaWJlcmF0ZSBpbnRlZ3JhdGlvbiByZWZhY3Rvci4KCiMjIDEwLiBSZWZl
-cmVuY2UgbWF0ZXJpYWwKClVzZSB0aGVzZSBzb3VyY2VzIHRvIHN0dWR5IHBy
-b2R1Y3QgY29uY2VwdHMgYW5kIHZpc3VhbCBsYW5ndWFnZSwgbm90IHRvIHJl
-cHJvZHVjZSBwcm9wcmlldGFyeSBhc3NldHMgb3IgZXhhY3QgbGF5b3V0czoK
-Ci0gT3BhbCBvZmZpY2lhbCBwcm9kdWN0IHNpdGU6IGh0dHBzOi8vb3BhbGFw
-cC5jb20vCi0gT3BhbCBvZmZpY2lhbCBicmFuZCBraXQgYW5kIGFwcCBzY3Jl
-ZW5zaG90czogaHR0cHM6Ly9icmFuZGtpdC5vcGFsLnNvLwotIE9wYWwgcHJv
-ZHVjdC9oZWxwIGRvY3VtZW50YXRpb246IGh0dHBzOi8vaGVscC5vcGFsYXBw
-LmNvbS8KClRoaXMgc3BlY2lmaWNhdGlvbiBpcyBhIGRlc2lnbiBmb3VuZGF0
-aW9uLCBub3QgYSBjbGFpbSB0aGF0IHRoZSB1bmlmaWVkIFVJIGhhcyBhbHJl
-YWR5IGJlZW4gaW1wbGVtZW50ZWQgb3IgdGVzdGVkLgo=
+# Dopamine Diet — Unified UI Design Specification
+
+Status: Design foundation, approved direction from product decisions  
+Product: Dopamine Diet  
+Platform: Android (Jetpack Compose)  
+Visual direction: Dark-first, iOS-standard interaction quality, inspired by Opal
+
+## 1. Product structure
+
+Dopamine Diet is one Android application assembled from the existing Mindful and Dopamine Diet projects. It is not a launcher for two separate app experiences.
+
+The unified app has exactly four primary destinations in a persistent bottom navigation bar:
+
+1. Habits
+2. Scroll
+3. Screen time
+4. Settings
+
+Habits is the initial destination after launch.
+
+The third project is not part of this design implementation until its processing is complete and it is explicitly added to the product.
+
+## 2. Design principles
+
+- Dark-first: use a deep charcoal/near-black canvas, not a flat grey screen.
+- iOS-standard quality: strong typographic hierarchy, consistent spacing, clear touch targets, restrained separators, predictable navigation, polished sheets/dialogs, and deliberate motion.
+- Opal-inspired visual language: calm dark surfaces, luminous violet accents, clear focus-oriented information hierarchy, purposeful progress visuals, refined cards, and low-noise layouts.
+- Original Dopamine Diet identity: do not reuse Opal logos, proprietary illustrations, exact screen compositions, copy, or branded assets.
+- Functionality before decoration: preserve existing Mindful and Dopamine Diet capabilities while redesigning their presentation.
+- Truthful data: never display invented usage numbers, streaks, progress, or permission states in production UI.
+- Accessibility: maintain readable contrast, scalable text, meaningful content descriptions, and touch targets suitable for Android.
+
+## 3. Initial design tokens
+
+These are starting tokens. They should be centralized in the Compose theme and refined during implementation.
+
+| Token | Initial value | Purpose |
+|---|---|---|
+| App background | #0B0B10 | Main screen canvas |
+| Surface | #15151D | Primary cards and navigation |
+| Elevated surface | #20202A | Nested cards and selected controls |
+| Primary text | #F5F5FA | Main labels and values |
+| Secondary text | #A7A7B5 | Supporting information |
+| Muted text | #777785 | Low-priority metadata |
+| Accent violet | #A78BFA | Primary actions and active states |
+| Accent violet bright | #C4B5FD | Highlights and progress |
+| Positive | #62D6A3 | Successful progress/status |
+| Warning | #F2C078 | Attention and permission states |
+| Divider | #30303A | Subtle separation |
+
+Use rounded shapes consistently, but avoid making every surface a separate card. Reserve gradients and glow for a small number of meaningful focus/progress moments.
+
+## 4. Shared application shell
+
+- One launcher activity and one application navigation state.
+- Persistent bottom navigation: Habits, Scroll, Screen time, Settings.
+- Preserve each destination's scroll position and relevant local state when switching tabs.
+- Use a consistent top-level title/header pattern, safe-area handling, and system-bar treatment.
+- Use native Android back behaviour for nested detail screens and sheets.
+- Avoid nested bottom navigation bars. Existing project screens must be refactored into content destinations before being hosted by the unified shell.
+
+## 5. Destination design briefs
+
+### Habits — new design
+
+Create this experience from scratch. Do not reuse Mindful's existing Habits UI or make a hybrid of the old screen.
+
+The new page should support the habit capabilities actually present or explicitly approved for the product. The initial visual hierarchy should be:
+
+- A concise greeting and date.
+- A compact week/day selector where useful.
+- A clear daily progress summary.
+- A readable list of today's habits with completion state.
+- A deliberate add/manage habit action.
+- Habit detail, scheduling, reminder, and history states only where backed by implemented functionality.
+
+Do not invent gamification, streak rules, XP, rewards, or habit types before their behaviour is defined.
+
+### Scroll — existing Dopamine Diet functionality
+
+Redesign its presentation in the shared visual system while preserving the existing scrolling-tracking functionality and data semantics.
+
+Keep the existing feature behaviour, tracking status, accessibility-permission path, Reels/Shorts counts, period summaries, brain-status feature, and other verified capabilities. Do not remove or silently change working behaviour as part of the visual redesign.
+
+### Screen time — existing Mindful functionality
+
+Redesign its presentation in the shared visual system while preserving Mindful's existing usage data and analytics behaviour.
+
+Retain the verified daily/weekly usage views, app-level usage details, metric selection, date navigation, and usage-access/empty/error states. Keep data sourced from the existing Mindful repositories and database.
+
+### Settings — unified
+
+Create one Settings destination using only relevant existing settings from both projects. Audit and group settings before implementation so duplicates do not appear.
+
+Use clear groups such as app preferences, notifications/reminders, permissions, privacy/data, and about only when those options are supported by the existing product. Do not invent controls that have no backing behaviour.
+
+## 6. Shared components
+
+Build reusable Compose components for:
+- Screen headers and section headings
+- Primary and secondary buttons
+- Quiet icon buttons
+- Metric/progress cards
+- Habit rows and status indicators
+- Segmented selectors
+- Charts and chart legends
+- Settings rows and grouped settings panels
+- Empty, loading, permission-required, and error states
+- Confirmation dialogs and bottom sheets
+
+Components must expose state and callbacks; they must not contain fake static production data.
+
+## 7. Motion and interaction
+
+- Use short, subtle transitions for tab changes and state updates.
+- Avoid continuous decorative animation that harms battery, accessibility, or perceived performance.
+- Use haptics only for meaningful completion or confirmation actions.
+- Ensure scroll remains stable; do not introduce overlays or animated layout shifts that cause flicker.
+
+## 8. Implementation sequence
+
+1. Preserve the current project behaviour and map the actual screens, data owners, permission flows, and navigation.
+2. Build the shared dark theme, typography, spacing, shapes, icons, and reusable components.
+3. Replace the current two-choice launcher with one four-destination application shell.
+4. Build the new Habits destination.
+5. Refactor Dopamine Diet Scroll content into a destination without changing its tracking logic.
+6. Refactor Mindful Screen Time content into a destination without changing its usage logic.
+7. Consolidate Settings and remove duplicate navigation/settings only after auditing their behaviour.
+8. Validate compilation, onboarding, permissions, database migration, all four destinations, back navigation, and APK installation.
+
+## 9. Current architecture finding
+
+At the time this specification was created, `UnifiedApp/app` still contains a `LauncherActivity` that presents separate buttons for Dopamine Diet and Mindful and starts their separate activities. The Mindful home screen also has its own internal navigation. This is not yet the requested single four-destination application.
+
+The current module layout already includes `:dopamine` and `:mindful` as libraries, so the redesign should reuse their underlying functionality rather than launch them as separate app experiences. The current entry point and screen composition need a deliberate integration refactor.
+
+## 10. Reference material
+
+Use these sources to study product concepts and visual language, not to reproduce proprietary assets or exact layouts:
+
+- Opal official product site: https://opalapp.com/
+- Opal official brand kit and app screenshots: https://brandkit.opal.so/
+- Opal product/help documentation: https://help.opalapp.com/
+
+This specification is a design foundation, not a claim that the unified UI has already been implemented or tested.

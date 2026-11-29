@@ -1,24 +1,35 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIubW9kZWwKCmltcG9ydCBvcmcuanVu
-aXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2Vy
-dC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRGF5
-U3RhdHNUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gYGVtcHR5IGRheSBzdGFy
-dHMgd2l0aCB6ZXJvIGNvdW50c2AoKSB7CiAgICAgICAgdmFsIHN0YXRzID0g
-RGF5U3RhdHMuRU1QVFkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgc3RhdHMu
-Y291bnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHN0YXRzLnNob3J0c0Nv
-dW50KQogICAgICAgIGFzc2VydE51bGwoc3RhdHMubGFzdEF0KQogICAgfQoK
-ICAgIEBUZXN0CiAgICBmdW4gYHBlcmlvZCB0b3RhbHMgYWRkIEluc3RhZ3Jh
-bSBhbmQgWW91VHViZSBzZXBhcmF0ZWx5IGFuZCB0b2dldGhlcmAoKSB7CiAg
-ICAgICAgdmFsIGNvdW50cyA9IFBlcmlvZENvdW50cyhpbnN0YWdyYW1SZWVs
-cyA9IDEyLCB5b3V0dWJlU2hvcnRzID0gOCkKICAgICAgICBhc3NlcnRFcXVh
-bHMoMTIsIGNvdW50cy5pbnN0YWdyYW1SZWVscykKICAgICAgICBhc3NlcnRF
-cXVhbHMoOCwgY291bnRzLnlvdXR1YmVTaG9ydHMpCiAgICAgICAgYXNzZXJ0
-RXF1YWxzKDIwLCBjb3VudHMudG90YWwpCiAgICB9CgogICAgQFRlc3QKICAg
-IGZ1biBgb3ZlcnZpZXcgY29udGFpbnMgd2VlayBtb250aCBhbmQgbGlmZXRp
-bWUgdG90YWxzYCgpIHsKICAgICAgICB2YWwgb3ZlcnZpZXcgPSBVc2FnZU92
-ZXJ2aWV3KAogICAgICAgICAgICB0aGlzV2VlayA9IFBlcmlvZENvdW50cygz
-LCA0KSwKICAgICAgICAgICAgdGhpc01vbnRoID0gUGVyaW9kQ291bnRzKDEw
-LCAyMCksCiAgICAgICAgICAgIHRvdGFsID0gUGVyaW9kQ291bnRzKDEwMCwg
-MjAwKSwKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKDcsIG92ZXJ2
-aWV3LnRoaXNXZWVrLnRvdGFsKQogICAgICAgIGFzc2VydEVxdWFscygzMCwg
-b3ZlcnZpZXcudGhpc01vbnRoLnRvdGFsKQogICAgICAgIGFzc2VydEVxdWFs
-cygzMDAsIG92ZXJ2aWV3LnRvdGFsLnRvdGFsKQogICAgfQp9Cg==
+package com.reeltracker.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class DayStatsTest {
+    @Test
+    fun `empty day starts with zero counts`() {
+        val stats = DayStats.EMPTY
+        assertEquals(0, stats.count)
+        assertEquals(0, stats.shortsCount)
+        assertNull(stats.lastAt)
+    }
+
+    @Test
+    fun `period totals add Instagram and YouTube separately and together`() {
+        val counts = PeriodCounts(instagramReels = 12, youtubeShorts = 8)
+        assertEquals(12, counts.instagramReels)
+        assertEquals(8, counts.youtubeShorts)
+        assertEquals(20, counts.total)
+    }
+
+    @Test
+    fun `overview contains week month and lifetime totals`() {
+        val overview = UsageOverview(
+            thisWeek = PeriodCounts(3, 4),
+            thisMonth = PeriodCounts(10, 20),
+            total = PeriodCounts(100, 200),
+        )
+        assertEquals(7, overview.thisWeek.total)
+        assertEquals(30, overview.thisMonth.total)
+        assertEquals(300, overview.total.total)
+    }
+}
