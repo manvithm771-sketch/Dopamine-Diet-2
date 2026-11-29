@@ -1,58 +1,42 @@
-W3ZlcnNpb25zXQphZ3AgPSAiOC4xMC4xIgprb3RsaW4gPSAiMi4wLjIxIgpr
-c3AgPSAiMi4wLjIxLTEuMC4yOCIKY29yb3V0aW5lcyA9ICIxLjkuMCIKcm9v
-bSA9ICIyLjYuMSIKY29tcG9zZUJvbSA9ICIyMDI0LjEyLjAxIgphY3Rpdml0
-eUNvbXBvc2UgPSAiMS45LjMiCmxpZmVjeWNsZSA9ICIyLjguNyIKc2VyaWFs
-aXphdGlvbkpzb24gPSAiMS43LjMiCgpbbGlicmFyaWVzXQpjb3JvdXRpbmVz
-LWNvcmUgPSB7IG1vZHVsZSA9ICJvcmcuamV0YnJhaW5zLmtvdGxpbng6a290
-bGlueC1jb3JvdXRpbmVzLWNvcmUiLCB2ZXJzaW9uLnJlZiA9ICJjb3JvdXRp
-bmVzIiB9CmNvcm91dGluZXMtYW5kcm9pZCA9IHsgbW9kdWxlID0gIm9yZy5q
-ZXRicmFpbnMua290bGlueDprb3RsaW54LWNvcm91dGluZXMtYW5kcm9pZCIs
-IHZlcnNpb24ucmVmID0gImNvcm91dGluZXMiIH0Kcm9vbS1ydW50aW1lID0g
-eyBtb2R1bGUgPSAiYW5kcm9pZHgucm9vbTpyb29tLXJ1bnRpbWUiLCB2ZXJz
-aW9uLnJlZiA9ICJyb29tIiB9CnJvb20ta3R4ID0geyBtb2R1bGUgPSAiYW5k
-cm9pZHgucm9vbTpyb29tLWt0eCIsIHZlcnNpb24ucmVmID0gInJvb20iIH0K
-cm9vbS1jb21waWxlciA9IHsgbW9kdWxlID0gImFuZHJvaWR4LnJvb206cm9v
-bS1jb21waWxlciIsIHZlcnNpb24ucmVmID0gInJvb20iIH0Kc2VyaWFsaXph
-dGlvbi1qc29uID0geyBtb2R1bGUgPSAib3JnLmpldGJyYWlucy5rb3RsaW54
-OmtvdGxpbngtc2VyaWFsaXphdGlvbi1qc29uIiwgdmVyc2lvbi5yZWYgPSAi
-c2VyaWFsaXphdGlvbkpzb24iIH0KY29tcG9zZS1ib20gPSB7IG1vZHVsZSA9
-ICJhbmRyb2lkeC5jb21wb3NlOmNvbXBvc2UtYm9tIiwgdmVyc2lvbi5yZWYg
-PSAiY29tcG9zZUJvbSIgfQpjb21wb3NlLXVpID0geyBtb2R1bGUgPSAiYW5k
-cm9pZHguY29tcG9zZS51aTp1aSIgfQpjb21wb3NlLW1hdGVyaWFsMyA9IHsg
-bW9kdWxlID0gImFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzOm1hdGVyaWFs
-MyIgfQpjb21wb3NlLXVpLXRvb2xpbmctcHJldmlldyA9IHsgbW9kdWxlID0g
-ImFuZHJvaWR4LmNvbXBvc2UudWk6dWktdG9vbGluZy1wcmV2aWV3IiB9CmNv
-bXBvc2UtdWktdG9vbGluZyA9IHsgbW9kdWxlID0gImFuZHJvaWR4LmNvbXBv
-c2UudWk6dWktdG9vbGluZyIgfQphY3Rpdml0eS1jb21wb3NlID0geyBtb2R1
-bGUgPSAiYW5kcm9pZHguYWN0aXZpdHk6YWN0aXZpdHktY29tcG9zZSIsIHZl
-cnNpb24ucmVmID0gImFjdGl2aXR5Q29tcG9zZSIgfQpsaWZlY3ljbGUtcnVu
-dGltZS1jb21wb3NlID0geyBtb2R1bGUgPSAiYW5kcm9pZHgubGlmZWN5Y2xl
-OmxpZmVjeWNsZS1ydW50aW1lLWNvbXBvc2UiLCB2ZXJzaW9uLnJlZiA9ICJs
-aWZlY3ljbGUiIH0KbGlmZWN5Y2xlLXZpZXdtb2RlbC1jb21wb3NlID0geyBt
-b2R1bGUgPSAiYW5kcm9pZHgubGlmZWN5Y2xlOmxpZmVjeWNsZS12aWV3bW9k
-ZWwtY29tcG9zZSIsIHZlcnNpb24ucmVmID0gImxpZmVjeWNsZSIgfQpsaWZl
-Y3ljbGUtcnVudGltZS1rdHggPSB7IG1vZHVsZSA9ICJhbmRyb2lkeC5saWZl
-Y3ljbGU6bGlmZWN5Y2xlLXJ1bnRpbWUta3R4IiwgdmVyc2lvbi5yZWYgPSAi
-bGlmZWN5Y2xlIiB9CndvcmstcnVudGltZS1rdHggPSB7IG1vZHVsZSA9ICJh
-bmRyb2lkeC53b3JrOndvcmstcnVudGltZS1rdHgiLCB2ZXJzaW9uID0gIjIu
-MTAuMSIgfQpjb3JlLWt0eCA9IHsgbW9kdWxlID0gImFuZHJvaWR4LmNvcmU6
-Y29yZS1rdHgiLCB2ZXJzaW9uID0gIjEuMTUuMCIgfQphcHBjb21wYXQgPSB7
-IG1vZHVsZSA9ICJhbmRyb2lkeC5hcHBjb21wYXQ6YXBwY29tcGF0IiwgdmVy
-c2lvbiA9ICIxLjcuMSIgfQpkYXRhc3RvcmUtcHJlZmVyZW5jZXMgPSB7IG1v
-ZHVsZSA9ICJhbmRyb2lkeC5kYXRhc3RvcmU6ZGF0YXN0b3JlLXByZWZlcmVu
-Y2VzIiwgdmVyc2lvbiA9ICIxLjAuMCIgfQpqdW5pdCA9IHsgbW9kdWxlID0g
-Imp1bml0Omp1bml0IiwgdmVyc2lvbiA9ICI0LjEzLjIiIH0Kcm9ib2xlY3Ry
-aWMgPSB7IG1vZHVsZSA9ICJvcmcucm9ib2xlY3RyaWM6cm9ib2xlY3RyaWMi
-LCB2ZXJzaW9uID0gIjQuMTQuMSIgfQoKW3BsdWdpbnNdCmFuZHJvaWQtYXBw
-bGljYXRpb24gPSB7IGlkID0gImNvbS5hbmRyb2lkLmFwcGxpY2F0aW9uIiwg
-dmVyc2lvbi5yZWYgPSAiYWdwIiB9CmFuZHJvaWQtbGlicmFyeSA9IHsgaWQg
-PSAiY29tLmFuZHJvaWQubGlicmFyeSIsIHZlcnNpb24ucmVmID0gImFncCIg
-fQprb3RsaW4tYW5kcm9pZCA9IHsgaWQgPSAib3JnLmpldGJyYWlucy5rb3Rs
-aW4uYW5kcm9pZCIsIHZlcnNpb24ucmVmID0gImtvdGxpbiIgfQprb3RsaW4t
-anZtID0geyBpZCA9ICJvcmcuamV0YnJhaW5zLmtvdGxpbi5qdm0iLCB2ZXJz
-aW9uLnJlZiA9ICJrb3RsaW4iIH0Ka290bGluLWNvbXBvc2UgPSB7IGlkID0g
-Im9yZy5qZXRicmFpbnMua290bGluLnBsdWdpbi5jb21wb3NlIiwgdmVyc2lv
-bi5yZWYgPSAia290bGluIiB9CmtvdGxpbi1rYXB0ID0geyBpZCA9ICJvcmcu
-amV0YnJhaW5zLmtvdGxpbi5rYXB0IiwgdmVyc2lvbi5yZWYgPSAia290bGlu
-IiB9CmtzcCA9IHsgaWQgPSAiY29tLmdvb2dsZS5kZXZ0b29scy5rc3AiLCB2
-ZXJzaW9uLnJlZiA9ICJrc3AiIH0K
+[versions]
+agp = "8.10.1"
+kotlin = "2.0.21"
+ksp = "2.0.21-1.0.28"
+coroutines = "1.9.0"
+room = "2.6.1"
+composeBom = "2024.12.01"
+activityCompose = "1.9.3"
+lifecycle = "2.8.7"
+serializationJson = "1.7.3"
+
+[libraries]
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serializationJson" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version = "2.10.1" }
+core-ktx = { module = "androidx.core:core-ktx", version = "1.15.0" }
+appcompat = { module = "androidx.appcompat:appcompat", version = "1.7.1" }
+datastore-preferences = { module = "androidx.datastore:datastore-preferences", version = "1.0.0" }
+junit = { module = "junit:junit", version = "4.13.2" }
+robolectric = { module = "org.robolectric:robolectric", version = "4.14.1" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
