@@ -1,13 +1,25 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKQog
-ICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQiKQp9CgphbmRy
-b2lkIHsKICAgIG5hbWVzcGFjZSA9ICJjb20ucmVlbHRyYWNrZXIuc3Bpa2Ui
-CiAgICBjb21waWxlU2RrID0gMzUKCiAgICBkZWZhdWx0Q29uZmlnIHsKICAg
-ICAgICBhcHBsaWNhdGlvbklkID0gImNvbS5yZWVsdHJhY2tlci5zcGlrZSIK
-ICAgICAgICBtaW5TZGsgPSAyOCAvLyBBY2Nlc3NpYmlsaXR5RXZlbnQuc2Ny
-b2xsRGVsdGFZCiAgICAgICAgdGFyZ2V0U2RrID0gMzUKICAgICAgICB2ZXJz
-aW9uQ29kZSA9IDEKICAgICAgICB2ZXJzaW9uTmFtZSA9ICJtMCIKICAgIH0K
-CiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJp
-bGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRD
-b21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgfQog
-ICAga290bGluT3B0aW9ucyB7CiAgICAgICAganZtVGFyZ2V0ID0gIjE3Igog
-ICAgfQp9Cg==
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "com.reeltracker.spike"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.reeltracker.spike"
+        minSdk = 28 // AccessibilityEvent.scrollDeltaY
+        targetSdk = 35
+        versionCode = 1
+        versionName = "m0"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}

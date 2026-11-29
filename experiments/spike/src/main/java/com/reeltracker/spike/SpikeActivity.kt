@@ -1,41 +1,47 @@
-cGFja2FnZSBjb20ucmVlbHRyYWNrZXIuc3Bpa2UKCmltcG9ydCBhbmRyb2lk
-LmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbXBvbmVu
-dE5hbWUKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFu
-ZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRp
-bmdzCmltcG9ydCBhbmRyb2lkLndpZGdldC5CdXR0b24KaW1wb3J0IGFuZHJv
-aWQud2lkZ2V0LkxpbmVhckxheW91dAppbXBvcnQgYW5kcm9pZC53aWRnZXQu
-VGV4dFZpZXcKCmNsYXNzIFNwaWtlQWN0aXZpdHkgOiBBY3Rpdml0eSgpIHsK
-CiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBzdGF0dXM6IFRleHRWaWV3Cgog
-ICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZTog
-QnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFu
-Y2VTdGF0ZSkKICAgICAgICB2YWwgcGFkID0gKDE2ICogcmVzb3VyY2VzLmRp
-c3BsYXlNZXRyaWNzLmRlbnNpdHkpLnRvSW50KCkKICAgICAgICBzdGF0dXMg
-PSBUZXh0Vmlldyh0aGlzKS5hcHBseSB7IHRleHRTaXplID0gMTZmIH0KICAg
-ICAgICB2YWwgb3BlbiA9IEJ1dHRvbih0aGlzKS5hcHBseSB7CiAgICAgICAg
-ICAgIHRleHQgPSAiT3BlbiBhY2Nlc3NpYmlsaXR5IHNldHRpbmdzIgogICAg
-ICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyBzdGFydEFjdGl2aXR5KElu
-dGVudChTZXR0aW5ncy5BQ1RJT05fQUNDRVNTSUJJTElUWV9TRVRUSU5HUykp
-IH0KICAgICAgICB9CiAgICAgICAgc2V0Q29udGVudFZpZXcoTGluZWFyTGF5
-b3V0KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgb3JpZW50YXRpb24gPSBM
-aW5lYXJMYXlvdXQuVkVSVElDQUwKICAgICAgICAgICAgc2V0UGFkZGluZyhw
-YWQsIHBhZCAqIDMsIHBhZCwgcGFkKQogICAgICAgICAgICBhZGRWaWV3KHN0
-YXR1cykKICAgICAgICAgICAgYWRkVmlldyhvcGVuKQogICAgICAgIH0pCiAg
-ICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1
-cGVyLm9uUmVzdW1lKCkKICAgICAgICB2YWwgbWUgPSBDb21wb25lbnROYW1l
-KHRoaXMsIFNwaWtlU2VydmljZTo6Y2xhc3MuamF2YSkuZmxhdHRlblRvU3Ry
-aW5nKCkKICAgICAgICB2YWwgZW5hYmxlZCA9IFNldHRpbmdzLlNlY3VyZS5n
-ZXRTdHJpbmcoY29udGVudFJlc29sdmVyLCBTZXR0aW5ncy5TZWN1cmUuRU5B
-QkxFRF9BQ0NFU1NJQklMSVRZX1NFUlZJQ0VTKQogICAgICAgICAgICA/LnNw
-bGl0KCc6JykKICAgICAgICAgICAgPy5hbnkgeyBpdC5lcXVhbHMobWUsIGln
-bm9yZUNhc2UgPSB0cnVlKSB9ID09IHRydWUKICAgICAgICBzdGF0dXMudGV4
-dCA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kTGluZShpZiAo
-ZW5hYmxlZCkgIlNlcnZpY2U6IEVOQUJMRUQiIGVsc2UgIlNlcnZpY2U6IGRp
-c2FibGVkIikKICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAg
-IGFwcGVuZExpbmUoIkNhcHR1cmUgZmlsZToiKQogICAgICAgICAgICBhcHBl
-bmRMaW5lKFNwaWtlU2VydmljZS5jdXJyZW50RmlsZSA/OiAiKG5vbmUgeWV0
-IOKAlCBlbmFibGUgdGhlIHNlcnZpY2UpIikKICAgICAgICAgICAgYXBwZW5k
-TGluZSgpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIlByb2NlZHVyZTogb3Bl
-biBJbnN0YWdyYW0g4oaSIFJlZWxzLiBTd2lwZSBmb3J3YXJkIGV4YWN0bHkg
-MTAgdGltZXMsIHBhdXNpbmcgfjIgcyBvbiBlYWNoLiBUaGVuIHN3aXBlIGJh
-Y2sgMi4gVGhlbiBvbmUgZmFzdCBmbGljay4gVGhlbiBsZWF2ZSBJbnN0YWdy
-YW0uIikKICAgICAgICB9CiAgICB9Cn0K
+package com.reeltracker.spike
+
+import android.app.Activity
+import android.content.ComponentName
+import android.content.Intent
+import android.os.Bundle
+import android.provider.Settings
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.TextView
+
+class SpikeActivity : Activity() {
+
+    private lateinit var status: TextView
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val pad = (16 * resources.displayMetrics.density).toInt()
+        status = TextView(this).apply { textSize = 16f }
+        val open = Button(this).apply {
+            text = "Open accessibility settings"
+            setOnClickListener { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
+        }
+        setContentView(LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(pad, pad * 3, pad, pad)
+            addView(status)
+            addView(open)
+        })
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val me = ComponentName(this, SpikeService::class.java).flattenToString()
+        val enabled = Settings.Secure.getString(contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
+            ?.split(':')
+            ?.any { it.equals(me, ignoreCase = true) } == true
+        status.text = buildString {
+            appendLine(if (enabled) "Service: ENABLED" else "Service: disabled")
+            appendLine()
+            appendLine("Capture file:")
+            appendLine(SpikeService.currentFile ?: "(none yet — enable the service)")
+            appendLine()
+            appendLine("Procedure: open Instagram → Reels. Swipe forward exactly 10 times, pausing ~2 s on each. Then swipe back 2. Then one fast flick. Then leave Instagram.")
+        }
+    }
+}
