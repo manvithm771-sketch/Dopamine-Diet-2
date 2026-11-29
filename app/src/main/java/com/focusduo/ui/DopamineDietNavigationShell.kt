@@ -1,88 +1,109 @@
-cGFja2FnZSBjb20uZm9jdXNkdW8udWkKCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTmF2aWdhdGlvbkJh
-cgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTmF2aWdhdGlv
-bkJhckl0ZW0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk5h
-dmlnYXRpb25CYXJJdGVtRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UubWF0ZXJpYWwzLlNjYWZmb2xkCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRp
-bWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0
-YWJsZUludFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGlt
-ZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3Jh
-cGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5m
-b250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5p
-dC5kcAoKLyoqCiAqIFRoZSBzaW5nbGUgbmF2aWdhdGlvbiBjb250YWluZXIg
-Zm9yIHRoZSBEb3BhbWluZSBEaWV0IHByb2R1Y3QuCiAqCiAqIFNjcmVlbiBp
-bXBsZW1lbnRhdGlvbnMgYXJlIGluamVjdGVkIGFzIHNsb3RzIHNvIHRoZSBl
-eGlzdGluZyBNaW5kZnVsIGFuZAogKiBEb3BhbWluZSBEaWV0IGZlYXR1cmVz
-IGNhbiBiZSBpbnRlZ3JhdGVkIHdpdGhvdXQgZHVwbGljYXRpbmcgdGhlaXIg
-ZGF0YSBvcgogKiBidXNpbmVzcyBsb2dpYyBpbnNpZGUgdGhlIG5hdmlnYXRp
-b24gbGF5ZXIuCiAqCiAqIEhhYml0cyBpcyB0aGUgaW5pdGlhbCBkZXN0aW5h
-dGlvbiwgYXMgYWdyZWVkIGZvciB0aGUgcHJvZHVjdC4KICovCkBDb21wb3Nh
-YmxlCmZ1biBEb3BhbWluZURpZXROYXZpZ2F0aW9uU2hlbGwoCiAgICBoYWJp
-dHM6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBzY3JvbGw6IEBDb21w
-b3NhYmxlICgpIC0+IFVuaXQsCiAgICBzY3JlZW5UaW1lOiBAQ29tcG9zYWJs
-ZSAoKSAtPiBVbml0LAogICAgc2V0dGluZ3M6IEBDb21wb3NhYmxlICgpIC0+
-IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcgopIHsK
-ICAgIHZhciBzZWxlY3RlZERlc3RpbmF0aW9uIGJ5IHJlbWVtYmVyU2F2ZWFi
-bGUgeyBtdXRhYmxlSW50U3RhdGVPZigwKSB9CgogICAgdmFsIGRlc3RpbmF0
-aW9ucyA9IGxpc3RPZigKICAgICAgICBOYXZpZ2F0aW9uRGVzdGluYXRpb24o
-IkhhYml0cyIsICLil4kiKSwKICAgICAgICBOYXZpZ2F0aW9uRGVzdGluYXRp
-b24oIlNjcm9sbCIsICLijIEiKSwKICAgICAgICBOYXZpZ2F0aW9uRGVzdGlu
-YXRpb24oIlNjcmVlbiB0aW1lIiwgIuKWpSIpLAogICAgICAgIE5hdmlnYXRp
-b25EZXN0aW5hdGlvbigiU2V0dGluZ3MiLCAi4pqZIikKICAgICkKCiAgICB2
-YWwgY29udGVudCA9IHdoZW4gKHNlbGVjdGVkRGVzdGluYXRpb24pIHsKICAg
-ICAgICAwIC0+IGhhYml0cwogICAgICAgIDEgLT4gc2Nyb2xsCiAgICAgICAg
-MiAtPiBzY3JlZW5UaW1lCiAgICAgICAgZWxzZSAtPiBzZXR0aW5ncwogICAg
-fQoKICAgIFNjYWZmb2xkKAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIu
-ZmlsbE1heFNpemUoKSwKICAgICAgICBjb250YWluZXJDb2xvciA9IENvbG9y
-KDB4RkYwOTA5MEQpLAogICAgICAgIGJvdHRvbUJhciA9IHsKICAgICAgICAg
-ICAgTmF2aWdhdGlvbkJhcigKICAgICAgICAgICAgICAgIGNvbnRhaW5lckNv
-bG9yID0gQ29sb3IoMHhGRjExMTExNyksCiAgICAgICAgICAgICAgICBjb250
-ZW50Q29sb3IgPSBDb2xvcigweEZGRjVGM0ZBKSwKICAgICAgICAgICAgICAg
-IHRvbmFsRWxldmF0aW9uID0gMC5kcAogICAgICAgICAgICApIHsKICAgICAg
-ICAgICAgICAgIGRlc3RpbmF0aW9ucy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4
-LCBkZXN0aW5hdGlvbiAtPgogICAgICAgICAgICAgICAgICAgIE5hdmlnYXRp
-b25CYXJJdGVtKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9
-IHNlbGVjdGVkRGVzdGluYXRpb24gPT0gaW5kZXgsCiAgICAgICAgICAgICAg
-ICAgICAgICAgIG9uQ2xpY2sgPSB7IHNlbGVjdGVkRGVzdGluYXRpb24gPSBp
-bmRleCB9LAogICAgICAgICAgICAgICAgICAgICAgICBpY29uID0gewogICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICB0ZXh0ID0gZGVzdGluYXRpb24uc3ltYm9sLAog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJp
-YWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNl
-bWlCb2xkCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAg
-ICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGxh
-YmVsID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZGVzdGluYXRp
-b24ubGFiZWwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5
-bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxTbWFsbCwKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAg
-ICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gTmF2
-aWdhdGlvbkJhckl0ZW1EZWZhdWx0cy5jb2xvcnMoCiAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICBzZWxlY3RlZEljb25Db2xvciA9IENvbG9yKDB4RkZD
-NEE3RkYpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRU
-ZXh0Q29sb3IgPSBDb2xvcigweEZGQzRBN0ZGKSwKICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgIGluZGljYXRvckNvbG9yID0gQ29sb3IoMHhGRjI5MjIz
-NiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB1bnNlbGVjdGVkSWNv
-bkNvbG9yID0gQ29sb3IoMHhGRjg1ODE4RiksCiAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICB1bnNlbGVjdGVkVGV4dENvbG9yID0gQ29sb3IoMHhGRjg1
-ODE4RikKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAg
-ICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAg
-ICAgIH0KICAgICkgeyBpbm5lclBhZGRpbmcgLT4KICAgICAgICBCb3goCiAg
-ICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAg
-IC5maWxsTWF4U2l6ZSgpCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChD
-b2xvcigweEZGMDkwOTBEKSkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKGlu
-bmVyUGFkZGluZykKICAgICAgICApIHsKICAgICAgICAgICAgY29udGVudCgp
-CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGRhdGEgY2xhc3MgTmF2aWdh
-dGlvbkRlc3RpbmF0aW9uKAogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICB2
-YWwgc3ltYm9sOiBTdHJpbmcKKQo=
+package com.focusduo.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+
+/**
+ * The single navigation container for the Dopamine Diet product.
+ *
+ * Screen implementations are injected as slots so the existing Mindful and
+ * Dopamine Diet features can be integrated without duplicating their data or
+ * business logic inside the navigation layer.
+ *
+ * Habits is the initial destination, as agreed for the product.
+ */
+@Composable
+fun DopamineDietNavigationShell(
+    habits: @Composable () -> Unit,
+    scroll: @Composable () -> Unit,
+    screenTime: @Composable () -> Unit,
+    settings: @Composable () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    var selectedDestination by rememberSaveable { mutableIntStateOf(0) }
+
+    val destinations = listOf(
+        NavigationDestination("Habits", "◉"),
+        NavigationDestination("Scroll", "⌁"),
+        NavigationDestination("Screen time", "▥"),
+        NavigationDestination("Settings", "⚙")
+    )
+
+    val content = when (selectedDestination) {
+        0 -> habits
+        1 -> scroll
+        2 -> screenTime
+        else -> settings
+    }
+
+    Scaffold(
+        modifier = modifier.fillMaxSize(),
+        containerColor = Color(0xFF09090D),
+        bottomBar = {
+            NavigationBar(
+                containerColor = Color(0xFF111117),
+                contentColor = Color(0xFFF5F3FA),
+                tonalElevation = 0.dp
+            ) {
+                destinations.forEachIndexed { index, destination ->
+                    NavigationBarItem(
+                        selected = selectedDestination == index,
+                        onClick = { selectedDestination = index },
+                        icon = {
+                            Text(
+                                text = destination.symbol,
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                        },
+                        label = {
+                            Text(
+                                text = destination.label,
+                                style = MaterialTheme.typography.labelSmall,
+                                maxLines = 1
+                            )
+                        },
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = Color(0xFFC4A7FF),
+                            selectedTextColor = Color(0xFFC4A7FF),
+                            indicatorColor = Color(0xFF292236),
+                            unselectedIconColor = Color(0xFF85818F),
+                            unselectedTextColor = Color(0xFF85818F)
+                        )
+                    )
+                }
+            }
+        }
+    ) { innerPadding ->
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(Color(0xFF09090D))
+                .padding(innerPadding)
+        ) {
+            content()
+        }
+    }
+}
+
+private data class NavigationDestination(
+    val label: String,
+    val symbol: String
+)

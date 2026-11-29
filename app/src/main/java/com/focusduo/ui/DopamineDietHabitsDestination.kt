@@ -1,236 +1,256 @@
-cGFja2FnZSBjb20uZm9jdXNkdW8udWkKCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxN
-YXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5
-b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3Vu
-ZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXMKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hh
-cGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlh
-bG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24K
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRlZmF1
-bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkRGVmYXVsdHMK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNoZWNrYm94Cmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1l
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRl
-eHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4
-dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRv
-bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVj
-dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5w
-bGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-dWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UudWkudW5pdC5kcAppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9y
-dCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBqYXZhLnRpbWUuTG9jYWxE
-YXRlCgpwcml2YXRlIGRhdGEgY2xhc3MgRGlldEhhYml0KAogICAgdmFsIGlk
-OiBMb25nLAogICAgdmFsIHRpdGxlOiBTdHJpbmcsCiAgICB2YWwgY29tcGxl
-dGVkT246IFN0cmluZz8KKQoKQENvbXBvc2FibGUKZnVuIERvcGFtaW5lRGll
-dEhhYml0c0Rlc3RpbmF0aW9uKCkgewogICAgdmFsIGNvbnRleHQgPSBMb2Nh
-bENvbnRleHQuY3VycmVudAogICAgdmFsIHByZWZlcmVuY2VzID0gcmVtZW1i
-ZXIoY29udGV4dCkgewogICAgICAgIGNvbnRleHQuZ2V0U2hhcmVkUHJlZmVy
-ZW5jZXMoImRvcGFtaW5lX2RpZXRfaGFiaXRzIiwgYW5kcm9pZC5jb250ZW50
-LkNvbnRleHQuTU9ERV9QUklWQVRFKQogICAgfQogICAgdmFyIGhhYml0cyBi
-eSByZW1lbWJlciB7CiAgICAgICAgbXV0YWJsZVN0YXRlT2YocmVhZEhhYml0
-cyhwcmVmZXJlbmNlcy5nZXRTdHJpbmcoIml0ZW1zIiwgIltdIikub3JFbXB0
-eSgpKSkKICAgIH0KICAgIHZhciBzaG93QWRkRGlhbG9nIGJ5IHJlbWVtYmVy
-IHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBuZXdIYWJpdE5h
-bWUgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigiIikgfQogICAgdmFs
-IHRvZGF5ID0gTG9jYWxEYXRlLm5vdygpLnRvU3RyaW5nKCkKICAgIHZhbCBj
-b21wbGV0ZWQgPSBoYWJpdHMuY291bnQgeyBpdC5jb21wbGV0ZWRPbiA9PSB0
-b2RheSB9CgogICAgTGF1bmNoZWRFZmZlY3QoaGFiaXRzKSB7CiAgICAgICAg
-cHJlZmVyZW5jZXMuZWRpdCgpLnB1dFN0cmluZygiaXRlbXMiLCB3cml0ZUhh
-Yml0cyhoYWJpdHMpKS5hcHBseSgpCiAgICB9CgogICAgaWYgKHNob3dBZGRE
-aWFsb2cpIHsKICAgICAgICBBbGVydERpYWxvZygKICAgICAgICAgICAgb25E
-aXNtaXNzUmVxdWVzdCA9IHsgc2hvd0FkZERpYWxvZyA9IGZhbHNlIH0sCiAg
-ICAgICAgICAgIHRpdGxlID0geyBUZXh0KCJDcmVhdGUgYSBoYWJpdCIpIH0s
-CiAgICAgICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgICAgICBPdXRsaW5l
-ZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IG5ld0hh
-Yml0TmFtZSwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0g
-eyBuZXdIYWJpdE5hbWUgPSBpdC50YWtlKDQ4KSB9LAogICAgICAgICAgICAg
-ICAgICAgIGxhYmVsID0geyBUZXh0KCJIYWJpdCBuYW1lIikgfSwKICAgICAg
-ICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZQogICAgICAgICAgICAg
-ICAgKQogICAgICAgICAgICB9LAogICAgICAgICAgICBjb25maXJtQnV0dG9u
-ID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAg
-ICAgICAgICBlbmFibGVkID0gbmV3SGFiaXROYW1lLmlzTm90QmxhbmsoKSwK
-ICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAg
-ICAgICAgICAgICB2YWwgdGl0bGUgPSBuZXdIYWJpdE5hbWUudHJpbSgpCiAg
-ICAgICAgICAgICAgICAgICAgICAgIGlmICh0aXRsZS5pc05vdEVtcHR5KCkp
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhYml0cyA9IGhhYml0
-cyArIERpZXRIYWJpdChTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwgdGl0
-bGUsIG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuZXdIYWJp
-dE5hbWUgPSAiIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hvd0Fk
-ZERpYWxvZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApIHsgVGV4dCgi
-QWRkIGhhYml0IikgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNt
-aXNzQnV0dG9uID0gewogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNs
-aWNrID0geyBzaG93QWRkRGlhbG9nID0gZmFsc2UgfSkgeyBUZXh0KCJDYW5j
-ZWwiKSB9CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGNvbnRhaW5lckNv
-bG9yID0gQ29sb3IoMHhGRjFBMTkyMSksCiAgICAgICAgICAgIHRpdGxlQ29u
-dGVudENvbG9yID0gQ29sb3IoMHhGRkY3RjVGQyksCiAgICAgICAgICAgIHRl
-eHRDb250ZW50Q29sb3IgPSBDb2xvcigweEZGQjhCM0M1KQogICAgICAgICkK
-ICAgIH0KCiAgICBMYXp5Q29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gTW9k
-aWZpZXIuZmlsbE1heFNpemUoKSwKICAgICAgICBjb250ZW50UGFkZGluZyA9
-IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1Zh
-bHVlcygKICAgICAgICAgICAgc3RhcnQgPSAyMi5kcCwgdG9wID0gMjguZHAs
-IGVuZCA9IDIyLmRwLCBib3R0b20gPSAyOC5kcAogICAgICAgICksCiAgICAg
-ICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5
-KDE0LmRwKQogICAgKSB7CiAgICAgICAgaXRlbSB7CiAgICAgICAgICAgIENv
-bHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2Vk
-QnkoNy5kcCkpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAg
-ICAgICAgICAgIllPVVIgUk9VVElORSIsCiAgICAgICAgICAgICAgICAgICAg
-Y29sb3IgPSBDb2xvcigweEZGQjY5QUZGKSwKICAgICAgICAgICAgICAgICAg
-ICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1
-bSwKICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdo
-dC5TZW1pQm9sZAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAg
-VGV4dCgKICAgICAgICAgICAgICAgICAgICAiQnVpbGQgYmV0dGVyIGhhYml0
-cy4iLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IoMHhGRkY3
-RjVGQyksCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRo
-ZW1lLnR5cG9ncmFwaHkuaGVhZGxpbmVMYXJnZSwKICAgICAgICAgICAgICAg
-ICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZAogICAgICAg
-ICAgICAgICAgKQogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAg
-ICAgICAgICAiU21hbGwgYWN0aW9ucywgcmVwZWF0ZWQgY29uc2lzdGVudGx5
-LiIsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBDb2xvcigweEZGQUFB
-NEI3KSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhl
-bWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UKICAgICAgICAgICAgICAgICkKICAg
-ICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpdGVtIHsKICAgICAgICAg
-ICAgQ2FyZCgKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIu
-ZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5k
-ZWRDb3JuZXJTaGFwZSgyNC5kcCksCiAgICAgICAgICAgICAgICBjb2xvcnMg
-PSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENv
-bG9yKDB4RkYyMTFEMkIpKQogICAgICAgICAgICApIHsKICAgICAgICAgICAg
-ICAgIFJvdygKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlm
-aWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcoMjAuZHApLAogICAgICAgICAg
-ICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50
-LlNwYWNlQmV0d2VlbiwKICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFs
-aWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICAgICAg
-ICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBDb2x1bW4odmVydGlj
-YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApKSB7
-CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIlRPREFZIiwgY29sb3Ig
-PSBDb2xvcigweEZGQjY5QUZGKSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5
-cG9ncmFwaHkubGFiZWxNZWRpdW0pCiAgICAgICAgICAgICAgICAgICAgICAg
-IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiJGNvbXBsZXRl
-ZCBvZiAke2hhYml0cy5zaXplfSBjb21wbGV0ZWQiLAogICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgY29sb3IgPSBDb2xvcigweEZGRjdGNUZDKSwKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVt
-ZS50eXBvZ3JhcGh5LnRpdGxlTGFyZ2UsCiAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZAogICAg
-ICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQog
-ICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAg
-ICAgIGlmIChoYWJpdHMuaXNFbXB0eSgpKSAi4oCUIiBlbHNlICIkeyhjb21w
-bGV0ZWQgKiAxMDAgLyBoYWJpdHMuc2l6ZSl9JSIsCiAgICAgICAgICAgICAg
-ICAgICAgICAgIGNvbG9yID0gQ29sb3IoMHhGRkQzQzJGRiksCiAgICAgICAg
-ICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3Jh
-cGh5LmhlYWRsaW5lTWVkaXVtLAogICAgICAgICAgICAgICAgICAgICAgICBm
-b250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZAogICAgICAgICAgICAg
-ICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAg
-ICAgIH0KICAgICAgICBpdGVtIHsKICAgICAgICAgICAgUm93KAogICAgICAg
-ICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwK
-ICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50
-LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgICAgICBob3Jpem9udGFs
-QXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4KICAgICAg
-ICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KCJEYWlseSBoYWJpdHMi
-LCBjb2xvciA9IENvbG9yKDB4RkZGN0Y1RkMpLCBzdHlsZSA9IE1hdGVyaWFs
-VGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlKQogICAgICAgICAgICAgICAg
-QnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHNob3dB
-ZGREaWFsb2cgPSB0cnVlIH0sCiAgICAgICAgICAgICAgICAgICAgc2hhcGUg
-PSBSb3VuZGVkQ29ybmVyU2hhcGUoMTQuZHApLAogICAgICAgICAgICAgICAg
-ICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycygKICAg
-ICAgICAgICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBDb2xvcigw
-eEZGQjY5QUZGKSwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudENv
-bG9yID0gQ29sb3IoMHhGRjE3MTIxRikKICAgICAgICAgICAgICAgICAgICAp
-CiAgICAgICAgICAgICAgICApIHsgVGV4dCgiQWRkIikgfQogICAgICAgICAg
-ICB9CiAgICAgICAgfQogICAgICAgIGlmIChoYWJpdHMuaXNFbXB0eSgpKSB7
-CiAgICAgICAgICAgIGl0ZW0gewogICAgICAgICAgICAgICAgQ2FyZCgKICAg
-ICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhX
-aWR0aCgpLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENv
-cm5lclNoYXBlKDIyLmRwKSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMg
-PSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENv
-bG9yKDB4RkYxNzE3MUYpKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAg
-ICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgICAgICAgICBt
-b2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcoMjQu
-ZHApLAogICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQWxpZ25t
-ZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwKICAgICAgICAg
-ICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2Vt
-ZW50LnNwYWNlZEJ5KDEwLmRwKQogICAgICAgICAgICAgICAgICAgICkgewog
-ICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJTdGFydCB3aXRoIG9uZSBz
-bWFsbCBhY3Rpb24iLCBjb2xvciA9IENvbG9yKDB4RkZGN0Y1RkMpLCBzdHls
-ZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSkKICAg
-ICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICJBZGQgYSBoYWJpdCB5b3Ugd2FudCB0byBwcmFjdGlzZSBl
-dmVyeSBkYXkuIFlvdXIgY2hlY2staW5zIGFyZSBzYXZlZCBvbiB0aGlzIGRl
-dmljZS4iLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBD
-b2xvcigweEZGQUFBNEI3KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0K
-ICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAg
-IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0g
-ZWxzZSB7CiAgICAgICAgICAgIGl0ZW1zKGhhYml0cywga2V5ID0geyBpdC5p
-ZCB9KSB7IGhhYml0IC0+CiAgICAgICAgICAgICAgICB2YWwgaXNEb25lID0g
-aGFiaXQuY29tcGxldGVkT24gPT0gdG9kYXkKICAgICAgICAgICAgICAgIENh
-cmQoCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5m
-aWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IFJv
-dW5kZWRDb3JuZXJTaGFwZSgyMC5kcCksCiAgICAgICAgICAgICAgICAgICAg
-Y29sb3JzID0gQ2FyZERlZmF1bHRzLmNhcmRDb2xvcnMoY29udGFpbmVyQ29s
-b3IgPSBDb2xvcigweEZGMTcxNzFGKSkKICAgICAgICAgICAgICAgICkgewog
-ICAgICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICAg
-ICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5n
-KGhvcml6b250YWwgPSAxNC5kcCwgdmVydGljYWwgPSAxMi5kcCksCiAgICAg
-ICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25t
-ZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICAgICAgICAgICAgICApIHsK
-ICAgICAgICAgICAgICAgICAgICAgICAgQ2hlY2tib3goCiAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICBjaGVja2VkID0gaXNEb25lLAogICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBjaGVja2Vk
-IC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaGFiaXRzID0g
-aGFiaXRzLm1hcCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIGlmIChpdC5pZCA9PSBoYWJpdC5pZCkgaXQuY29weShjb21wbGV0ZWRP
-biA9IGlmIChjaGVja2VkKSB0b2RheSBlbHNlIG51bGwpIGVsc2UgaXQKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAg
-ICAgICAgICAgICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZp
-ZXIud2VpZ2h0KDFmKS5wYWRkaW5nKHN0YXJ0ID0gOC5kcCkpIHsKICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgaGFiaXQudGl0bGUsCiAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgY29sb3IgPSBDb2xvcigweEZGRjdGNUZDKSwKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFs
-VGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bQogICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4
-dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXNEb25l
-KSAiQ29tcGxldGVkIHRvZGF5IiBlbHNlICJOb3QgY29tcGxldGVkIHlldCIs
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBDb2xv
-cigweEZGQUFBNEI3KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAg
-ICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0QnV0dG9u
-KG9uQ2xpY2sgPSB7IGhhYml0cyA9IGhhYml0cy5maWx0ZXJOb3QgeyBpdC5p
-ZCA9PSBoYWJpdC5pZCB9IH0pIHsKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIFRleHQoIlJlbW92ZSIsIGNvbG9yID0gQ29sb3IoMHhGRkFBQTRCNykp
-CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAg
-ICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9
-CiAgICB9Cn0KCnByaXZhdGUgZnVuIHJlYWRIYWJpdHMocmF3OiBTdHJpbmcp
-OiBMaXN0PERpZXRIYWJpdD4gPSBydW5DYXRjaGluZyB7CiAgICB2YWwgYXJy
-YXkgPSBKU09OQXJyYXkocmF3KQogICAgTGlzdChhcnJheS5sZW5ndGgoKSkg
-eyBpbmRleCAtPgogICAgICAgIHZhbCBpdGVtID0gYXJyYXkuZ2V0SlNPTk9i
-amVjdChpbmRleCkKICAgICAgICBEaWV0SGFiaXQoCiAgICAgICAgICAgIGlk
-ID0gaXRlbS5nZXRMb25nKCJpZCIpLAogICAgICAgICAgICB0aXRsZSA9IGl0
-ZW0uZ2V0U3RyaW5nKCJ0aXRsZSIpLAogICAgICAgICAgICBjb21wbGV0ZWRP
-biA9IGlmIChpdGVtLmlzTnVsbCgiY29tcGxldGVkT24iKSkgbnVsbCBlbHNl
-IGl0ZW0uZ2V0U3RyaW5nKCJjb21wbGV0ZWRPbiIpCiAgICAgICAgKQogICAg
-fQp9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKCnByaXZhdGUgZnVuIHdy
-aXRlSGFiaXRzKGhhYml0czogTGlzdDxEaWV0SGFiaXQ+KTogU3RyaW5nIHsK
-ICAgIHZhbCBhcnJheSA9IEpTT05BcnJheSgpCiAgICBoYWJpdHMuZm9yRWFj
-aCB7IGhhYml0IC0+CiAgICAgICAgYXJyYXkucHV0KAogICAgICAgICAgICBK
-U09OT2JqZWN0KCkucHV0KCJpZCIsIGhhYml0LmlkKS5wdXQoInRpdGxlIiwg
-aGFiaXQudGl0bGUpCiAgICAgICAgICAgICAgICAucHV0KCJjb21wbGV0ZWRP
-biIsIGhhYml0LmNvbXBsZXRlZE9uID86IEpTT05PYmplY3QuTlVMTCkKICAg
-ICAgICApCiAgICB9CiAgICByZXR1cm4gYXJyYXkudG9TdHJpbmcoKQp9Cg==
+package com.focusduo.ui
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import org.json.JSONArray
+import org.json.JSONObject
+import java.time.LocalDate
+
+private data class DietHabit(
+    val id: Long,
+    val title: String,
+    val completedOn: String?
+)
+
+@Composable
+fun DopamineDietHabitsDestination() {
+    val context = LocalContext.current
+    val preferences = remember(context) {
+        context.getSharedPreferences("dopamine_diet_habits", android.content.Context.MODE_PRIVATE)
+    }
+    var habits by remember {
+        mutableStateOf(readHabits(preferences.getString("items", "[]").orEmpty()))
+    }
+    var showAddDialog by remember { mutableStateOf(false) }
+    var newHabitName by remember { mutableStateOf("") }
+    val today = LocalDate.now().toString()
+    val completed = habits.count { it.completedOn == today }
+
+    LaunchedEffect(habits) {
+        preferences.edit().putString("items", writeHabits(habits)).apply()
+    }
+
+    if (showAddDialog) {
+        AlertDialog(
+            onDismissRequest = { showAddDialog = false },
+            title = { Text("Create a habit") },
+            text = {
+                OutlinedTextField(
+                    value = newHabitName,
+                    onValueChange = { newHabitName = it.take(48) },
+                    label = { Text("Habit name") },
+                    singleLine = true
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = newHabitName.isNotBlank(),
+                    onClick = {
+                        val title = newHabitName.trim()
+                        if (title.isNotEmpty()) {
+                            habits = habits + DietHabit(System.currentTimeMillis(), title, null)
+                            newHabitName = ""
+                            showAddDialog = false
+                        }
+                    }
+                ) { Text("Add habit") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showAddDialog = false }) { Text("Cancel") }
+            },
+            containerColor = Color(0xFF1A1921),
+            titleContentColor = Color(0xFFF7F5FC),
+            textContentColor = Color(0xFFB8B3C5)
+        )
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = androidx.compose.foundation.layout.PaddingValues(
+            start = 22.dp, top = 28.dp, end = 22.dp, bottom = 28.dp
+        ),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                Text(
+                    "YOUR ROUTINE",
+                    color = Color(0xFFB69AFF),
+                    style = MaterialTheme.typography.labelMedium,
+                    fontWeight = FontWeight.SemiBold
+                )
+                Text(
+                    "Build better habits.",
+                    color = Color(0xFFF7F5FC),
+                    style = MaterialTheme.typography.headlineLarge,
+                    fontWeight = FontWeight.SemiBold
+                )
+                Text(
+                    "Small actions, repeated consistently.",
+                    color = Color(0xFFAAA4B7),
+                    style = MaterialTheme.typography.bodyLarge
+                )
+            }
+        }
+        item {
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(24.dp),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFF211D2B))
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(20.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text("TODAY", color = Color(0xFFB69AFF), style = MaterialTheme.typography.labelMedium)
+                        Text(
+                            "$completed of ${habits.size} completed",
+                            color = Color(0xFFF7F5FC),
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                    Text(
+                        if (habits.isEmpty()) "—" else "${(completed * 100 / habits.size)}%",
+                        color = Color(0xFFD3C2FF),
+                        style = MaterialTheme.typography.headlineMedium,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
+            }
+        }
+        item {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text("Daily habits", color = Color(0xFFF7F5FC), style = MaterialTheme.typography.titleLarge)
+                Button(
+                    onClick = { showAddDialog = true },
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color(0xFFB69AFF),
+                        contentColor = Color(0xFF17121F)
+                    )
+                ) { Text("Add") }
+            }
+        }
+        if (habits.isEmpty()) {
+            item {
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(22.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color(0xFF17171F))
+                ) {
+                    Column(
+                        modifier = Modifier.fillMaxWidth().padding(24.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        Text("Start with one small action", color = Color(0xFFF7F5FC), style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "Add a habit you want to practise every day. Your check-ins are saved on this device.",
+                            color = Color(0xFFAAA4B7),
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                    }
+                }
+            }
+        } else {
+            items(habits, key = { it.id }) { habit ->
+                val isDone = habit.completedOn == today
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color(0xFF17171F))
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Checkbox(
+                            checked = isDone,
+                            onCheckedChange = { checked ->
+                                habits = habits.map {
+                                    if (it.id == habit.id) it.copy(completedOn = if (checked) today else null) else it
+                                }
+                            }
+                        )
+                        Column(modifier = Modifier.weight(1f).padding(start = 8.dp)) {
+                            Text(
+                                habit.title,
+                                color = Color(0xFFF7F5FC),
+                                style = MaterialTheme.typography.titleMedium
+                            )
+                            Text(
+                                if (isDone) "Completed today" else "Not completed yet",
+                                color = Color(0xFFAAA4B7),
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                        }
+                        TextButton(onClick = { habits = habits.filterNot { it.id == habit.id } }) {
+                            Text("Remove", color = Color(0xFFAAA4B7))
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun readHabits(raw: String): List<DietHabit> = runCatching {
+    val array = JSONArray(raw)
+    List(array.length()) { index ->
+        val item = array.getJSONObject(index)
+        DietHabit(
+            id = item.getLong("id"),
+            title = item.getString("title"),
+            completedOn = if (item.isNull("completedOn")) null else item.getString("completedOn")
+        )
+    }
+}.getOrDefault(emptyList())
+
+private fun writeHabits(habits: List<DietHabit>): String {
+    val array = JSONArray()
+    habits.forEach { habit ->
+        array.put(
+            JSONObject().put("id", habit.id).put("title", habit.title)
+                .put("completedOn", habit.completedOn ?: JSONObject.NULL)
+        )
+    }
+    return array.toString()
+}
