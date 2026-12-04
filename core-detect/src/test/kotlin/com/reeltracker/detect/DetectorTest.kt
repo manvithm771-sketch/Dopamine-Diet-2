@@ -26,7 +26,8 @@ class DetectorTest {
         from: Int = index,
         id: String? = YOUTUBE_PAGER_ID,
         at: Long = t++,
-    ) = d.accept(UiSignal.Scrolled(from, index, count, 1500, 0, id, "androidx.recyclerview.widget.RecyclerView", at))
+        dy: Int = 1500,
+    ) = d.accept(UiSignal.Scrolled(from, index, count, dy, 0, id, "androidx.recyclerview.widget.RecyclerView", at))
 
     private fun tab(name: String) = d.accept(UiSignal.Selected("com.instagram.android:id/$name", t++))
 
@@ -61,6 +62,13 @@ class DetectorTest {
         assertEquals(emptyList<Int>(), confirmed(page(2)))
         assertEquals(emptyList<Int>(), confirmed(page(3)))
         assertEquals(listOf(4), confirmed(page(4)))
+    }
+
+    @Test
+    fun `instagram downward swipe does not increment`() {
+        page(1)
+        val down = d.accept(UiSignal.Scrolled(2, 2, 30, -1500, 0, PAGER_ID, "androidx.viewpager.widget.ViewPager", t++))
+        assertEquals(emptyList<Int>(), confirmed(down))
     }
 
     @Test
@@ -168,6 +176,13 @@ class DetectorTest {
         assertEquals(listOf(1), confirmed(first))
         assertEquals(emptyList<Int>(), confirmed(youtubePage(-1, -1, -1, at = 10_100)))
         assertEquals(listOf(2), confirmed(youtubePage(-1, -1, -1, at = 10_900)))
+    }
+
+    @Test
+    fun `youtube downward and zero delta events do not increment`() {
+        youtubePage(index = -1, count = -1, from = -1, at = 20_000, dy = 1500)
+        assertEquals(emptyList<Int>(), confirmed(youtubePage(-1, -1, -1, at = 21_000, dy = -1500)))
+        assertEquals(emptyList<Int>(), confirmed(youtubePage(-1, -1, -1, at = 22_000, dy = 0)))
     }
 
     @Test
