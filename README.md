@@ -1,23 +1,28 @@
 # Dopamine Diet
 
-Unified digital wellbeing web application built with React, TypeScript, Vite, and Tailwind CSS. Combines Reels and Shorts scroll tracking with Brainrot progression, weekly screen-time and network analytics, focus sessions, and app/website restriction controls.
+One native Android application combining Reels/short-form tracking, digital-wellbeing tools, focus sessions, app restrictions, screen-time reporting, and the unified four-destination interface.
 
-## Features
+## Structure
 
-- **Scroll**: Real-time Reels & Shorts counter backed by the ported `Detector`, `IndexStrategy`, and `SignalRecorder` state machine, 7-stage Brainrot progression (`Fresh` through `Brain rot`), weekly bar chart, monthly/all-time summaries, capture JSON replay, and debug capture export.
-- **Screen time**: Monday-to-Sunday interactive screen time and network usage bar charts, week navigation, metric toggles (`Screen time`, `Network data`, `A–Z`), and per-app restriction & usage detail views.
-- **Settings**: Unified hub for Focus sessions (with live SVG dial timer, 21 profile types, enforcement, streaks, and reflections), App restrictions (per-app rules, restriction groups, short-form feature toggles, and blocked websites), tracking/permission toggles, and local data management.
+- `app/` — the only Android application, launcher activity, and unified navigation.
+- `reels/` — Reels/short-form tracking UI and feature integration.
+- `wellbeing/` — focus sessions, usage statistics, restrictions, and wellbeing services.
+- `service/` — accessibility and overlay services for Reels tracking.
+- `core-model/`, `core-detect/`, `core-data/` — shared tracking model, detection, and persistence.
+- `docs/` — project documentation.
 
-## Development
-
-```bash
-npm install
-npm run dev
-```
+The repository has one Gradle root project named **Dopamine Diet** and one installable application ID: `com.dopaminediet`.
 
 ## Build
 
+Requires JDK 17 and Android SDK 35.
+
 ```bash
-npm run lint
-npm run build
+./gradlew :app:assembleDebug
 ```
+
+The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
+
+## APK delivery
+
+APK builds are published only as GitHub Actions workflow artifacts. Open the latest successful **Build Dopamine Diet APK** workflow run and download the **Dopamine-Diet-debug-apk** artifact, then extract `app-debug.apk`. The build workflow does not publish APKs as GitHub release assets.
