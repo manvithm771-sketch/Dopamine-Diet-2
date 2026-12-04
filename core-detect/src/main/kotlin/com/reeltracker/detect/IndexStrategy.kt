@@ -33,7 +33,9 @@ class IndexStrategy : DetectionStrategy {
         if (app == ReelsContext.YOUTUBE_PACKAGE) {
             // Shorts often recycle one item and report -1/0 indexes. Count a vertical
             // swipe once, suppressing repeated accessibility events from the same gesture.
-            if (signal.deltaY == 0) return Decision.Ignore
+            // Android reports positive deltaY for an upward feed advance. A downward
+            // swipe (or a zero-delta accessibility update) must never add to the count.
+            if (signal.deltaY <= 0) return Decision.Ignore
             if (state.lastYouTubeSwipeAt != Long.MIN_VALUE &&
                 signal.t - state.lastYouTubeSwipeAt < YOUTUBE_SWIPE_DEBOUNCE_MS
             ) return Decision.Ignore
@@ -46,6 +48,10 @@ class IndexStrategy : DetectionStrategy {
         }
 
         if (signal.toIndex < 0 || signal.itemCount < 0) return Decision.ExitReels
+        // Only count upward movement after the pager reports a settled index. Events
+        // emitted while the old and new pages are both participating in a transition
+        // are ignored; downward movement never creates a new count.
+        if (signal.deltaY <= 0) return Decision.Ignore
         if (signal.fromIndex >= 0 && signal.fromIndex != signal.toIndex) return Decision.Ignore
 
         if (signal.itemCount < state.lastItemCount && signal.toIndex < state.lastIndex) {
